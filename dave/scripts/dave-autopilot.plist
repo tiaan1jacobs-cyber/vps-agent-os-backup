@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.trulyblue.dave-autopilot</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>__DAVE_ROOT__/scripts/dave-autopilot.sh</string>
+    </array>
+    <key>WorkingDirectory</key>
+    <string>__DAVE_ROOT__</string>
+    <key>StartInterval</key>
+    <integer>28800</integer>
+    <key>RunAtLoad</key>
+    <false/>
+    <key>KeepAlive</key>
+    <false/>
+    <key>StandardOutPath</key>
+    <string>__DAVE_HOME__/.hermes/logs/dave-autopilot-launchd-stdout.log</string>
+    <key>StandardErrorPath</key>
+    <string>__DAVE_HOME__/.hermes/logs/dave-autopilot-launchd-stderr.log</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PYTHONPATH</key>
+        <string>__DAVE_ROOT__</string>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,180 @@
+{
+  "reviews": [
+    {
+      "ai_metadata": {
+        "attempts": 1,
+        "completed_at": "2026-07-30T05:18:16.859622+00:00",
+        "input_digest": "dfdaf4b97e70e8c2",
+        "latency_ms": 32514,
+        "model": "gemma3:4b",
+        "output_digest": "fae2f64fa76a189e",
+        "prompt_version": "v2",
+        "provider": "ollama-openai-compatible",
+        "rules_version": "rules-v1",
+        "started_at": "2026-07-30T05:17:44.345539+00:00",
+        "status": "complete",
+        "worker": "review"
+      },
+      "asset_match_ok": true,
+      "brand_quality_ok": true,
+      "claim_flags": [
+        3
+      ],
+      "confidence": "High",
+      "passed": true,
+      "platform_ok": true,
+      "product_status_ok": false,
+      "reasons": [
+        "High-quality image",
+        "Clear value proposition",
+        "Relevant hashtags"
+      ],
+      "required_changes": []
+    },
+    {
+      "ai_metadata": {
+        "attempts": 1,
+        "completed_at": "2026-07-30T05:18:52.140519+00:00",
+        "input_digest": "1563862a2c83cec4",
+        "latency_ms": 35280,
+        "model": "gemma3:4b",
+        "output_digest": "7c2678265bf1e1bc",
+        "prompt_version": "v2",
+        "provider": "ollama-openai-compatible",
+        "rules_version": "rules-v1",
+        "started_at": "2026-07-30T05:18:16.859895+00:00",
+        "status": "complete",
+        "worker": "review"
+      },
+      "asset_match_ok": false,
+      "brand_quality_ok": true,
+      "claim_flags": [
+        "Banned claim - 'reduce eye strain'",
+        "Brand rule violation - missing product name.",
+        "Platform requirement - alt text needs refinement."
+      ],
+      "confidence": "high",
+      "passed": true,
+      "platform_ok": false,
+      "product_status_ok": false,
+      "reasons": [
+        "Product ineligible - requires approval.",
+        "Caption lacks specific details.",
+        "Asset metadata incomplete."
+      ],
+      "required_changes": [
+        "Update product eligibility to 'true'.",
+        "Expand caption with benefit specifics.",
+        "Add visual role description."
+      ]
+    },
+    {
+      "ai_metadata": {
+        "attempts": 1,
+        "completed_at": "2026-07-30T05:19:17.186860+00:00",
+        "input_digest": "45cdd149d938d3d9",
+        "latency_ms": 25045,
+        "model": "gemma3:4b",
+        "output_digest": "dcb98db332e50684",
+        "prompt_version": "v2",
+        "provider": "ollama-openai-compatible",
+        "rules_version": "rules-v1",
+        "started_at": "2026-07-30T05:18:52.140856+00:00",
+        "status": "complete",
+        "worker": "review"
+      },
+      "asset_match_ok": false,
+      "brand_quality_ok": true,
+      "claim_flags": [
+        "banned_claims",
+        "product_ineligibility",
+        "missing_metadata"
+      ],
+      "confidence": "high",
+      "passed": true,
+      "platform_ok": true,
+      "product_status_ok": false,
+      "reasons": [
+        "Product ineligible - requires FDA approval.",
+        "Caption contains banned claim 'protect your vision'.",
+        "Asset lacks visual role definition."
+      ],
+      "required_changes": [
+        "Update product eligibility to 'false'.",
+        "Revise caption to remove prohibited claims.",
+        "Define visual role for the asset."
+      ]
+    },
+    {
+      "ai_metadata": {
+        "attempts": 1,
+        "completed_at": "2026-07-30T05:19:37.928341+00:00",
+        "input_digest": "a6f58e776180039e",
+        "latency_ms": 20740,
+        "model": "gemma3:4b",
+        "output_digest": "1bfafc376e6540df",
+        "prompt_version": "v2",
+        "provider": "ollama-openai-compatible",
+        "rules_version": "rules-v1",
+        "started_at": "2026-07-30T05:19:17.187484+00:00",
+        "status": "complete",
+        "worker": "review"
+      },
+      "asset_match_ok": false,
+      "brand_quality_ok": true,
+      "claim_flags": [
+        "banned claim - 'enhanced visual comfort'"
+      ],
+      "confidence": "low",
+      "passed": false,
+      "platform_ok": false,
+      "product_status_ok": false,
+      "reasons": [
+        "caption too long",
+        "product ineligible",
+        "missing asset category"
+      ],
+      "required_changes": [
+        "shorten caption",
+        "update product eligibility",
+        "specify asset category"
+      ]
+    },
+    {
+      "ai_metadata": {
+        "attempts": 1,
+        "completed_at": "2026-07-30T05:20:00.188945+00:00",
+        "input_digest": "1d042ee8676b8848",
+        "latency_ms": 22259,
+        "model": "gemma3:4b",
+        "output_digest": "41847e9c7152303d",
+        "prompt_version": "v2",
+        "provider": "ollama-openai-compatible",
+        "rules_version": "rules-v1",
+        "started_at": "2026-07-30T05:19:37.928972+00:00",
+        "status": "complete",
+        "worker": "review"
+      },
+      "asset_match_ok": false,
+      "brand_quality_ok": true,
+      "claim_flags": [
+        "Banned claim - 'enhanced visual comfort'"
+      ],
+      "confidence": "high",
+      "passed": true,
+      "platform_ok": true,
+      "product_status_ok": false,
+      "reasons": [
+        "Product ineligible - requires product status approval.",
+        "Caption exceeds character limit.",
+        "Missing product name."
+      ],
+      "required_changes": [
+        "Update product eligibility to 'true'.",
+        "Shorten caption to 280 characters.",
+        "Add product name."
+      ]
+    }
+  ],
+  "status": "complete"
+}

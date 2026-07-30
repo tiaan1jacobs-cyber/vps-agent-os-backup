@@ -1,0 +1,25 @@
+{
+  "created_at_epoch": 1785417422.4753935,
+  "scope": {
+    "agent-os": {
+      "files": 535,
+      "bytes": 19454276
+    },
+    "dave": {
+      "files": 401,
+      "bytes": 6567829
+    },
+    "shared-vault": {
+      "files": 18,
+      "bytes": 18462
+    },
+    "systemd": {
+      "files": 14,
+      "bytes": 5642
+    },
+    "config-templates": {
+      "files": 3,
+      "bytes": 43135
+    }
+  }
+}

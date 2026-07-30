@@ -1,0 +1,33 @@
+{
+  "ai_metadata": {
+    "attempts": 1,
+    "completed_at": "2026-07-30T05:10:09.360562+00:00",
+    "input_digest": "7c8fe384dd69500a",
+    "latency_ms": 33440,
+    "model": "gemma3:4b",
+    "output_digest": "207445caa999eb65",
+    "prompt_version": "v2",
+    "provider": "ollama-openai-compatible",
+    "rules_version": "rules-v1",
+    "started_at": "2026-07-30T05:09:35.920191+00:00",
+    "status": "complete",
+    "worker": "asset_analysis"
+  },
+  "gaps": [
+    "No captions provided",
+    "Missing asset details",
+    "Limited video selection"
+  ],
+  "recommendations": [
+    "Add captions to videos",
+    "Expand media library",
+    "Develop promotional content"
+  ],
+  "selected_assets": [
+    "1.mp4",
+    "Oct 4.mp4",
+    "Oct 2.mp4",
+    "Snip 3.mp4",
+    "Snip 2.mp4"
+  ]
+}

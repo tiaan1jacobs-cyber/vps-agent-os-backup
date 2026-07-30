@@ -1,0 +1,131 @@
+{
+  "analysis": {
+    "best_posting_hours_utc": [],
+    "hook_patterns": [],
+    "post_count": 0,
+    "profile_status": [
+      {
+        "blocker": "Profile execuspecs does not exist.",
+        "posts": 0,
+        "profile": "execuspecs",
+        "status": "blocked"
+      },
+      {
+        "blocker": "Profile torgaoptical does not exist.",
+        "posts": 0,
+        "profile": "torgaoptical",
+        "status": "blocked"
+      },
+      {
+        "blocker": "Profile specsaverssa does not exist.",
+        "posts": 0,
+        "profile": "specsaverssa",
+        "status": "blocked"
+      },
+      {
+        "blocker": "Profile sunglasshut does not exist.",
+        "posts": 0,
+        "profile": "sunglasshut",
+        "status": "blocked"
+      },
+      {
+        "blocker": "Profile gunnars does not exist.",
+        "posts": 0,
+        "profile": "gunnars",
+        "status": "blocked"
+      },
+      {
+        "blocker": "Profile felixgray does not exist.",
+        "posts": 0,
+        "profile": "felixgray",
+        "status": "blocked"
+      },
+      {
+        "blocker": "Profile zennioptical does not exist.",
+        "posts": 0,
+        "profile": "zennioptical",
+        "status": "blocked"
+      },
+      {
+        "blocker": "Profile warbyparker does not exist.",
+        "posts": 0,
+        "profile": "warbyparker",
+        "status": "blocked"
+      }
+    ],
+    "profiles": [],
+    "recurring_hashtags": [],
+    "themes": [],
+    "top_formats": [],
+    "top_posts": []
+  },
+  "created_at": "2026-07-08T04:32:08.155795+00:00",
+  "delay_seconds": 2.0,
+  "discovered_handles": [],
+  "market": "South Africa first, with global comparison accounts",
+  "max_posts_per_profile": 2,
+  "niche": "TrulyBlue / Truly Group eyewear, blue-light glasses, sunglasses, screen comfort, kids screen-time, lens care",
+  "posts": [],
+  "profile_status": [
+    {
+      "blocker": "Profile execuspecs does not exist.",
+      "posts": 0,
+      "profile": "execuspecs",
+      "status": "blocked"
+    },
+    {
+      "blocker": "Profile torgaoptical does not exist.",
+      "posts": 0,
+      "profile": "torgaoptical",
+      "status": "blocked"
+    },
+    {
+      "blocker": "Profile specsaverssa does not exist.",
+      "posts": 0,
+      "profile": "specsaverssa",
+      "status": "blocked"
+    },
+    {
+      "blocker": "Profile sunglasshut does not exist.",
+      "posts": 0,
+      "profile": "sunglasshut",
+      "status": "blocked"
+    },
+    {
+      "blocker": "Profile gunnars does not exist.",
+      "posts": 0,
+      "profile": "gunnars",
+      "status": "blocked"
+    },
+    {
+      "blocker": "Profile felixgray does not exist.",
+      "posts": 0,
+      "profile": "felixgray",
+      "status": "blocked"
+    },
+    {
+      "blocker": "Profile zennioptical does not exist.",
+      "posts": 0,
+      "profile": "zennioptical",
+      "status": "blocked"
+    },
+    {
+      "blocker": "Profile warbyparker does not exist.",
+      "posts": 0,
+      "profile": "warbyparker",
+      "status": "blocked"
+    }
+  ],
+  "profiles_requested": [
+    "execuspecs",
+    "torgaoptical",
+    "specsaverssa",
+    "sunglasshut",
+    "gunnars",
+    "felixgray",
+    "zennioptical",
+    "warbyparker"
+  ],
+  "prompt": "You are Dave's Instagram competitor research worker for TrulyBlue / Truly Group.\n\nScope:\n- Market: South Africa first, with local and global comparison accounts.\n- Niche: TrulyBlue/Truly Group eyewear, blue-light glasses, sunglasses, screen comfort, productivity, kids screen-time, and lens-care accessories.\n- Source mode: public Instagram metadata only through Instaloader; no login, no image downloads.\n- Output users: Dave Research and Worker D/content generation.\n\nRules:\n- Scrape only public profiles/hashtags.\n- Limit to the last 20 posts per profile by default.\n- Add a delay between post reads to reduce rate-limit pressure.\n- Extract captions, likes, comment counts, post dates, media URLs, post URL, hashtags, and format.\n- Never fabricate engagement numbers. If Instaloader does not return a value, leave it blank/null and state the blocker.\n- Do not publish, comment, DM, follow, or change any account.\n",
+  "source": "instaloader_public_no_login"
+}

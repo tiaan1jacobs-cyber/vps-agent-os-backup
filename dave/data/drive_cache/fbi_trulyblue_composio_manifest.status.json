@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "source": "composio_google_drive",
+  "folder_id": "1nMFco9orZxYrRJ-pwJluZUVUnnP4ror4",
+  "folder_name": "FBI Trulyblue",
+  "manifest_path": "/opt/Dave-Marketing-OS/data/drive_cache/fbi_trulyblue_composio_manifest.json",
+  "blocker": "",
+  "folder": {
+    "display_url": "https://drive.google.com/drive/folders/1nMFco9orZxYrRJ-pwJluZUVUnnP4ror4",
+    "id": "1nMFco9orZxYrRJ-pwJluZUVUnnP4ror4",
+    "link_label": "View Folder in Google Drive",
+    "mimeType": "application/vnd.google-apps.folder",
+    "modifiedTime": "2026-05-24T15:43:05.106Z",
+    "name": "FBI Trulyblue",
+    "webViewLink": "https://drive.google.com/drive/folders/1nMFco9orZxYrRJ-pwJluZUVUnnP4ror4"
+  },
+  "asset_count": 359
+}

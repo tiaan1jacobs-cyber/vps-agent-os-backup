@@ -1,0 +1,24 @@
+[
+  {
+    "asset_name": "Arctic.jpg",
+    "composio_account_name": "",
+    "composio_tool_slug": "",
+    "media_path": "reports/post_prep/latest/packages/Arctic/media/feed_4x5.jpg",
+    "payload": {
+      "caption": "Bright day out? Let your frames do more.\n\nArctic.jpg is being used for a outdoor glare post. Dave is leaning into this direction because current research says: Use sunny outdoor/glare angles for sunglasses assets.\n\nInvite shoppers to choose a pair for bright outdoor days.\n\n#TrulyBlue #Eyewear #Sunglasses #SunnyStyle",
+      "cover_text": "SUN READY",
+      "generation_mode": "existing_asset",
+      "media_path": "reports/post_prep/latest/packages/Arctic/media/feed_4x5.jpg",
+      "source_image_path": "reports/post_prep/latest/packages/Arctic/media/feed_4x5.jpg",
+      "source_video_path": ""
+    },
+    "platform": "instagram",
+    "post_type": "story",
+    "posting_window": "12:30",
+    "publish_mode": "dry_run",
+    "publish_provider": "meta_simulator",
+    "queued_at": "2026-07-08T05:34:35.294975+00:00",
+    "scheduled_for": "2026-07-08T05:35:35.081523+00:00",
+    "workflow_id": "aa15dae0-3596-4ff2-a793-91b4ed4cbbda"
+  }
+]

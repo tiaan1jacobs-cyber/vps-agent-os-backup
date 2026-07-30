@@ -1,0 +1,213 @@
+
+    <!doctype html>
+    <html>
+    <head>
+      <meta charset='utf-8'>
+      <title>Dave Approval Dashboard</title>
+      <style>
+        body { font-family: Arial, sans-serif; background: #0f172a; color: #e5e7eb; margin: 0; padding: 24px; }
+        h1 { margin-top: 0; }
+        .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+        .card { background: #111827; border: 1px solid #334155; border-radius: 16px; padding: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+        .top { display: flex; justify-content: space-between; gap: 12px; align-items: start; }
+        .meta { color: #94a3b8; margin-top: 4px; }
+        .workflow { color: #93c5fd; font-size: 14px; }
+        .workflow-hint { color: #cbd5e1; font-size: 13px; background: #0b1220; padding: 10px 12px; border-radius: 10px; overflow-x: auto; }
+        .learning { color: #dbeafe; font-size: 13px; background: #102033; border: 1px solid #1d4ed8; padding: 10px 12px; border-radius: 10px; }
+        .learning ul { margin: 8px 0 0 18px; padding: 0; }
+        .status { background: #f59e0b; color: #111827; padding: 6px 10px; border-radius: 999px; font-weight: 700; }
+        .preview { margin: 14px 0; }
+        .preview img, .preview video { width: 100%; max-height: 360px; object-fit: cover; border-radius: 12px; border: 1px solid #334155; background: #020617; }
+        .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+        button { border: 0; border-radius: 10px; padding: 10px 14px; font-weight: 700; cursor: pointer; }
+        button:nth-child(1) { background: #22c55e; color: #052e16; }
+        button:nth-child(2) { background: #ef4444; color: white; }
+        button:nth-child(3) { background: #38bdf8; color: #082f49; }
+      </style>
+      <script>
+        // The report is commonly opened directly from disk (file://), where a
+        // relative /api URL points at the local file system instead of Dave's
+        // API. Keep the dashboard route-relative when hosted, but target the
+        // localhost API explicitly for the standalone report.
+        const API_BASE = window.location.protocol === 'file:' ? 'http://127.0.0.1:8000' : '';
+        async function setStatus(index, status) {
+          const card = document.getElementById(`card-${index}`);
+          const badge = document.getElementById(`status-${index}`);
+          if (!card || !badge) return;
+          const workflowId = card.dataset.workflowId;
+          if (!workflowId) {
+            window.alert('This card has no workflow ID and cannot be persisted.');
+            return;
+          }
+          const apiStatus = status === 'changes_requested' ? 'draft' : status;
+          const response = await fetch(`${API_BASE}/api/approvals/${encodeURIComponent(workflowId)}`, {
+            method: 'PATCH',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              status: apiStatus,
+              scheduled_for: status === 'approved' ? (card.dataset.scheduledFor || null) : null,
+              author: 'Tiaan'
+            })
+          });
+          if (!response.ok) {
+            window.alert(`Dave could not save this decision (${response.status}).`);
+            return;
+          }
+          card.dataset.status = status;
+          badge.textContent = status;
+          if (status === 'approved') badge.style.background = '#22c55e';
+          else if (status === 'rejected') badge.style.background = '#ef4444';
+          else if (status === 'changes_requested') badge.style.background = '#38bdf8';
+          else badge.style.background = '#f59e0b';
+        }
+      </script>
+    </head>
+    <body>
+      <h1>Dave Approval Dashboard</h1>
+      <p>Review the cards below. These are the final things Tiaan should inspect before posting.</p>
+      <div class='grid'>
+        
+            <section class='card' id='card-0' data-status='needs_approval' data-workflow-id='7c6fd1d6-03e2-44cd-8fd8-860876ab5895' data-scheduled-for='2026-07-30T06:00:00+00:00'>
+              <div class='top'>
+                <div>
+                  <h2>Screenshot_20240424_093814_Instagram (002).jpg</h2>
+                  <p class='meta'>story · 12:30 · ai_model</p>
+                </div>
+                <span class='status' id='status-0'>needs_approval</span>
+              </div>
+              <div class='preview'><img src='file:///opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Screenshot_20240424_093814_Instagram--002/media/story_9x16.jpg' alt='Screenshot_20240424_093814_Instagram (002).jpg preview'></div>
+              <p><strong>Hook:</strong> Shield your eyes from the glare. 😎</p>
+              <p><strong>Caption:</strong> Long days outside? Protect your vision with our sunglasses! Reduce eye strain and enjoy comfortable visual comfort all day long.</p>
+              <p><strong>CTA:</strong> Shop Now &amp; See Clearly!</p>
+              <p><strong>Hashtags:</strong> #sunglasses #visualcomfort #eyeprotection #reduceeyeStrain #outdoorstyle</p>
+              <p><strong>Cover text:</strong> Find your perfect pair today!</p>
+              <p><strong>Worker chain:</strong> research → content_picker → edit_planner → writer_worker → post_prep → approval</p>
+              <p><strong>Approval status:</strong> Waiting for Tiaan approval before scheduling or posting.</p>
+              <p class='workflow'>Workflow ID: <code>7c6fd1d6-03e2-44cd-8fd8-860876ab5895</code></p>
+              <p class='workflow-hint'><strong>Approval command:</strong> <code>python scripts/manage_dave_approval.py --db data/trulyblue.sqlite approve 7c6fd1d6-03e2-44cd-8fd8-860876ab5895 --actor Tiaan</code></p>
+              
+              <p><strong>Why Dave picked it:</strong> Written specifically for TrulyBlue polarised sunglasses (polarised sunglasses) using the outdoor_glare angle.</p>
+              <div class='learning'><strong>Dave learning used</strong><ul><li>Picker: product-only reference penalty; prefer true content assets</li><li>Picker: owner approved angle outdoor_glare</li><li>Picker: matches priority angle outdoor_glare</li><li>Picker: supports shop-pair CTA direction</li><li>Picker: has clear edit-planner handoff</li></ul></div>
+              <div class='actions'>
+                <button onclick="setStatus(0, 'approved')">Approve</button>
+                <button onclick="setStatus(0, 'rejected')">Reject</button>
+                <button onclick="setStatus(0, 'changes_requested')">Request change</button>
+              </div>
+            </section>
+            
+            <section class='card' id='card-1' data-status='needs_approval' data-workflow-id='b750125e-f35d-4107-9678-f077635c992c' data-scheduled-for='2026-07-30T16:00:00+00:00'>
+              <div class='top'>
+                <div>
+                  <h2>fotor-20240409102437-removebg-preview.png</h2>
+                  <p class='meta'>story · 13:15 · ai_model</p>
+                </div>
+                <span class='status' id='status-1'>needs_approval</span>
+              </div>
+              <div class='preview'><img src='file:///opt/Dave-Marketing-OS/reports/post_prep/latest/packages/fotor-20240409102437-removebg-preview/media/story_9x16.jpg' alt='fotor-20240409102437-removebg-preview.png preview'></div>
+              <p><strong>Hook:</strong> Shield your eyes from the glare. 😎</p>
+              <p><strong>Caption:</strong> Beat the sun in style! Our sunglasses reduce eye strain and provide enhanced visual comfort for all your outdoor adventures. Enjoy clear vision and lasting protection.</p>
+              <p><strong>CTA:</strong> Shop Now &amp; See Clearly!</p>
+              <p><strong>Hashtags:</strong> #sunglasses #visualcomfort #eyeprotection #outdoorstyle #reduceeyestrain</p>
+              <p><strong>Cover text:</strong> TrueBlue Sunglasses: Comfort and Clarity for Every Day</p>
+              <p><strong>Worker chain:</strong> research → content_picker → edit_planner → writer_worker → post_prep → approval</p>
+              <p><strong>Approval status:</strong> Waiting for Tiaan approval before scheduling or posting.</p>
+              <p class='workflow'>Workflow ID: <code>b750125e-f35d-4107-9678-f077635c992c</code></p>
+              <p class='workflow-hint'><strong>Approval command:</strong> <code>python scripts/manage_dave_approval.py --db data/trulyblue.sqlite approve b750125e-f35d-4107-9678-f077635c992c --actor Tiaan</code></p>
+              
+              <p><strong>Why Dave picked it:</strong> Written specifically for TrulyBlue polarised sunglasses (polarised sunglasses) using the outdoor_glare angle.</p>
+              <div class='learning'><strong>Dave learning used</strong><ul><li>Picker: product-only reference penalty; prefer true content assets</li><li>Picker: owner approved angle outdoor_glare</li><li>Picker: matches priority angle outdoor_glare</li><li>Picker: supports shop-pair CTA direction</li><li>Picker: has clear edit-planner handoff</li></ul></div>
+              <div class='actions'>
+                <button onclick="setStatus(1, 'approved')">Approve</button>
+                <button onclick="setStatus(1, 'rejected')">Reject</button>
+                <button onclick="setStatus(1, 'changes_requested')">Request change</button>
+              </div>
+            </section>
+            
+            <section class='card' id='card-2' data-status='needs_approval' data-workflow-id='738e63fa-278e-4889-a0ce-ba48c4ec0940' data-scheduled-for='2026-07-31T06:00:00+00:00'>
+              <div class='top'>
+                <div>
+                  <h2>1.mp4</h2>
+                  <p class='meta'>reel · 18:00 · ai_model</p>
+                </div>
+                <span class='status' id='status-2'>needs_approval</span>
+              </div>
+              <div class='preview'><video controls src='file:///opt/Dave-Marketing-OS/reports/post_prep/latest/packages/1/media/reel_9x16.mp4'></video></div>
+              <p><strong>Hook:</strong> Shield your eyes from the glare. 😎</p>
+              <p><strong>Caption:</strong> Beat the sun with our sunglasses! Reduce eye strain and enjoy enhanced visual comfort for all your outdoor adventures. Protect your vision today.</p>
+              <p><strong>CTA:</strong> Shop Now &amp; See Clearly!</p>
+              <p><strong>Hashtags:</strong> #sunglasses #visualcomfort #eyeprotection #outdoorstyle #glareprotection</p>
+              <p><strong>Cover text:</strong> Comfortable Vision, All Day Long</p>
+              <p><strong>Worker chain:</strong> research → content_picker → edit_planner → writer_worker → post_prep → approval</p>
+              <p><strong>Approval status:</strong> Waiting for Tiaan approval before scheduling or posting.</p>
+              <p class='workflow'>Workflow ID: <code>738e63fa-278e-4889-a0ce-ba48c4ec0940</code></p>
+              <p class='workflow-hint'><strong>Approval command:</strong> <code>python scripts/manage_dave_approval.py --db data/trulyblue.sqlite approve 738e63fa-278e-4889-a0ce-ba48c4ec0940 --actor Tiaan</code></p>
+              
+              <p><strong>Why Dave picked it:</strong> Written specifically for TrulyBlue screen glasses (screen glasses) using the screen_comfort angle. Updated from owner feedback in the learning report.</p>
+              <div class='learning'><strong>Dave learning used</strong><ul><li>Picker: fits priority short-form reel direction</li><li>Picker: has clear edit-planner handoff</li><li>Picker: has traceable asset id</li><li>Picker: avoids repeating product family 1</li><li>Writer: 1.mp4: Written specifically for 1 (frames) using the screen_comfort angle. Updated from owner feedback in the learning report.</li><li>Writer: GLASSES LENS WIPES 30&#x27;S X 10.jpg: Built from edit plan for GLASSES LENS WIPES 30&#x27;S X 10.jpg using the eyewear_care angle.</li><li>Writer: LENS WIPES 100 PACK.jpg: Built from edit plan for LENS WIPES 100 PACK.jpg using the eyewear_care angle.</li><li>Writer: LENS_WIPES_100_S-removebg-preview.png: Built from edit plan for LENS_WIPES_100_S-removebg-preview.png using the eyewear_care angle.</li></ul></div>
+              <div class='actions'>
+                <button onclick="setStatus(2, 'approved')">Approve</button>
+                <button onclick="setStatus(2, 'rejected')">Reject</button>
+                <button onclick="setStatus(2, 'changes_requested')">Request change</button>
+              </div>
+            </section>
+            
+            <section class='card' id='card-3' data-status='needs_approval' data-workflow-id='b633fb9e-0175-4d75-ab38-fd9c0a60daa7' data-scheduled-for='2026-07-31T16:00:00+00:00'>
+              <div class='top'>
+                <div>
+                  <h2>Oct 4.mp4</h2>
+                  <p class='meta'>reel · 19:00 · ai_model</p>
+                </div>
+                <span class='status' id='status-3'>needs_approval</span>
+              </div>
+              <div class='preview'><video controls src='file:///opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Oct-4/media/reel_9x16.mp4'></video></div>
+              <p><strong>Hook:</strong> Shield your eyes from the glare. 😎</p>
+              <p><strong>Caption:</strong> Long days outside? Protect your vision with our sunglasses! Reduce eye strain and enjoy comfortable visual comfort all day long. ✨ Our trulyBlue lenses are designed to provide enhanced visual comfort, perfect for any adventure.</p>
+              <p><strong>CTA:</strong> Shop Now &amp; See Clearly!</p>
+              <p><strong>Hashtags:</strong> #sunglasses #visualcomfort #eyewear #protectyourvision #outdoorstyle</p>
+              <p><strong>Cover text:</strong> TrueBlue: Comfort for Your Eyes</p>
+              <p><strong>Worker chain:</strong> research → content_picker → edit_planner → writer_worker → post_prep → approval</p>
+              <p><strong>Approval status:</strong> Waiting for Tiaan approval before scheduling or posting.</p>
+              <p class='workflow'>Workflow ID: <code>b633fb9e-0175-4d75-ab38-fd9c0a60daa7</code></p>
+              <p class='workflow-hint'><strong>Approval command:</strong> <code>python scripts/manage_dave_approval.py --db data/trulyblue.sqlite approve b633fb9e-0175-4d75-ab38-fd9c0a60daa7 --actor Tiaan</code></p>
+              
+              <p><strong>Why Dave picked it:</strong> Written specifically for TrulyBlue screen glasses (screen glasses) using the screen_comfort angle.</p>
+              <div class='learning'><strong>Dave learning used</strong><ul><li>Picker: fits priority short-form reel direction</li><li>Picker: has clear edit-planner handoff</li><li>Picker: has traceable asset id</li><li>Picker: avoids repeating product family oct 4</li></ul></div>
+              <div class='actions'>
+                <button onclick="setStatus(3, 'approved')">Approve</button>
+                <button onclick="setStatus(3, 'rejected')">Reject</button>
+                <button onclick="setStatus(3, 'changes_requested')">Request change</button>
+              </div>
+            </section>
+            
+            <section class='card' id='card-4' data-status='needs_approval' data-workflow-id='ee5ee3b9-cf18-4216-80d2-df5ccbbf3f2a' data-scheduled-for='2026-08-01T06:00:00+00:00'>
+              <div class='top'>
+                <div>
+                  <h2>Oct 2.mp4</h2>
+                  <p class='meta'>reel · 18:00 · ai_model</p>
+                </div>
+                <span class='status' id='status-4'>needs_approval</span>
+              </div>
+              <div class='preview'><video controls src='file:///opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Oct-2/media/reel_9x16.mp4'></video></div>
+              <p><strong>Hook:</strong> Shield your eyes from the glare. 😎</p>
+              <p><strong>Caption:</strong> Beat the sun with our sunglasses! Reduce eye strain and enjoy enhanced visual comfort for all your outdoor adventures. Protect your vision today.</p>
+              <p><strong>CTA:</strong> Shop Now &amp; See Clearly!</p>
+              <p><strong>Hashtags:</strong> #sunglasses #visualcomfort #eyeprotection #outdoorstyle #trulyblue</p>
+              <p><strong>Cover text:</strong> Enjoy clear vision all day long.</p>
+              <p><strong>Worker chain:</strong> research → content_picker → edit_planner → writer_worker → post_prep → approval</p>
+              <p><strong>Approval status:</strong> Waiting for Tiaan approval before scheduling or posting.</p>
+              <p class='workflow'>Workflow ID: <code>ee5ee3b9-cf18-4216-80d2-df5ccbbf3f2a</code></p>
+              <p class='workflow-hint'><strong>Approval command:</strong> <code>python scripts/manage_dave_approval.py --db data/trulyblue.sqlite approve ee5ee3b9-cf18-4216-80d2-df5ccbbf3f2a --actor Tiaan</code></p>
+              
+              <p><strong>Why Dave picked it:</strong> Written specifically for TrulyBlue screen glasses (screen glasses) using the screen_comfort angle.</p>
+              <div class='learning'><strong>Dave learning used</strong><ul><li>Picker: fits priority short-form reel direction</li><li>Picker: has clear edit-planner handoff</li><li>Picker: has traceable asset id</li><li>Picker: avoids repeating product family oct 2</li></ul></div>
+              <div class='actions'>
+                <button onclick="setStatus(4, 'approved')">Approve</button>
+                <button onclick="setStatus(4, 'rejected')">Reject</button>
+                <button onclick="setStatus(4, 'changes_requested')">Request change</button>
+              </div>
+            </section>
+            
+      </div>
+    </body>
+    </html>
+    

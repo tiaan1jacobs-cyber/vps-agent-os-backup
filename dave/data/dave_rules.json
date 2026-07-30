@@ -1,0 +1,27 @@
+{
+  "allowed_benefits": [
+    "reduce eye strain",
+    "improve sleep",
+    "increase productivity",
+    "enhanced visual comfort",
+    "preventative eye care / protecting vision"
+  ],
+  "banned_claims": [
+    "scientifically proven",
+    "clinically proven",
+    "clinically tested",
+    "doctor recommended",
+    "FDA approved",
+    "cures",
+    "treats",
+    "guaranteed"
+  ],
+  "brand": "TrulyBlue / Truly Group",
+  "hard_gates": [
+    "unknown product status blocks promotion",
+    "only approved records may publish",
+    "exact reviewed media and caption version are required",
+    "verified Instagram account is required"
+  ],
+  "version": "rules-v1"
+}

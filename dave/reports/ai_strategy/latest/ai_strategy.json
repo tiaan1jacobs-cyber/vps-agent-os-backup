@@ -1,0 +1,32 @@
+{
+  "ai_metadata": {
+    "attempts": 1,
+    "completed_at": "2026-07-30T05:09:35.918523+00:00",
+    "input_digest": "bb508e3f3d95590f",
+    "latency_ms": 32241,
+    "model": "gemma3:4b",
+    "output_digest": "e3ca88e54a25290b",
+    "prompt_version": "v2",
+    "provider": "ollama-openai-compatible",
+    "rules_version": "rules-v1",
+    "started_at": "2026-07-30T05:09:03.676805+00:00",
+    "status": "complete",
+    "worker": "strategy"
+  },
+  "audience": [
+    "Young Professionals",
+    "Parents",
+    "Reading Enthusiasts"
+  ],
+  "objective": "Promote TrulyBlue products by highlighting eye strain reduction and visual comfort benefits.",
+  "priority_angles": [
+    "Reduce Eye Strain",
+    "Improved Sleep",
+    "Enhanced Visual Comfort"
+  ],
+  "risks": [
+    "Asset Verification Issues",
+    "Reel Performance Uncertainty",
+    "Brand Compliance Concerns"
+  ]
+}

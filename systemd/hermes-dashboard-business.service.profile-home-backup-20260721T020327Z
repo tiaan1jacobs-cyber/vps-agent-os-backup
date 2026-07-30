@@ -1,0 +1,15 @@
+[Unit]
+Description=Hermes web dashboard — business profile (Dave/TrulyBlue), isolated
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/Dave-Marketing-OS
+Environment=HERMES_PROFILE=business
+ExecStart=/usr/local/lib/hermes-agent/venv/bin/hermes --profile business dashboard --isolated --no-open --host 100.66.201.125 --port 9120
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

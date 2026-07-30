@@ -1,0 +1,13 @@
+{
+  "status": "connected",
+  "source": "composio_instagram",
+  "checked_at": "2026-07-30T05:05:24.109529+00:00",
+  "connected_account": {
+    "username": "truly_group_south_africa",
+    "id": "26926296510378454",
+    "media_count": 247,
+    "followers_count": null
+  },
+  "expected_account": "truly_group_south_africa",
+  "blocker": ""
+}

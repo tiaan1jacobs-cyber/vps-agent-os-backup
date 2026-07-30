@@ -1,0 +1,16 @@
+[Unit]
+Description=Dave Marketing OS Dashboard
+After=network-online.target dave-api.service
+Wants=network-online.target
+Requires=dave-api.service
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/Dave-Marketing-OS/trulyblue-dashboard
+ExecStart=/usr/bin/npm run preview -- --host 127.0.0.1 --port 5173
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

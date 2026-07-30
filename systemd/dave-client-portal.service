@@ -1,0 +1,19 @@
+[Unit]
+Description=Truly Group Dave client review portal
+After=network-online.target dave-api.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/Dave-Marketing-OS
+EnvironmentFile=/opt/Dave-Marketing-OS/.client-portal.env
+ExecStart=/opt/Dave-Marketing-OS/.venv/bin/python -m uvicorn trulyblue_os.client_portal:app --host 127.0.0.1 --port 8787
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

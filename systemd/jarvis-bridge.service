@@ -1,0 +1,12 @@
+[Unit]
+Description=JARVIS Bridge
+After=network.target docker.service
+
+[Service]
+Environment=JARVIS_BRIDGE_TOKEN=jarvis-1d6f67570b8cd5b043526e94
+ExecStart=/usr/bin/python3 /root/jarvis_bridge.py
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target

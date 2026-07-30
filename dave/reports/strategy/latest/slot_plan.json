@@ -1,0 +1,46 @@
+{
+  "asset_intelligence_count": 333,
+  "cadence": "two_daily_slots",
+  "created_at": "2026-07-30T05:03:07.281902+00:00",
+  "rules": [
+    "One morning Story/Story sequence and one evening main post are the starting cadence.",
+    "Prefer content_candidate, lifestyle, demonstration and video assets over product_reference assets.",
+    "Do not reuse an asset or product family until the reuse ledger allows it.",
+    "Every Reel gets a real profile-grid cover and a 9:16 cover frame."
+  ],
+  "slots": [
+    {
+      "formats": [
+        "story",
+        "story_sequence"
+      ],
+      "preferred_roles": [
+        "demonstration_content",
+        "video_content",
+        "campaign_content"
+      ],
+      "purpose": "daily utility, education or interaction",
+      "selection_rule": "choose from stored asset intelligence; do not rescan unchanged media",
+      "slot_id": "morning_story",
+      "time": "08:00"
+    },
+    {
+      "formats": [
+        "reel",
+        "feed_post",
+        "carousel"
+      ],
+      "preferred_roles": [
+        "video_content",
+        "lifestyle_content",
+        "campaign_content"
+      ],
+      "purpose": "reach, lifestyle and product desire",
+      "selection_rule": "choose from stored asset intelligence; do not rescan unchanged media",
+      "slot_id": "evening_main",
+      "time": "18:00"
+    }
+  ],
+  "status": "complete",
+  "strategy_source": "safe_default_until_account_scan"
+}

@@ -1,0 +1,54 @@
+{
+  "ai_prompt_improvements": {
+    "ai_metadata": {
+      "attempts": 1,
+      "completed_at": "2026-07-30T05:23:47.460994+00:00",
+      "input_digest": "9e72ef90979bc1fd",
+      "latency_ms": 16571,
+      "model": "gemma3:4b",
+      "output_digest": "44136fa355b3678a",
+      "prompt_version": "v2",
+      "provider": "ollama-openai-compatible",
+      "rules_version": "rules-v1",
+      "started_at": "2026-07-30T05:23:30.889829+00:00",
+      "status": "complete",
+      "worker": "prompt_improver"
+    }
+  },
+  "auto_apply": false,
+  "brand": "TrulyBlue",
+  "created_at": "2026-07-30T05:23:30.889732+00:00",
+  "requires_approval": true,
+  "review_rule": "Prompt changes are not auto-applied. Tiaan should approve them before the production prompt changes.",
+  "safety_checks": [
+    "Return JSON only",
+    "Banned/risky claims",
+    "caption under 150",
+    "risky claim ban present"
+  ],
+  "status": "review_required",
+  "suggestions": [
+    {
+      "reason": "Recent analytics show this content angle is performing best.",
+      "suggestion": "Add a soft preference for outdoor_glare angles when the asset naturally supports it.",
+      "type": "performance_bias"
+    },
+    {
+      "reason": "Dave should learn from format performance without locking into one format forever.",
+      "suggestion": "Ask for a feed_post-first variant alongside the default post copy.",
+      "type": "format_bias"
+    },
+    {
+      "reason": "Winning hook families should be repeated carefully and tested against alternatives.",
+      "suggestion": "Include one hook variant in the question family.",
+      "type": "hook_bias"
+    },
+    {
+      "reason": "Owner rejected: Sahara.jpg, GLASSES LENS WIPES 30'S X 10.jpg, LENS WIPES 100 PACK.jpg, LENS WIPES 30 PACK.jpg, LENS_WIPES_100_S-removebg-preview.png",
+      "suggestion": "Reduce repetition in each batch; diversify product families and visual angles before drafting copy.",
+      "type": "owner_feedback"
+    }
+  ],
+  "target_prompt": "/opt/Dave-Marketing-OS/prompts/post_generation.md",
+  "worker_name": "prompt_improver"
+}

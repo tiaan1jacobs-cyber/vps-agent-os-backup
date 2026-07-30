@@ -1,0 +1,17 @@
+[Unit]
+Description=Hermes / JARVIS web dashboard (embedded by Agentic OS on :9119)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root
+ExecStart=/usr/local/lib/hermes-agent/venv/bin/hermes --profile personal dashboard --no-open --host 100.66.201.125 --port 9119 --insecure
+Restart=always
+RestartSec=5
+User=root
+StandardOutput=append:/var/log/hermes-dashboard.log
+StandardError=append:/var/log/hermes-dashboard.log
+
+[Install]
+WantedBy=multi-user.target

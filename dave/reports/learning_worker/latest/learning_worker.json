@@ -1,0 +1,172 @@
+{
+  "ai_learning": {
+    "ai_metadata": {
+      "completed_at": "2026-07-30T05:23:30.886161+00:00",
+      "input_digest": "4d410f31bb046fb6",
+      "latency_ms": 45073,
+      "model": "gemma3:4b",
+      "prompt_version": "v2",
+      "provider": "ollama-openai-compatible",
+      "reason": "timed out",
+      "rules_version": "rules-v1",
+      "started_at": "2026-07-30T05:22:45.812392+00:00",
+      "status": "blocked",
+      "worker": "learning"
+    },
+    "blocker": "timed out",
+    "status": "blocked"
+  },
+  "brand": "TrulyBlue",
+  "created_at": "2026-07-30T05:22:45.811863+00:00",
+  "execution_summary": {
+    "dry_run_ready_count": 0,
+    "failed_count": 0,
+    "not_due_count": 0,
+    "posted_count": 0,
+    "result_count": 0
+  },
+  "failure_lessons": [],
+  "freshness": {
+    "active_owner_feedback_count": 32,
+    "expired_owner_feedback_count": 264,
+    "max_age_days": 90,
+    "rule": "Dave rebuilds current guidance from recent evidence; stale or superseded feedback is not a permanent rule."
+  },
+  "learning_policy": "rolling_refresh",
+  "learning_summary": {
+    "best_angle": "outdoor_glare",
+    "best_format": "feed_post",
+    "best_hook_family": "question",
+    "best_posting_window": "06:00",
+    "freshness": {
+      "active_evidence_count": 10,
+      "as_of": "2026-07-30T05:22:45.811689+00:00",
+      "expired_evidence_count": 0,
+      "max_age_days": 90,
+      "rule": "New evidence refreshes the current strategy; evidence outside the rolling window is expired, not treated as a permanent rule."
+    },
+    "learning_mode": "rolling_refresh",
+    "next_changes": [
+      "Post more often around 06:00 because it is currently performing best.",
+      "Lean harder into feed_post format because it is winning right now.",
+      "Repeat more outdoor_glare content angles and question hooks in the next batch."
+    ],
+    "sample_size": 10,
+    "top_posts": [
+      {
+        "caption": "Keep your sunglasses safe on every adventure with the Floating Eyewear Strap.\n\nLightweight, secure, and designed to float, it is perfect for beach days, poolside plans, boating, and outdoor activities where your eyewear needs to stay close.\n\nAvailable now for R69.\n\nShop now and keep your frames secure.\nhttps://trulygroup.co.za/product/yellow-floating-strap/\n\n#TrulyBlue #TrulyGroup #FloatingEyewearStrap #EyewearStrap #SunglassesAccessories #BeachEssentials #OutdoorEssentials #EyewearCare #ShopSouthAfrica",
+        "comments": 1,
+        "content_angle": "outdoor_glare",
+        "engagement_rate": 0.082192,
+        "hook_family": "question",
+        "likes": 2,
+        "permalink": "https://www.instagram.com/p/DaCcsLfE1bT/",
+        "post_id": "18116711008855988",
+        "post_type": "feed_post",
+        "posted_at": "2026-06-26T06:00:08+0000",
+        "reach": 73,
+        "saves": 0,
+        "shares": 1,
+        "source": "composio_instagram",
+        "username": "truly_group_south_africa"
+      },
+      {
+        "caption": "Bring comfort and style to your screen time with the Demi Retro Blue Light Blocking Glasses.\n\nA timeless demi-frame designed for workdays, study sessions, and everyday digital use, helping make long hours in front of screens feel easier.\n\nAvailable now for R349.\n\nShop now and refresh your screen-time essentials:\nhttps://trulygroup.co.za/product/retro-demi/\n\n#TrulyBlue #TrulyGroup #BlueLightBlocking #DemiRetro #DigitalWellness #ScreenTimeEssentials #WorkdayStyle #EyeCare #ShopSouthAfrica",
+        "comments": 0,
+        "content_angle": "visual_comfort",
+        "engagement_rate": 0.076923,
+        "hook_family": "question",
+        "likes": 2,
+        "permalink": "https://www.instagram.com/p/DZ9TGbwidTI/",
+        "post_id": "18069221033410927",
+        "post_type": "feed_post",
+        "posted_at": "2026-06-24T06:00:08+0000",
+        "reach": 65,
+        "saves": 0,
+        "shares": 1,
+        "source": "composio_instagram",
+        "username": "truly_group_south_africa"
+      },
+      {
+        "caption": "Keep every lens fresh and clear with Alcohol Lens Wipes.\n\nConvenient, individually packed, and perfect for glasses, sunglasses, and screens, they make it easy to clean on the go without the fuss.\n\nAvailable now in a 100 pack for R115.\n\nShop now and keep clarity within reach:\nhttps://trulygroup.co.za/product/lens-cleaning-wipes/\n\n#TrulyBlue #TrulyGroup #LensWipes #AlcoholWipes #EyewearCare #GlassesAccessories #ScreenCare #EverydayEssentials #ShopSouthAfrica",
+        "comments": 0,
+        "content_angle": "outdoor_glare",
+        "engagement_rate": 0.063636,
+        "hook_family": "question",
+        "likes": 3,
+        "permalink": "https://www.instagram.com/p/DZwbKJfAVWG/",
+        "post_id": "18116736529859230",
+        "post_type": "feed_post",
+        "posted_at": "2026-06-19T06:00:25+0000",
+        "reach": 110,
+        "saves": 0,
+        "shares": 1,
+        "source": "composio_instagram",
+        "username": "truly_group_south_africa"
+      }
+    ]
+  },
+  "next_run_guidance": [
+    "Post more often around 06:00 because it is currently performing best.",
+    "Lean harder into feed_post format because it is winning right now.",
+    "Repeat more outdoor_glare content angles and question hooks in the next batch.",
+    "Give the content picker a small boost for outdoor_glare assets next run.",
+    "Ask the edit planner to favor feed_post packages when asset quality allows.",
+    "Owner approved outdoor_glare; keep it as a supported angle but vary the asset families.",
+    "Owner approved visual_comfort; keep it as a supported angle but vary the asset families.",
+    "Owner approved style_lifestyle; keep it as a supported angle but vary the asset families.",
+    "Avoid rejected pattern next run: Sahara.jpg: Built from edit plan for Sahara.jpg using the outdoor_glare angle.",
+    "Avoid rejected pattern next run: GLASSES LENS WIPES 30'S X 10.jpg: Built from edit plan for GLASSES LENS WIPES 30'S X 10.jpg using the eyewear_care angle.",
+    "Avoid rejected pattern next run: LENS WIPES 100 PACK.jpg: Built from edit plan for LENS WIPES 100 PACK.jpg using the eyewear_care angle.",
+    "Avoid rejected pattern next run: LENS WIPES 30 PACK.jpg: Built from edit plan for LENS WIPES 30 PACK.jpg using the eyewear_care angle.",
+    "Avoid rejected pattern next run: LENS_WIPES_100_S-removebg-preview.png: Built from edit plan for LENS_WIPES_100_S-removebg-preview.png using the eyewear_care angle.",
+    "Avoid rejected pattern next run: Arctic.jpg: Written specifically for Arctic (polarised sunglasses) using the outdoor_glare angle.",
+    "Avoid rejected pattern next run: Ash.jpg: Written specifically for Ash (polarised sunglasses) using the outdoor_glare angle.",
+    "Avoid rejected pattern next run: Auburn.jpg: Written specifically for Auburn (polarised sunglasses) using the outdoor_glare angle.",
+    "Avoid rejected pattern next run: Comet.jpg: Written specifically for Comet (polarised sunglasses) using the outdoor_glare angle.",
+    "Avoid rejected pattern next run: Coral.jpg: Written specifically for Coral (polarised sunglasses) using the outdoor_glare angle."
+  ],
+  "owner_feedback_summary": {
+    "approved_angles": [
+      "outdoor_glare",
+      "visual_comfort",
+      "style_lifestyle"
+    ],
+    "approved_formats": [
+      "story"
+    ],
+    "change_lessons": [],
+    "rejected_assets": [
+      "Sahara.jpg",
+      "GLASSES LENS WIPES 30'S X 10.jpg",
+      "LENS WIPES 100 PACK.jpg",
+      "LENS WIPES 30 PACK.jpg",
+      "LENS_WIPES_100_S-removebg-preview.png",
+      "Arctic.jpg",
+      "Ash.jpg",
+      "Auburn.jpg",
+      "Comet.jpg",
+      "Coral.jpg"
+    ],
+    "rejection_lessons": [
+      "Sahara.jpg: Built from edit plan for Sahara.jpg using the outdoor_glare angle.",
+      "GLASSES LENS WIPES 30'S X 10.jpg: Built from edit plan for GLASSES LENS WIPES 30'S X 10.jpg using the eyewear_care angle.",
+      "LENS WIPES 100 PACK.jpg: Built from edit plan for LENS WIPES 100 PACK.jpg using the eyewear_care angle.",
+      "LENS WIPES 30 PACK.jpg: Built from edit plan for LENS WIPES 30 PACK.jpg using the eyewear_care angle.",
+      "LENS_WIPES_100_S-removebg-preview.png: Built from edit plan for LENS_WIPES_100_S-removebg-preview.png using the eyewear_care angle.",
+      "Arctic.jpg: Written specifically for Arctic (polarised sunglasses) using the outdoor_glare angle.",
+      "Ash.jpg: Written specifically for Ash (polarised sunglasses) using the outdoor_glare angle.",
+      "Auburn.jpg: Written specifically for Auburn (polarised sunglasses) using the outdoor_glare angle.",
+      "Comet.jpg: Written specifically for Comet (polarised sunglasses) using the outdoor_glare angle.",
+      "Coral.jpg: Written specifically for Coral (polarised sunglasses) using the outdoor_glare angle."
+    ],
+    "sample_size": 32,
+    "status_counts": {
+      "approved": 1,
+      "needs_approval": 21,
+      "rejected": 10
+    }
+  },
+  "status": "complete",
+  "worker_name": "learning_worker"
+}

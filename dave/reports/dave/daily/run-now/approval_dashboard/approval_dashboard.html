@@ -1,0 +1,172 @@
+
+    <!doctype html>
+    <html>
+    <head>
+      <meta charset='utf-8'>
+      <title>Dave Approval Dashboard</title>
+      <style>
+        body { font-family: Arial, sans-serif; background: #0f172a; color: #e5e7eb; margin: 0; padding: 24px; }
+        h1 { margin-top: 0; }
+        .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+        .card { background: #111827; border: 1px solid #334155; border-radius: 16px; padding: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.25); }
+        .top { display: flex; justify-content: space-between; gap: 12px; align-items: start; }
+        .meta { color: #94a3b8; margin-top: 4px; }
+        .workflow { color: #93c5fd; font-size: 14px; }
+        .workflow-hint { color: #cbd5e1; font-size: 13px; background: #0b1220; padding: 10px 12px; border-radius: 10px; overflow-x: auto; }
+        .status { background: #f59e0b; color: #111827; padding: 6px 10px; border-radius: 999px; font-weight: 700; }
+        .preview { margin: 14px 0; }
+        .preview img, .preview video { width: 100%; max-height: 360px; object-fit: cover; border-radius: 12px; border: 1px solid #334155; background: #020617; }
+        .actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+        button { border: 0; border-radius: 10px; padding: 10px 14px; font-weight: 700; cursor: pointer; }
+        button:nth-child(1) { background: #22c55e; color: #052e16; }
+        button:nth-child(2) { background: #ef4444; color: white; }
+        button:nth-child(3) { background: #38bdf8; color: #082f49; }
+      </style>
+      <script>
+        function setStatus(index, status) {
+          const card = document.getElementById(`card-${index}`);
+          const badge = document.getElementById(`status-${index}`);
+          if (!card || !badge) return;
+          card.dataset.status = status;
+          badge.textContent = status;
+          if (status === 'approved') badge.style.background = '#22c55e';
+          else if (status === 'rejected') badge.style.background = '#ef4444';
+          else if (status === 'changes_requested') badge.style.background = '#38bdf8';
+          else badge.style.background = '#f59e0b';
+        }
+      </script>
+    </head>
+    <body>
+      <h1>Dave Approval Dashboard</h1>
+      <p>Review the cards below. These are the final things Tiaan should inspect before posting.</p>
+      <div class='grid'>
+        
+            <section class='card' id='card-0' data-status='needs_approval'>
+              <div class='top'>
+                <div>
+                  <h2>SaharaSide.jpg</h2>
+                  <p class='meta'>feed_or_story · 09:00 · existing_asset</p>
+                </div>
+                <span class='status' id='status-0'>needs_approval</span>
+              </div>
+              <div class='preview'><video controls src='file://reports/dave/daily/run-now/approval_dashboard/reel_preview/video/feed_4x5_reel.mp4'></video><img src='file://reports/dave/daily/run-now/approval_dashboard/preview_media/card_1/feed_4x5.jpg' alt='SaharaSide.jpg preview'></div>
+              <p><strong>Hook:</strong> Bright day out? Let your frames do more.</p>
+              <p><strong>Caption:</strong> SaharaSide.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.</p>
+              <p><strong>CTA:</strong> Invite shoppers to choose a pair for bright outdoor days.</p>
+              <p><strong>Hashtags:</strong> #TrulyBlue #Eyewear #Sunglasses #SunnyStyle</p>
+              <p><strong>Cover text:</strong> SUN READY</p>
+              <p class='workflow'>Workflow ID: <code>d592bbd8-2116-423a-9137-1b1421ce6764</code></p>
+              <p class='workflow-hint'><strong>Approval command:</strong> <code>python scripts/manage_dave_approval.py --db data/trulyblue.sqlite approve d592bbd8-2116-423a-9137-1b1421ce6764 --actor Tiaan</code></p>
+              
+              <p><strong>Why Dave picked it:</strong> Dave selected this from scored opportunities with a score of 91.</p>
+              <div class='actions'>
+                <button onclick="setStatus(0, 'approved')">Approve</button>
+                <button onclick="setStatus(0, 'rejected')">Reject</button>
+                <button onclick="setStatus(0, 'changes_requested')">Request change</button>
+              </div>
+            </section>
+            
+            <section class='card' id='card-1' data-status='needs_approval'>
+              <div class='top'>
+                <div>
+                  <h2>Sahara.jpg</h2>
+                  <p class='meta'>feed_or_story · 09:00 · existing_asset</p>
+                </div>
+                <span class='status' id='status-1'>needs_approval</span>
+              </div>
+              <div class='preview'><img src='file://reports/dave/daily/run-now/approval_dashboard/preview_media/card_2/feed_4x5.jpg' alt='Sahara.jpg preview'></div>
+              <p><strong>Hook:</strong> Bright day out? Let your frames do more.</p>
+              <p><strong>Caption:</strong> Sahara.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.</p>
+              <p><strong>CTA:</strong> Invite shoppers to choose a pair for bright outdoor days.</p>
+              <p><strong>Hashtags:</strong> #TrulyBlue #Eyewear #Sunglasses #SunnyStyle</p>
+              <p><strong>Cover text:</strong> SUN READY</p>
+              <p class='workflow'>Workflow ID: <code>f435438d-74d4-4875-a2c4-2ffa01c2abf6</code></p>
+              <p class='workflow-hint'><strong>Approval command:</strong> <code>python scripts/manage_dave_approval.py --db data/trulyblue.sqlite approve f435438d-74d4-4875-a2c4-2ffa01c2abf6 --actor Tiaan</code></p>
+              
+              <p><strong>Why Dave picked it:</strong> Dave selected this from scored opportunities with a score of 91.</p>
+              <div class='actions'>
+                <button onclick="setStatus(1, 'approved')">Approve</button>
+                <button onclick="setStatus(1, 'rejected')">Reject</button>
+                <button onclick="setStatus(1, 'changes_requested')">Request change</button>
+              </div>
+            </section>
+            
+            <section class='card' id='card-2' data-status='needs_approval'>
+              <div class='top'>
+                <div>
+                  <h2>Phantom.jpg</h2>
+                  <p class='meta'>feed_or_story · 09:00 · existing_asset</p>
+                </div>
+                <span class='status' id='status-2'>needs_approval</span>
+              </div>
+              <div class='preview'><img src='file://reports/dave/daily/run-now/approval_dashboard/preview_media/card_3/feed_4x5.jpg' alt='Phantom.jpg preview'></div>
+              <p><strong>Hook:</strong> Bright day out? Let your frames do more.</p>
+              <p><strong>Caption:</strong> Phantom.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.</p>
+              <p><strong>CTA:</strong> Invite shoppers to choose a pair for bright outdoor days.</p>
+              <p><strong>Hashtags:</strong> #TrulyBlue #Eyewear #Sunglasses #SunnyStyle</p>
+              <p><strong>Cover text:</strong> SUN READY</p>
+              <p class='workflow'>Workflow ID: <code>afcb86aa-1e74-421b-8570-23a0fac00e1e</code></p>
+              <p class='workflow-hint'><strong>Approval command:</strong> <code>python scripts/manage_dave_approval.py --db data/trulyblue.sqlite approve afcb86aa-1e74-421b-8570-23a0fac00e1e --actor Tiaan</code></p>
+              
+              <p><strong>Why Dave picked it:</strong> Dave selected this from scored opportunities with a score of 91.</p>
+              <div class='actions'>
+                <button onclick="setStatus(2, 'approved')">Approve</button>
+                <button onclick="setStatus(2, 'rejected')">Reject</button>
+                <button onclick="setStatus(2, 'changes_requested')">Request change</button>
+              </div>
+            </section>
+            
+            <section class='card' id='card-3' data-status='needs_approval'>
+              <div class='top'>
+                <div>
+                  <h2>PantherSide.jpg</h2>
+                  <p class='meta'>feed_or_story · 09:00 · existing_asset</p>
+                </div>
+                <span class='status' id='status-3'>needs_approval</span>
+              </div>
+              <div class='preview'><img src='file://reports/dave/daily/run-now/approval_dashboard/preview_media/card_4/feed_4x5.jpg' alt='PantherSide.jpg preview'></div>
+              <p><strong>Hook:</strong> Bright day out? Let your frames do more.</p>
+              <p><strong>Caption:</strong> PantherSide.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.</p>
+              <p><strong>CTA:</strong> Invite shoppers to choose a pair for bright outdoor days.</p>
+              <p><strong>Hashtags:</strong> #TrulyBlue #Eyewear #Sunglasses #SunnyStyle</p>
+              <p><strong>Cover text:</strong> SUN READY</p>
+              <p class='workflow'>Workflow ID: <code>5fd41c2d-fc6d-4670-880a-7fea0e046407</code></p>
+              <p class='workflow-hint'><strong>Approval command:</strong> <code>python scripts/manage_dave_approval.py --db data/trulyblue.sqlite approve 5fd41c2d-fc6d-4670-880a-7fea0e046407 --actor Tiaan</code></p>
+              
+              <p><strong>Why Dave picked it:</strong> Dave selected this from scored opportunities with a score of 91.</p>
+              <div class='actions'>
+                <button onclick="setStatus(3, 'approved')">Approve</button>
+                <button onclick="setStatus(3, 'rejected')">Reject</button>
+                <button onclick="setStatus(3, 'changes_requested')">Request change</button>
+              </div>
+            </section>
+            
+            <section class='card' id='card-4' data-status='needs_approval'>
+              <div class='top'>
+                <div>
+                  <h2>Nebula.jpg</h2>
+                  <p class='meta'>feed_or_story · 09:00 · existing_asset</p>
+                </div>
+                <span class='status' id='status-4'>needs_approval</span>
+              </div>
+              <div class='preview'><img src='file://reports/dave/daily/run-now/approval_dashboard/preview_media/card_5/feed_4x5.jpg' alt='Nebula.jpg preview'></div>
+              <p><strong>Hook:</strong> Bright day out? Let your frames do more.</p>
+              <p><strong>Caption:</strong> Nebula.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.</p>
+              <p><strong>CTA:</strong> Invite shoppers to choose a pair for bright outdoor days.</p>
+              <p><strong>Hashtags:</strong> #TrulyBlue #Eyewear #Sunglasses #SunnyStyle</p>
+              <p><strong>Cover text:</strong> SUN READY</p>
+              <p class='workflow'>Workflow ID: <code>afe93756-f0aa-467b-b519-ce7c75685005</code></p>
+              <p class='workflow-hint'><strong>Approval command:</strong> <code>python scripts/manage_dave_approval.py --db data/trulyblue.sqlite approve afe93756-f0aa-467b-b519-ce7c75685005 --actor Tiaan</code></p>
+              
+              <p><strong>Why Dave picked it:</strong> Dave selected this from scored opportunities with a score of 91.</p>
+              <div class='actions'>
+                <button onclick="setStatus(4, 'approved')">Approve</button>
+                <button onclick="setStatus(4, 'rejected')">Reject</button>
+                <button onclick="setStatus(4, 'changes_requested')">Request change</button>
+              </div>
+            </section>
+            
+      </div>
+    </body>
+    </html>
+    

@@ -1,0 +1,89 @@
+{
+  "count": 21,
+  "items": [
+    {
+      "source": "/opt/tiaan-os/super-agent-os/source/node_modules",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/tiaan-os/super-agent-os/source/.netlify",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/tiaan-os/super-agent-os/source/.next",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/.pytest_cache",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/.venv",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/.hermes",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/.DS_Store",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/.client-portal.env",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/trulyblue-dashboard/node_modules",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/trulyblue-dashboard/dist",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/tests/__pycache__",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/data/media_cache",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/data/.dave-publishing.lock",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/data/trulyblue.sqlite",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/docs/.DS_Store",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/trulyblue_os/__pycache__",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/reports/post_prep",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/reports/dave/daily/.DS_Store",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/reports/dave/daily/latest/.DS_Store",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/reports/runtime/api.log",
+      "reason": "excluded dependency/runtime/secret/cache"
+    },
+    {
+      "source": "/opt/Dave-Marketing-OS/reports/runtime/dashboard.log",
+      "reason": "excluded dependency/runtime/secret/cache"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "run_id": "2026-07-30T05:23:47.463651+00:00",
+  "stages": {
+    "analytics": {
+      "blocker": "",
+      "handoff": "Verified Instagram performance data is ready for learning.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/analytics/latest/analytics.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.467438+00:00"
+    },
+    "approval": {
+      "blocker": "",
+      "handoff": "Approval cards are ready for owner review and scheduling.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/approval/latest/approval_cards.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.466864+00:00"
+    },
+    "asset_editor": {
+      "blocker": "",
+      "handoff": "Exact rendered media is ready for approval.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/media_editor/latest/media_editor.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.466551+00:00"
+    },
+    "content_picker": {
+      "blocker": "",
+      "handoff": "Selected exact media is ready for edit planning.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/content_picker/latest/content_picker.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.465432+00:00"
+    },
+    "edit_planner": {
+      "blocker": "",
+      "handoff": "Asset-specific edit instructions are ready for copy and media work.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/edit_planner/latest/edit_plan.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.465700+00:00"
+    },
+    "learning": {
+      "blocker": "",
+      "handoff": "Learning recommendations are ready for prompt review.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/learning_worker/latest/learning_worker.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.467753+00:00"
+    },
+    "post_prep": {
+      "blocker": "",
+      "handoff": "Review-ready post packages are ready for media rendering.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/post_packages.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.466273+00:00"
+    },
+    "posting": {
+      "blocker": "",
+      "handoff": "Only approved, scheduled and due items were evaluated.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/posting_worker/latest/posting_worker.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.467182+00:00"
+    },
+    "prompt_improver": {
+      "blocker": "",
+      "handoff": "Prompt suggestions are recorded without silently changing production prompts.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/prompt_improver/latest/prompt_improver.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.468055+00:00"
+    },
+    "research": {
+      "blocker": "",
+      "handoff": "Fresh or last-verified research is ready for source analysis.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/market_research/latest/market_research.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.464884+00:00"
+    },
+    "source_asset_analyser": {
+      "blocker": "",
+      "handoff": "Drive inventory and persistent asset roles are ready for selection.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/asset_intelligence/latest/asset_intelligence.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.465141+00:00"
+    },
+    "writer": {
+      "blocker": "",
+      "handoff": "Unique hooks, captions and CTAs are ready for post preparation.",
+      "input_path": "",
+      "output_path": "/opt/Dave-Marketing-OS/reports/writer/latest/writer_worker.json",
+      "status": "passed",
+      "updated_at": "2026-07-30T05:23:47.465985+00:00"
+    }
+  },
+  "updated_at": "2026-07-30T05:23:47.468061+00:00"
+}

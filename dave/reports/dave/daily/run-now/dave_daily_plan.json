@@ -1,0 +1,685 @@
+{
+  "ai_content_fallback": {
+    "allowed_generation_types": [
+      "fully_ai_generated_concepts",
+      "ai_background_or_scene_ideas",
+      "ai_hook_variations",
+      "ai_caption_variations",
+      "ai_reel_script_variations"
+    ],
+    "approval_required": true,
+    "brand_safety_rule": "AI-generated content must still pass brand checks and approval before posting.",
+    "reason": "Use AI-generated concepts when Drive assets run low or recent content performs weakly.",
+    "should_generate_ai_content": false
+  },
+  "approval_cards": [
+    {
+      "ai_visual_prompt": "",
+      "approve_action": "approve",
+      "asset_name": "SaharaSide.jpg",
+      "caption": "SaharaSide.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.",
+      "change_action": "request_change",
+      "cover_text": "SUN READY",
+      "cta": "Invite shoppers to choose a pair for bright outdoor days.",
+      "generation_mode": "existing_asset",
+      "hashtags": [
+        "#TrulyBlue",
+        "#Eyewear",
+        "#Sunglasses",
+        "#SunnyStyle"
+      ],
+      "hook": "Bright day out? Let your frames do more.",
+      "post_type": "feed_or_story",
+      "posting_window": "09:00",
+      "preview_image_path": "reports/dave/daily/run-now/approval_dashboard/preview_media/card_1/feed_4x5.jpg",
+      "preview_story_path": "reports/dave/daily/run-now/approval_dashboard/preview_media/card_1/story_9x16.jpg",
+      "preview_video_path": "reports/dave/daily/run-now/approval_dashboard/reel_preview/video/feed_4x5_reel.mp4",
+      "reason": "Dave selected this from scored opportunities with a score of 91.",
+      "reject_action": "reject",
+      "status": "needs_approval",
+      "workflow_id": "d592bbd8-2116-423a-9137-1b1421ce6764"
+    },
+    {
+      "ai_visual_prompt": "",
+      "approve_action": "approve",
+      "asset_name": "Sahara.jpg",
+      "caption": "Sahara.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.",
+      "change_action": "request_change",
+      "cover_text": "SUN READY",
+      "cta": "Invite shoppers to choose a pair for bright outdoor days.",
+      "generation_mode": "existing_asset",
+      "hashtags": [
+        "#TrulyBlue",
+        "#Eyewear",
+        "#Sunglasses",
+        "#SunnyStyle"
+      ],
+      "hook": "Bright day out? Let your frames do more.",
+      "post_type": "feed_or_story",
+      "posting_window": "09:00",
+      "preview_image_path": "reports/dave/daily/run-now/approval_dashboard/preview_media/card_2/feed_4x5.jpg",
+      "preview_story_path": "reports/dave/daily/run-now/approval_dashboard/preview_media/card_2/story_9x16.jpg",
+      "reason": "Dave selected this from scored opportunities with a score of 91.",
+      "reject_action": "reject",
+      "status": "needs_approval",
+      "workflow_id": "f435438d-74d4-4875-a2c4-2ffa01c2abf6"
+    },
+    {
+      "ai_visual_prompt": "",
+      "approve_action": "approve",
+      "asset_name": "Phantom.jpg",
+      "caption": "Phantom.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.",
+      "change_action": "request_change",
+      "cover_text": "SUN READY",
+      "cta": "Invite shoppers to choose a pair for bright outdoor days.",
+      "generation_mode": "existing_asset",
+      "hashtags": [
+        "#TrulyBlue",
+        "#Eyewear",
+        "#Sunglasses",
+        "#SunnyStyle"
+      ],
+      "hook": "Bright day out? Let your frames do more.",
+      "post_type": "feed_or_story",
+      "posting_window": "09:00",
+      "preview_image_path": "reports/dave/daily/run-now/approval_dashboard/preview_media/card_3/feed_4x5.jpg",
+      "preview_story_path": "reports/dave/daily/run-now/approval_dashboard/preview_media/card_3/story_9x16.jpg",
+      "reason": "Dave selected this from scored opportunities with a score of 91.",
+      "reject_action": "reject",
+      "status": "needs_approval",
+      "workflow_id": "afcb86aa-1e74-421b-8570-23a0fac00e1e"
+    },
+    {
+      "ai_visual_prompt": "",
+      "approve_action": "approve",
+      "asset_name": "PantherSide.jpg",
+      "caption": "PantherSide.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.",
+      "change_action": "request_change",
+      "cover_text": "SUN READY",
+      "cta": "Invite shoppers to choose a pair for bright outdoor days.",
+      "generation_mode": "existing_asset",
+      "hashtags": [
+        "#TrulyBlue",
+        "#Eyewear",
+        "#Sunglasses",
+        "#SunnyStyle"
+      ],
+      "hook": "Bright day out? Let your frames do more.",
+      "post_type": "feed_or_story",
+      "posting_window": "09:00",
+      "preview_image_path": "reports/dave/daily/run-now/approval_dashboard/preview_media/card_4/feed_4x5.jpg",
+      "preview_story_path": "reports/dave/daily/run-now/approval_dashboard/preview_media/card_4/story_9x16.jpg",
+      "reason": "Dave selected this from scored opportunities with a score of 91.",
+      "reject_action": "reject",
+      "status": "needs_approval",
+      "workflow_id": "5fd41c2d-fc6d-4670-880a-7fea0e046407"
+    },
+    {
+      "ai_visual_prompt": "",
+      "approve_action": "approve",
+      "asset_name": "Nebula.jpg",
+      "caption": "Nebula.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.",
+      "change_action": "request_change",
+      "cover_text": "SUN READY",
+      "cta": "Invite shoppers to choose a pair for bright outdoor days.",
+      "generation_mode": "existing_asset",
+      "hashtags": [
+        "#TrulyBlue",
+        "#Eyewear",
+        "#Sunglasses",
+        "#SunnyStyle"
+      ],
+      "hook": "Bright day out? Let your frames do more.",
+      "post_type": "feed_or_story",
+      "posting_window": "09:00",
+      "preview_image_path": "reports/dave/daily/run-now/approval_dashboard/preview_media/card_5/feed_4x5.jpg",
+      "preview_story_path": "reports/dave/daily/run-now/approval_dashboard/preview_media/card_5/story_9x16.jpg",
+      "reason": "Dave selected this from scored opportunities with a score of 91.",
+      "reject_action": "reject",
+      "status": "needs_approval",
+      "workflow_id": "afe93756-f0aa-467b-b519-ce7c75685005"
+    }
+  ],
+  "approval_rule": "Dave may research, plan, generate, edit, and schedule drafts automatically; live posting still needs approval.",
+  "best_slots": [
+    {
+      "action": "make_with_existing_asset",
+      "asset_name": "SaharaSide.jpg",
+      "posting_window": "09:00",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    },
+    {
+      "action": "make_with_existing_asset",
+      "asset_name": "Sahara.jpg",
+      "posting_window": "09:00",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    },
+    {
+      "action": "make_with_existing_asset",
+      "asset_name": "Phantom.jpg",
+      "posting_window": "09:00",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    },
+    {
+      "action": "make_with_existing_asset",
+      "asset_name": "PantherSide.jpg",
+      "posting_window": "09:00",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    },
+    {
+      "action": "make_with_existing_asset",
+      "asset_name": "Nebula.jpg",
+      "posting_window": "09:00",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    }
+  ],
+  "brand": "TrulyBlue",
+  "created_at": "2026-07-03T15:22:40.846199+00:00",
+  "drive_asset_summary": {
+    "by_category": {
+      "accessory": 68,
+      "kids_glasses": 4,
+      "lifestyle_style": 29,
+      "reading_glasses": 21,
+      "sunglasses": 31
+    },
+    "by_media_kind": {
+      "image": 153
+    },
+    "total_assets_seen": 153
+  },
+  "editing_capabilities": {
+    "can_prepare_visuals": true,
+    "cover_text_planning": true,
+    "current_limit": "Video editing and fully designed AI visuals are planned capabilities; image resizing already works.",
+    "image_resize": true,
+    "music_mood_selection": true,
+    "story_feed_square_exports": true,
+    "subtitle_plan": true,
+    "video_reel_cut_plan": true
+  },
+  "generated_content": [
+    {
+      "ai_visual_prompt": "",
+      "asset_name": "SaharaSide.jpg",
+      "caption": "SaharaSide.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.",
+      "cover_text": "SUN READY",
+      "cta": "Invite shoppers to choose a pair for bright outdoor days.",
+      "generation_mode": "existing_asset",
+      "hashtags": [
+        "#TrulyBlue",
+        "#Eyewear",
+        "#Sunglasses",
+        "#SunnyStyle"
+      ],
+      "hook": "Bright day out? Let your frames do more.",
+      "post_type": "feed_or_story",
+      "posting_window": "09:00",
+      "reason": "Dave selected this from scored opportunities with a score of 91."
+    },
+    {
+      "ai_visual_prompt": "",
+      "asset_name": "Sahara.jpg",
+      "caption": "Sahara.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.",
+      "cover_text": "SUN READY",
+      "cta": "Invite shoppers to choose a pair for bright outdoor days.",
+      "generation_mode": "existing_asset",
+      "hashtags": [
+        "#TrulyBlue",
+        "#Eyewear",
+        "#Sunglasses",
+        "#SunnyStyle"
+      ],
+      "hook": "Bright day out? Let your frames do more.",
+      "post_type": "feed_or_story",
+      "posting_window": "09:00",
+      "reason": "Dave selected this from scored opportunities with a score of 91."
+    },
+    {
+      "ai_visual_prompt": "",
+      "asset_name": "Phantom.jpg",
+      "caption": "Phantom.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.",
+      "cover_text": "SUN READY",
+      "cta": "Invite shoppers to choose a pair for bright outdoor days.",
+      "generation_mode": "existing_asset",
+      "hashtags": [
+        "#TrulyBlue",
+        "#Eyewear",
+        "#Sunglasses",
+        "#SunnyStyle"
+      ],
+      "hook": "Bright day out? Let your frames do more.",
+      "post_type": "feed_or_story",
+      "posting_window": "09:00",
+      "reason": "Dave selected this from scored opportunities with a score of 91."
+    },
+    {
+      "ai_visual_prompt": "",
+      "asset_name": "PantherSide.jpg",
+      "caption": "PantherSide.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.",
+      "cover_text": "SUN READY",
+      "cta": "Invite shoppers to choose a pair for bright outdoor days.",
+      "generation_mode": "existing_asset",
+      "hashtags": [
+        "#TrulyBlue",
+        "#Eyewear",
+        "#Sunglasses",
+        "#SunnyStyle"
+      ],
+      "hook": "Bright day out? Let your frames do more.",
+      "post_type": "feed_or_story",
+      "posting_window": "09:00",
+      "reason": "Dave selected this from scored opportunities with a score of 91."
+    },
+    {
+      "ai_visual_prompt": "",
+      "asset_name": "Nebula.jpg",
+      "caption": "Nebula.jpg is being used for a outdoor glare post. Dave is leaning into this angle because current research says: Use sunny outdoor/glare angles for sunglasses assets.",
+      "cover_text": "SUN READY",
+      "cta": "Invite shoppers to choose a pair for bright outdoor days.",
+      "generation_mode": "existing_asset",
+      "hashtags": [
+        "#TrulyBlue",
+        "#Eyewear",
+        "#Sunglasses",
+        "#SunnyStyle"
+      ],
+      "hook": "Bright day out? Let your frames do more.",
+      "post_type": "feed_or_story",
+      "posting_window": "09:00",
+      "reason": "Dave selected this from scored opportunities with a score of 91."
+    }
+  ],
+  "learning_summary": {
+    "best_angle": "unknown",
+    "best_format": "unknown",
+    "best_hook_family": "unknown",
+    "best_posting_window": "unknown",
+    "next_changes": [
+      "Collect more live post results before changing strategy."
+    ],
+    "sample_size": 0
+  },
+  "market_recommendations": [
+    "Use sunny outdoor/glare angles for sunglasses assets."
+  ],
+  "marketer_name": "Dave",
+  "meta_publish_payloads": [],
+  "next_run_steps": [
+    "scan_drive_changes",
+    "refresh_market_research_if_due",
+    "score_content_opportunities",
+    "generate_or_edit_drafts",
+    "prepare_media",
+    "create_approval_cards",
+    "wait_for_posting_approval",
+    "adjust_next_posting_times_from_analytics"
+  ],
+  "posting_time_plan": {
+    "can_change_posting_times": true,
+    "mode": "exploration",
+    "reason": "No past post analytics yet, so Dave tests morning, midday, and evening windows.",
+    "recommended_windows": [
+      "09:00",
+      "12:30",
+      "18:00"
+    ]
+  },
+  "publish_queue": [],
+  "reel_plans": [
+    {
+      "ai_visual_prompt": "",
+      "asset_name": "SaharaSide.jpg",
+      "cover_text": "SUN READY",
+      "edit_mode": "concept_reel_from_existing_asset",
+      "edit_notes": [
+        "Build a short Reel concept even when the top asset started as feed/story.",
+        "Use the hook as opening text and the cover text as the first frame."
+      ],
+      "hook": "Bright day out? Let your frames do more.",
+      "target_aspect_ratio": "9:16",
+      "target_duration_seconds": 12
+    }
+  ],
+  "research_accuracy_plan": {
+    "accuracy_rule": "Dave should update research before important campaigns and should not rely forever on old patterns.",
+    "cadence": "weekly_plus_before_campaigns",
+    "minimum_sources": 4,
+    "quality_checks": [
+      "refresh competitor/source list",
+      "separate real source evidence from starter assumptions",
+      "prefer recent sources before campaign creation",
+      "store source URLs in the report so Tiaan can inspect them"
+    ]
+  },
+  "scored_opportunities": [
+    {
+      "action": "make_with_existing_asset",
+      "asset_id": "1UwdmNnMvZ98S6AQH7RFNeD0qyZNNqRJt",
+      "asset_name": "SaharaSide.jpg",
+      "backup_windows": [
+        "12:30",
+        "18:00"
+      ],
+      "best_posting_window": "09:00",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    },
+    {
+      "action": "make_with_existing_asset",
+      "asset_id": "11BC3p31lqRLBnByTiocfBaKTJmZ5USJb",
+      "asset_name": "Sahara.jpg",
+      "backup_windows": [
+        "12:30",
+        "18:00"
+      ],
+      "best_posting_window": "09:00",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    },
+    {
+      "action": "make_with_existing_asset",
+      "asset_id": "1W74jyv46skoFvAnT1b9Xs6dRWfVqN_fR",
+      "asset_name": "Phantom.jpg",
+      "backup_windows": [
+        "12:30",
+        "18:00"
+      ],
+      "best_posting_window": "09:00",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    },
+    {
+      "action": "make_with_existing_asset",
+      "asset_id": "1csPoXgldSdPKwQyNA9Eazd8Gt-LA7zk8",
+      "asset_name": "PantherSide.jpg",
+      "backup_windows": [
+        "12:30",
+        "18:00"
+      ],
+      "best_posting_window": "09:00",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    },
+    {
+      "action": "make_with_existing_asset",
+      "asset_id": "1f5pai3xq7Ra4pp9YNBOks3ZZjaAKE0uN",
+      "asset_name": "Nebula.jpg",
+      "backup_windows": [
+        "12:30",
+        "18:00"
+      ],
+      "best_posting_window": "09:00",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    },
+    {
+      "action": "make_with_existing_asset",
+      "asset_id": "1DsrgpvXlNXckhPtMaSmPFFIrInj0XWLr",
+      "asset_name": "MidSide.jpg",
+      "backup_windows": [
+        "12:30",
+        "18:00"
+      ],
+      "best_posting_window": "09:00",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    },
+    {
+      "action": "make_with_existing_asset",
+      "asset_id": "1hWxYAAV7EtfKqSg2ufpXLl0bWm2UPhs8",
+      "asset_name": "MidnightFront.jpg",
+      "backup_windows": [
+        "12:30",
+        "18:00"
+      ],
+      "best_posting_window": "09:00",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    },
+    {
+      "action": "make_with_existing_asset",
+      "asset_id": "1ASKsWB2Bpd6QzAohmZTkKgxBBcueMrin",
+      "asset_name": "GrizlySide.jpg",
+      "backup_windows": [
+        "12:30",
+        "18:00"
+      ],
+      "best_posting_window": "09:00",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 91
+    }
+  ],
+  "status": "daily_plan_created",
+  "top_opportunities": [
+    {
+      "asset_id": "1UwdmNnMvZ98S6AQH7RFNeD0qyZNNqRJt",
+      "asset_name": "SaharaSide.jpg",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 35
+    },
+    {
+      "asset_id": "11BC3p31lqRLBnByTiocfBaKTJmZ5USJb",
+      "asset_name": "Sahara.jpg",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 35
+    },
+    {
+      "asset_id": "1W74jyv46skoFvAnT1b9Xs6dRWfVqN_fR",
+      "asset_name": "Phantom.jpg",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 35
+    },
+    {
+      "asset_id": "1csPoXgldSdPKwQyNA9Eazd8Gt-LA7zk8",
+      "asset_name": "PantherSide.jpg",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 35
+    },
+    {
+      "asset_id": "1f5pai3xq7Ra4pp9YNBOks3ZZjaAKE0uN",
+      "asset_name": "Nebula.jpg",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 35
+    },
+    {
+      "asset_id": "1DsrgpvXlNXckhPtMaSmPFFIrInj0XWLr",
+      "asset_name": "MidSide.jpg",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 35
+    },
+    {
+      "asset_id": "1hWxYAAV7EtfKqSg2ufpXLl0bWm2UPhs8",
+      "asset_name": "MidnightFront.jpg",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 35
+    },
+    {
+      "asset_id": "1ASKsWB2Bpd6QzAohmZTkKgxBBcueMrin",
+      "asset_name": "GrizlySide.jpg",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_pillar": "outdoor glare and style",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "persona": "sun_outdoor",
+      "recommended_format": "feed_or_story",
+      "score": 35
+    }
+  ]
+}

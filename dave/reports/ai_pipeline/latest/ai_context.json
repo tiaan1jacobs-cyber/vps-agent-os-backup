@@ -1,0 +1,111 @@
+{
+  "ai_asset_analysis": {
+    "ai_metadata": {
+      "attempts": 1,
+      "completed_at": "2026-07-30T05:10:09.360562+00:00",
+      "input_digest": "7c8fe384dd69500a",
+      "latency_ms": 33440,
+      "model": "gemma3:4b",
+      "output_digest": "207445caa999eb65",
+      "prompt_version": "v2",
+      "provider": "ollama-openai-compatible",
+      "rules_version": "rules-v1",
+      "started_at": "2026-07-30T05:09:35.920191+00:00",
+      "status": "complete",
+      "worker": "asset_analysis"
+    },
+    "gaps": [
+      "No captions provided",
+      "Missing asset details",
+      "Limited video selection"
+    ],
+    "recommendations": [
+      "Add captions to videos",
+      "Expand media library",
+      "Develop promotional content"
+    ],
+    "selected_assets": [
+      "1.mp4",
+      "Oct 4.mp4",
+      "Oct 2.mp4",
+      "Snip 3.mp4",
+      "Snip 2.mp4"
+    ]
+  },
+  "ai_chain": {
+    "created_at": "2026-07-30T05:10:09.361309+00:00",
+    "handoffs": [
+      "ai_research \u2192 ai_strategy",
+      "ai_strategy + ai_asset_analysis \u2192 deterministic product eligibility and picker"
+    ],
+    "status": "complete"
+  },
+  "ai_research": {
+    "ai_metadata": {
+      "attempts": 1,
+      "completed_at": "2026-07-30T05:09:03.675542+00:00",
+      "input_digest": "592cf59e051cb9bc",
+      "latency_ms": 66201,
+      "model": "gemma3:4b",
+      "output_digest": "85757c6930b2c544",
+      "prompt_version": "v1",
+      "provider": "ollama-openai-compatible",
+      "rules_version": "rules-v1",
+      "started_at": "2026-07-30T05:07:57.474061+00:00",
+      "status": "complete",
+      "worker": "research"
+    },
+    "audience_problems": [
+      "Lack of engaging content formats for target audiences.",
+      "Potential misuse of claims regarding eye health."
+    ],
+    "confidence": "high",
+    "evidence_gaps": [
+      "Specific examples of TrulyBlue's successful reel campaigns.",
+      "Detailed audience segmentation data."
+    ],
+    "format_recommendations": [
+      "Short Reels (fast hooks)",
+      "Lens-wipe/accessory demos",
+      "Sunny outdoor asset angles"
+    ],
+    "opportunities": [
+      "Utilize trending 'viral reel hook' examples.",
+      "Demonstrate product utility through practical demonstrations.",
+      "Focus on comfort and routine benefits aligned with approved messaging."
+    ],
+    "summary": "High confidence in leveraging viral reel hook strategies and showcasing practical product use cases, focusing on comfort and routine improvement."
+  },
+  "ai_strategy": {
+    "ai_metadata": {
+      "attempts": 1,
+      "completed_at": "2026-07-30T05:09:35.918523+00:00",
+      "input_digest": "bb508e3f3d95590f",
+      "latency_ms": 32241,
+      "model": "gemma3:4b",
+      "output_digest": "e3ca88e54a25290b",
+      "prompt_version": "v2",
+      "provider": "ollama-openai-compatible",
+      "rules_version": "rules-v1",
+      "started_at": "2026-07-30T05:09:03.676805+00:00",
+      "status": "complete",
+      "worker": "strategy"
+    },
+    "audience": [
+      "Young Professionals",
+      "Parents",
+      "Reading Enthusiasts"
+    ],
+    "objective": "Promote TrulyBlue products by highlighting eye strain reduction and visual comfort benefits.",
+    "priority_angles": [
+      "Reduce Eye Strain",
+      "Improved Sleep",
+      "Enhanced Visual Comfort"
+    ],
+    "risks": [
+      "Asset Verification Issues",
+      "Reel Performance Uncertainty",
+      "Brand Compliance Concerns"
+    ]
+  }
+}

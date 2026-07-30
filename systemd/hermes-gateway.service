@@ -1,0 +1,21 @@
+[Unit]
+Description=Hermes / JARVIS messaging gateway
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/root
+Environment=HERMES_HOME=/root/.hermes/profiles/personal
+Environment=HERMES_PROFILE=personal
+ExecStart=/usr/local/lib/hermes-agent/venv/bin/hermes --profile personal gateway run --replace
+Restart=always
+RestartSec=5
+# Gateway drain_timeout is 180s; give systemd headroom so it doesn't SIGKILL mid-drain
+TimeoutStopSec=210
+User=root
+StandardOutput=append:/var/log/hermes-gateway.log
+StandardError=append:/var/log/hermes-gateway.log
+
+[Install]
+WantedBy=multi-user.target

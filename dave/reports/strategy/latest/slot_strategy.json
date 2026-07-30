@@ -1,0 +1,46 @@
+{
+  "best_angle": "visual_comfort",
+  "best_format": "feed_post",
+  "best_posting_window": "unknown",
+  "created_at": "2026-07-30T05:07:57.433486+00:00",
+  "posts_per_day": 2,
+  "rule": "Use current account evidence when available; otherwise use a balanced test mix and do not claim a winner.",
+  "slots": [
+    {
+      "asset_roles": [
+        "instagram_content",
+        "product_candidate"
+      ],
+      "edit_recipe": [
+        "9:16 crop",
+        "short overlay",
+        "poll_or_question",
+        "story_sequence"
+      ],
+      "format": "story",
+      "purpose": "daily touchpoint and useful/interactive content",
+      "recommended_time": "08:00",
+      "slot": "morning_story",
+      "strategy_source": "composio_instagram_analytics"
+    },
+    {
+      "asset_roles": [
+        "instagram_content",
+        "product_candidate"
+      ],
+      "edit_recipe": [
+        "strong opening frame",
+        "profile_grid cover",
+        "4:5 or 9:16 output",
+        "clear CTA"
+      ],
+      "format": "feed_post",
+      "purpose": "reach and profile-grid growth",
+      "recommended_time": "18:00",
+      "slot": "evening_main_post",
+      "strategy_source": "safe_test_default"
+    }
+  ],
+  "status": "complete",
+  "strategy_source": "composio_instagram_analytics"
+}

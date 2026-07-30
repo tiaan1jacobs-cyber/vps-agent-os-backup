@@ -1,0 +1,20 @@
+[Unit]
+Description=Tiaan JARVIS / Agentic OS dashboard (Next.js)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/tiaan-os/super-agent-os/source
+Environment=NODE_ENV=production
+Environment=PORT=3737
+# Bind to the Tailscale IP so it's reachable across the tailnet
+ExecStart=/opt/node22/bin/node node_modules/next/dist/bin/next start -H 100.66.201.125 -p 3737
+Restart=always
+RestartSec=3
+User=root
+StandardOutput=append:/var/log/jarvis-os.log
+StandardError=append:/var/log/jarvis-os.log
+
+[Install]
+WantedBy=multi-user.target

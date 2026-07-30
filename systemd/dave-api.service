@@ -1,0 +1,17 @@
+[Unit]
+Description=Dave Marketing OS API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/Dave-Marketing-OS
+Environment=PYTHONPATH=/opt/Dave-Marketing-OS
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/Dave-Marketing-OS/.venv/bin/python /opt/Dave-Marketing-OS/scripts/run_dave_dashboard_api.py --host 127.0.0.1 --port 8000
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

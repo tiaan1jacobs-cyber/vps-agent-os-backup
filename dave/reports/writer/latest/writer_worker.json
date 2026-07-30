@@ -1,0 +1,860 @@
+{
+  "ai_required": true,
+  "brand": "TrulyBlue",
+  "created_at": "2026-07-30T05:17:44.345468+00:00",
+  "draft_count": 5,
+  "drafts": [
+    {
+      "ai_metadata": {
+        "attempts": 1,
+        "completed_at": "2026-07-30T05:11:41.499052+00:00",
+        "input_digest": "07467116cdc90ecf",
+        "latency_ms": 92120,
+        "model": "gemma3:4b",
+        "output_digest": "a57517dd3967c4aa",
+        "prompt_version": "v3",
+        "provider": "ollama-openai-compatible",
+        "rules_version": "rules-v1",
+        "started_at": "2026-07-30T05:10:09.379059+00:00",
+        "status": "complete",
+        "worker": "writer"
+      },
+      "ai_review": {
+        "ai_metadata": {
+          "attempts": 1,
+          "completed_at": "2026-07-30T05:18:16.859622+00:00",
+          "input_digest": "dfdaf4b97e70e8c2",
+          "latency_ms": 32514,
+          "model": "gemma3:4b",
+          "output_digest": "fae2f64fa76a189e",
+          "prompt_version": "v2",
+          "provider": "ollama-openai-compatible",
+          "rules_version": "rules-v1",
+          "started_at": "2026-07-30T05:17:44.345539+00:00",
+          "status": "complete",
+          "worker": "review"
+        },
+        "asset_match_ok": true,
+        "brand_quality_ok": true,
+        "claim_flags": [
+          3
+        ],
+        "confidence": "High",
+        "passed": true,
+        "platform_ok": true,
+        "product_status_ok": false,
+        "reasons": [
+          "High-quality image",
+          "Clear value proposition",
+          "Relevant hashtags"
+        ],
+        "required_changes": []
+      },
+      "alt_text": "Stylish sunglasses protecting eyes from bright sunlight.",
+      "asset_id": "1z2DXtVQR_wLwtuy2kQO-MTcLbRi0C-l-",
+      "asset_name": "Screenshot_20240424_093814_Instagram (002).jpg",
+      "caption": "Long days outside? Protect your vision with our sunglasses! Reduce eye strain and enjoy comfortable visual comfort all day long.",
+      "caption_variants": [
+        "Morning drive, lunch outside, golden hour. TrulyBlue polarised sunglasses is ready for the whole bright-day itinerary.",
+        "The sun is doing the most. TrulyBlue polarised sunglasses keeps the bright-day look sharp without making the outfit work too hard.",
+        "You can tell a good sunny-day pair by what happens when the light hits. TrulyBlue polarised sunglasses keeps the look clean and the view comfortable."
+      ],
+      "category": "sunglasses",
+      "cover_text": "Find your perfect pair today!",
+      "cta": "Shop Now & See Clearly!",
+      "cta_variants": [
+        "Shop Now & See Clearly!"
+      ],
+      "drive_url": "https://drive.google.com/file/d/1z2DXtVQR_wLwtuy2kQO-MTcLbRi0C-l-/view?usp=drivesdk",
+      "edit_plan": {
+        "media_kind": "image",
+        "steps": [
+          {
+            "detail": "Boost contrast, colour, and sharpness for a cleaner product look.",
+            "step": "auto_enhance"
+          },
+          {
+            "detail": "Upscale to at least 1080px on the short edge with high-quality resampling.",
+            "step": "upscale_if_small"
+          },
+          {
+            "detail": "Center-weighted crop toward the product for each Instagram ratio.",
+            "step": "smart_crop"
+          },
+          {
+            "detail": "Slightly warm the tone to match a sunny outdoor mood.",
+            "step": "warm_tone"
+          }
+        ],
+        "target_ratio": "4:5 feed / 9:16 story"
+      },
+      "generation_mode": "ai_model",
+      "hashtags": [
+        "#sunglasses",
+        "#visualcomfort",
+        "#eyeprotection",
+        "#reduceeyeStrain",
+        "#outdoorstyle"
+      ],
+      "hook": "Shield your eyes from the glare. \ud83d\ude0e",
+      "hook_variants": [
+        "Shield your eyes from the glare. \ud83d\ude0e"
+      ],
+      "is_lifestyle": false,
+      "learning_summary": {
+        "picker_reasons": [
+          "product-only reference penalty; prefer true content assets",
+          "owner approved angle outdoor_glare",
+          "matches priority angle outdoor_glare",
+          "supports shop-pair CTA direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family screenshot_20240424_093814_instagram (002)"
+        ],
+        "visible_notes": [
+          "product-only reference penalty; prefer true content assets",
+          "owner approved angle outdoor_glare",
+          "matches priority angle outdoor_glare",
+          "supports shop-pair CTA direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family screenshot_20240424_093814_instagram (002)"
+        ],
+        "writer_learning_applied": false,
+        "writer_learning_guidance": []
+      },
+      "local_path": "",
+      "mime_type": "image/jpeg",
+      "path": "FBI Trulyblue/SUNGLASSES/Screenshot_20240424_093814_Instagram (002).jpg",
+      "post_type": "story",
+      "posting_window": "12:30",
+      "quality_check": {
+        "issues": [],
+        "passed": true
+      },
+      "reason": "Written specifically for TrulyBlue polarised sunglasses (polarised sunglasses) using the outdoor_glare angle.",
+      "writer_metadata": {
+        "cta_direction": [
+          "comfort",
+          "learn_more",
+          "routine_addon",
+          "shop_pair"
+        ],
+        "evidence_strength": "high",
+        "learning_applied": false,
+        "learning_guidance": [],
+        "music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+        "picker_reasons": [
+          "product-only reference penalty; prefer true content assets",
+          "owner approved angle outdoor_glare",
+          "matches priority angle outdoor_glare",
+          "supports shop-pair CTA direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family screenshot_20240424_093814_instagram (002)"
+        ],
+        "post_index": 0,
+        "posting_window_source": "default_post_type_window",
+        "priority_angles": [
+          "outdoor_glare",
+          "screen_time_relief",
+          "style_lifestyle"
+        ],
+        "product_traits": {
+          "color": "",
+          "display_name": "TrulyBlue polarised sunglasses",
+          "product": "polarised sunglasses"
+        },
+        "source_edit_mode": "story_cover_refresh",
+        "source_writer_brief": "Write captions and CTA variants for Screenshot_20240424_093814_Instagram (002).jpg using the outdoor_glare angle and the CTA direction: Invite shoppers to choose a pair for bright outdoor days."
+      },
+      "writer_prompt": "You are Dave's Instagram copywriter for TrulyBlue.\n\nWrite one post that sounds like a sharp human brand manager who has actually watched the asset.\n\nFor every asset, use the handoff fields: visual role, audience, problem, content angle, product trait, format, and CTA direction. Never write from the filename alone. Never mention internal filenames such as Snip 1, Full, Screenshot, removebg, campaign names, or card numbers. If the name is internal, use the honest public product category from the handoff, such as TrulyBlue screen glasses or TrulyBlue polarised sunglasses.\n\nCopy structure:\n- Hook: a specific, scroll-stopping situation or observation; do not start with a file name.\n- Caption: natural spoken language with a concrete scene, one useful/product-specific point, and no template filler.\n- CTA: one human next action matched to the format: comment, save, share, visit profile, or shop.\n- Hashtags: 3\u20136 relevant tags based on the audience and angle, not a generic block.\n\nRules:\n- Every asset gets a different creative idea, not just a different product name. Hooks, captions, and CTAs must be unique across the batch.\n- Sound South African, confident, practical, stylish and lightly witty where it fits.\n- Do not say \u201ctap to see\u201d, \u201cclick below\u201d, \u201cthis product is being used for\u201d, \u201cfits your workday\u201d, \u201cwas made for days like this\u201d, \u201clink in bio\u201d, or other internal/test-card language.\n- Do not make medical, guaranteed, clinical, or unsupported performance claims.\n- Keep the first two caption lines strong before Instagram's \u201cmore\u201d fold.\n- Keep Reels concise; use a question or action when it genuinely earns engagement.\n- Never use a generic filler sentence such as \u201ckeeps the look clean\u201d without naming the scene, audience problem, or useful product point.\n"
+    },
+    {
+      "ai_metadata": {
+        "attempts": 1,
+        "completed_at": "2026-07-30T05:13:07.201491+00:00",
+        "input_digest": "bf93e572083a5fcb",
+        "latency_ms": 85701,
+        "model": "gemma3:4b",
+        "output_digest": "dd88760fca2aea97",
+        "prompt_version": "v3",
+        "provider": "ollama-openai-compatible",
+        "rules_version": "rules-v1",
+        "started_at": "2026-07-30T05:11:41.500178+00:00",
+        "status": "complete",
+        "worker": "writer"
+      },
+      "ai_review": {
+        "ai_metadata": {
+          "attempts": 1,
+          "completed_at": "2026-07-30T05:18:52.140519+00:00",
+          "input_digest": "1563862a2c83cec4",
+          "latency_ms": 35280,
+          "model": "gemma3:4b",
+          "output_digest": "7c2678265bf1e1bc",
+          "prompt_version": "v2",
+          "provider": "ollama-openai-compatible",
+          "rules_version": "rules-v1",
+          "started_at": "2026-07-30T05:18:16.859895+00:00",
+          "status": "complete",
+          "worker": "review"
+        },
+        "asset_match_ok": false,
+        "brand_quality_ok": true,
+        "claim_flags": [
+          "Banned claim - 'reduce eye strain'",
+          "Brand rule violation - missing product name.",
+          "Platform requirement - alt text needs refinement."
+        ],
+        "confidence": "high",
+        "passed": true,
+        "platform_ok": false,
+        "product_status_ok": false,
+        "reasons": [
+          "Product ineligible - requires approval.",
+          "Caption lacks specific details.",
+          "Asset metadata incomplete."
+        ],
+        "required_changes": [
+          "Update product eligibility to 'true'.",
+          "Expand caption with benefit specifics.",
+          "Add visual role description."
+        ]
+      },
+      "alt_text": "Stylish sunglasses protecting eyes from bright sunlight.",
+      "asset_id": "1WZZ0pBJSTmRfaNuJwumkRLkJ1feAUu-n",
+      "asset_name": "fotor-20240409102437-removebg-preview.png",
+      "caption": "Beat the sun in style! Our sunglasses reduce eye strain and provide enhanced visual comfort for all your outdoor adventures. Enjoy clear vision and lasting protection.",
+      "caption_variants": [
+        "Morning drive, lunch outside, golden hour. TrulyBlue polarised sunglasses is ready for the whole bright-day itinerary.",
+        "The sun is doing the most. TrulyBlue polarised sunglasses keeps the bright-day look sharp without making the outfit work too hard.",
+        "You can tell a good sunny-day pair by what happens when the light hits. TrulyBlue polarised sunglasses keeps the look clean and the view comfortable."
+      ],
+      "category": "sunglasses",
+      "cover_text": "TrueBlue Sunglasses: Comfort and Clarity for Every Day",
+      "cta": "Shop Now & See Clearly!",
+      "cta_variants": [
+        "Shop Now & See Clearly!"
+      ],
+      "drive_url": "https://drive.google.com/file/d/1WZZ0pBJSTmRfaNuJwumkRLkJ1feAUu-n/view?usp=drivesdk",
+      "edit_plan": {
+        "media_kind": "image",
+        "steps": [
+          {
+            "detail": "Boost contrast, colour, and sharpness for a cleaner product look.",
+            "step": "auto_enhance"
+          },
+          {
+            "detail": "Upscale to at least 1080px on the short edge with high-quality resampling.",
+            "step": "upscale_if_small"
+          },
+          {
+            "detail": "Center-weighted crop toward the product for each Instagram ratio.",
+            "step": "smart_crop"
+          },
+          {
+            "detail": "Slightly warm the tone to match a sunny outdoor mood.",
+            "step": "warm_tone"
+          }
+        ],
+        "target_ratio": "4:5 feed / 9:16 story"
+      },
+      "generation_mode": "ai_model",
+      "hashtags": [
+        "#sunglasses",
+        "#visualcomfort",
+        "#eyeprotection",
+        "#outdoorstyle",
+        "#reduceeyestrain"
+      ],
+      "hook": "Shield your eyes from the glare. \ud83d\ude0e",
+      "hook_variants": [
+        "Shield your eyes from the glare. \ud83d\ude0e"
+      ],
+      "is_lifestyle": false,
+      "learning_summary": {
+        "picker_reasons": [
+          "product-only reference penalty; prefer true content assets",
+          "owner approved angle outdoor_glare",
+          "matches priority angle outdoor_glare",
+          "supports shop-pair CTA direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family fotor_20240409102437_removebg_preview"
+        ],
+        "visible_notes": [
+          "product-only reference penalty; prefer true content assets",
+          "owner approved angle outdoor_glare",
+          "matches priority angle outdoor_glare",
+          "supports shop-pair CTA direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family fotor_20240409102437_removebg_preview"
+        ],
+        "writer_learning_applied": false,
+        "writer_learning_guidance": []
+      },
+      "local_path": "",
+      "mime_type": "image/png",
+      "path": "FBI Trulyblue/SUNGLASSES/fotor-20240409102437-removebg-preview.png",
+      "post_type": "story",
+      "posting_window": "13:15",
+      "quality_check": {
+        "issues": [],
+        "passed": true
+      },
+      "reason": "Written specifically for TrulyBlue polarised sunglasses (polarised sunglasses) using the outdoor_glare angle.",
+      "writer_metadata": {
+        "cta_direction": [
+          "comfort",
+          "learn_more",
+          "routine_addon",
+          "shop_pair"
+        ],
+        "evidence_strength": "high",
+        "learning_applied": false,
+        "learning_guidance": [],
+        "music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+        "picker_reasons": [
+          "product-only reference penalty; prefer true content assets",
+          "owner approved angle outdoor_glare",
+          "matches priority angle outdoor_glare",
+          "supports shop-pair CTA direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family fotor_20240409102437_removebg_preview"
+        ],
+        "post_index": 1,
+        "posting_window_source": "default_post_type_window",
+        "priority_angles": [
+          "outdoor_glare",
+          "screen_time_relief",
+          "style_lifestyle"
+        ],
+        "product_traits": {
+          "color": "",
+          "display_name": "TrulyBlue polarised sunglasses",
+          "product": "polarised sunglasses"
+        },
+        "source_edit_mode": "story_cover_refresh",
+        "source_writer_brief": "Write captions and CTA variants for fotor-20240409102437-removebg-preview.png using the outdoor_glare angle and the CTA direction: Invite shoppers to choose a pair for bright outdoor days."
+      },
+      "writer_prompt": "You are Dave's Instagram copywriter for TrulyBlue.\n\nWrite one post that sounds like a sharp human brand manager who has actually watched the asset.\n\nFor every asset, use the handoff fields: visual role, audience, problem, content angle, product trait, format, and CTA direction. Never write from the filename alone. Never mention internal filenames such as Snip 1, Full, Screenshot, removebg, campaign names, or card numbers. If the name is internal, use the honest public product category from the handoff, such as TrulyBlue screen glasses or TrulyBlue polarised sunglasses.\n\nCopy structure:\n- Hook: a specific, scroll-stopping situation or observation; do not start with a file name.\n- Caption: natural spoken language with a concrete scene, one useful/product-specific point, and no template filler.\n- CTA: one human next action matched to the format: comment, save, share, visit profile, or shop.\n- Hashtags: 3\u20136 relevant tags based on the audience and angle, not a generic block.\n\nRules:\n- Every asset gets a different creative idea, not just a different product name. Hooks, captions, and CTAs must be unique across the batch.\n- Sound South African, confident, practical, stylish and lightly witty where it fits.\n- Do not say \u201ctap to see\u201d, \u201cclick below\u201d, \u201cthis product is being used for\u201d, \u201cfits your workday\u201d, \u201cwas made for days like this\u201d, \u201clink in bio\u201d, or other internal/test-card language.\n- Do not make medical, guaranteed, clinical, or unsupported performance claims.\n- Keep the first two caption lines strong before Instagram's \u201cmore\u201d fold.\n- Keep Reels concise; use a question or action when it genuinely earns engagement.\n- Never use a generic filler sentence such as \u201ckeeps the look clean\u201d without naming the scene, audience problem, or useful product point.\n"
+    },
+    {
+      "ai_metadata": {
+        "attempts": 1,
+        "completed_at": "2026-07-30T05:14:41.240202+00:00",
+        "input_digest": "782449534f77ca7f",
+        "latency_ms": 94036,
+        "model": "gemma3:4b",
+        "output_digest": "e1380fa61e4db47e",
+        "prompt_version": "v3",
+        "provider": "ollama-openai-compatible",
+        "rules_version": "rules-v1",
+        "started_at": "2026-07-30T05:13:07.204189+00:00",
+        "status": "complete",
+        "worker": "writer"
+      },
+      "ai_review": {
+        "ai_metadata": {
+          "attempts": 1,
+          "completed_at": "2026-07-30T05:19:17.186860+00:00",
+          "input_digest": "45cdd149d938d3d9",
+          "latency_ms": 25045,
+          "model": "gemma3:4b",
+          "output_digest": "dcb98db332e50684",
+          "prompt_version": "v2",
+          "provider": "ollama-openai-compatible",
+          "rules_version": "rules-v1",
+          "started_at": "2026-07-30T05:18:52.140856+00:00",
+          "status": "complete",
+          "worker": "review"
+        },
+        "asset_match_ok": false,
+        "brand_quality_ok": true,
+        "claim_flags": [
+          "banned_claims",
+          "product_ineligibility",
+          "missing_metadata"
+        ],
+        "confidence": "high",
+        "passed": true,
+        "platform_ok": true,
+        "product_status_ok": false,
+        "reasons": [
+          "Product ineligible - requires FDA approval.",
+          "Caption contains banned claim 'protect your vision'.",
+          "Asset lacks visual role definition."
+        ],
+        "required_changes": [
+          "Update product eligibility to 'false'.",
+          "Revise caption to remove prohibited claims.",
+          "Define visual role for the asset."
+        ]
+      },
+      "alt_text": "Stylish sunglasses protecting eyes from bright sunlight outdoors.",
+      "asset_id": "1yBtfEQiSzqNBVVVK4uzrv50u-rnYqbfk",
+      "asset_name": "1.mp4",
+      "caption": "Beat the sun with our sunglasses! Reduce eye strain and enjoy enhanced visual comfort for all your outdoor adventures. Protect your vision today.",
+      "caption_variants": [
+        "The best desk setup is the one you actually use. Add TrulyBlue screen glasses to the routine that starts when the laptop opens.",
+        "Tabs, meetings, messages, repeat. TrulyBlue screen glasses brings visual comfort to the desk setup without taking over your look.",
+        "When the screen day runs long, TrulyBlue screen glasses keeps visual comfort part of the routine from first login to last scroll."
+      ],
+      "category": "reading_glasses",
+      "cover_text": "Comfortable Vision, All Day Long",
+      "cta": "Shop Now & See Clearly!",
+      "cta_variants": [
+        "Shop Now & See Clearly!"
+      ],
+      "drive_url": "https://drive.google.com/file/d/1yBtfEQiSzqNBVVVK4uzrv50u-rnYqbfk/view?usp=drivesdk",
+      "edit_plan": {
+        "media_kind": "video",
+        "steps": [
+          {
+            "detail": "Trim to the first 15 seconds (strongest opening).",
+            "step": "clip"
+          },
+          {
+            "detail": "Scale and pad to 1080x1920 for Reels.",
+            "step": "scale_9x16"
+          },
+          {
+            "detail": "Normalize loudness for consistent playback.",
+            "step": "normalize_audio"
+          }
+        ],
+        "target_duration_seconds": 15,
+        "target_ratio": "9:16"
+      },
+      "generation_mode": "ai_model",
+      "hashtags": [
+        "#sunglasses",
+        "#visualcomfort",
+        "#eyeprotection",
+        "#outdoorstyle",
+        "#glareprotection"
+      ],
+      "hook": "Shield your eyes from the glare. \ud83d\ude0e",
+      "hook_variants": [
+        "Shield your eyes from the glare. \ud83d\ude0e"
+      ],
+      "is_lifestyle": false,
+      "learning_summary": {
+        "picker_reasons": [
+          "fits priority short-form reel direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family 1"
+        ],
+        "visible_notes": [
+          "fits priority short-form reel direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family 1",
+          "1.mp4: Written specifically for 1 (frames) using the screen_comfort angle. Updated from owner feedback in the learning report.",
+          "GLASSES LENS WIPES 30'S X 10.jpg: Built from edit plan for GLASSES LENS WIPES 30'S X 10.jpg using the eyewear_care angle.",
+          "LENS WIPES 100 PACK.jpg: Built from edit plan for LENS WIPES 100 PACK.jpg using the eyewear_care angle.",
+          "LENS_WIPES_100_S-removebg-preview.png: Built from edit plan for LENS_WIPES_100_S-removebg-preview.png using the eyewear_care angle."
+        ],
+        "writer_learning_applied": true,
+        "writer_learning_guidance": [
+          "1.mp4: Written specifically for 1 (frames) using the screen_comfort angle. Updated from owner feedback in the learning report.",
+          "GLASSES LENS WIPES 30'S X 10.jpg: Built from edit plan for GLASSES LENS WIPES 30'S X 10.jpg using the eyewear_care angle.",
+          "LENS WIPES 100 PACK.jpg: Built from edit plan for LENS WIPES 100 PACK.jpg using the eyewear_care angle.",
+          "LENS_WIPES_100_S-removebg-preview.png: Built from edit plan for LENS_WIPES_100_S-removebg-preview.png using the eyewear_care angle."
+        ]
+      },
+      "local_path": "",
+      "mime_type": "",
+      "path": "",
+      "post_type": "reel",
+      "posting_window": "18:00",
+      "quality_check": {
+        "issues": [],
+        "passed": true
+      },
+      "reason": "Written specifically for TrulyBlue screen glasses (screen glasses) using the screen_comfort angle. Updated from owner feedback in the learning report.",
+      "writer_metadata": {
+        "cta_direction": [
+          "comfort",
+          "learn_more",
+          "routine_addon",
+          "shop_pair"
+        ],
+        "evidence_strength": "high",
+        "learning_applied": true,
+        "learning_guidance": [
+          "1.mp4: Written specifically for 1 (frames) using the screen_comfort angle. Updated from owner feedback in the learning report.",
+          "GLASSES LENS WIPES 30'S X 10.jpg: Built from edit plan for GLASSES LENS WIPES 30'S X 10.jpg using the eyewear_care angle.",
+          "LENS WIPES 100 PACK.jpg: Built from edit plan for LENS WIPES 100 PACK.jpg using the eyewear_care angle.",
+          "LENS_WIPES_100_S-removebg-preview.png: Built from edit plan for LENS_WIPES_100_S-removebg-preview.png using the eyewear_care angle."
+        ],
+        "music_direction": "focused, calm, productive; light ambient or workday music",
+        "picker_reasons": [
+          "fits priority short-form reel direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family 1"
+        ],
+        "post_index": 2,
+        "posting_window_source": "default_post_type_window",
+        "priority_angles": [
+          "outdoor_glare",
+          "screen_time_relief",
+          "style_lifestyle"
+        ],
+        "product_traits": {
+          "color": "",
+          "display_name": "TrulyBlue screen glasses",
+          "product": "screen glasses"
+        },
+        "source_edit_mode": "story_cover_refresh",
+        "source_writer_brief": "Write captions and CTA variants for 1.mp4 using the screen_comfort angle and the CTA direction: Invite screen-heavy workers to upgrade everyday visual comfort."
+      },
+      "writer_prompt": "You are Dave's Instagram copywriter for TrulyBlue.\n\nWrite one post that sounds like a sharp human brand manager who has actually watched the asset.\n\nFor every asset, use the handoff fields: visual role, audience, problem, content angle, product trait, format, and CTA direction. Never write from the filename alone. Never mention internal filenames such as Snip 1, Full, Screenshot, removebg, campaign names, or card numbers. If the name is internal, use the honest public product category from the handoff, such as TrulyBlue screen glasses or TrulyBlue polarised sunglasses.\n\nCopy structure:\n- Hook: a specific, scroll-stopping situation or observation; do not start with a file name.\n- Caption: natural spoken language with a concrete scene, one useful/product-specific point, and no template filler.\n- CTA: one human next action matched to the format: comment, save, share, visit profile, or shop.\n- Hashtags: 3\u20136 relevant tags based on the audience and angle, not a generic block.\n\nRules:\n- Every asset gets a different creative idea, not just a different product name. Hooks, captions, and CTAs must be unique across the batch.\n- Sound South African, confident, practical, stylish and lightly witty where it fits.\n- Do not say \u201ctap to see\u201d, \u201cclick below\u201d, \u201cthis product is being used for\u201d, \u201cfits your workday\u201d, \u201cwas made for days like this\u201d, \u201clink in bio\u201d, or other internal/test-card language.\n- Do not make medical, guaranteed, clinical, or unsupported performance claims.\n- Keep the first two caption lines strong before Instagram's \u201cmore\u201d fold.\n- Keep Reels concise; use a question or action when it genuinely earns engagement.\n- Never use a generic filler sentence such as \u201ckeeps the look clean\u201d without naming the scene, audience problem, or useful product point.\n"
+    },
+    {
+      "ai_metadata": {
+        "attempts": 1,
+        "completed_at": "2026-07-30T05:16:06.740977+00:00",
+        "input_digest": "7995554399b9a31c",
+        "latency_ms": 85500,
+        "model": "gemma3:4b",
+        "output_digest": "96b86a04fe8cf111",
+        "prompt_version": "v3",
+        "provider": "ollama-openai-compatible",
+        "rules_version": "rules-v1",
+        "started_at": "2026-07-30T05:14:41.240605+00:00",
+        "status": "complete",
+        "worker": "writer"
+      },
+      "ai_review": {
+        "ai_metadata": {
+          "attempts": 1,
+          "completed_at": "2026-07-30T05:19:37.928341+00:00",
+          "input_digest": "a6f58e776180039e",
+          "latency_ms": 20740,
+          "model": "gemma3:4b",
+          "output_digest": "1bfafc376e6540df",
+          "prompt_version": "v2",
+          "provider": "ollama-openai-compatible",
+          "rules_version": "rules-v1",
+          "started_at": "2026-07-30T05:19:17.187484+00:00",
+          "status": "complete",
+          "worker": "review"
+        },
+        "asset_match_ok": false,
+        "brand_quality_ok": true,
+        "claim_flags": [
+          "banned claim - 'enhanced visual comfort'"
+        ],
+        "confidence": "low",
+        "passed": false,
+        "platform_ok": false,
+        "product_status_ok": false,
+        "reasons": [
+          "caption too long",
+          "product ineligible",
+          "missing asset category"
+        ],
+        "required_changes": [
+          "shorten caption",
+          "update product eligibility",
+          "specify asset category"
+        ]
+      },
+      "alt_text": "Close-up of a person wearing stylish blue sunglasses outdoors on a sunny day.",
+      "asset_id": "1z7nzeDXbGgD-f9ayYr9PtAw767PHDy_K",
+      "asset_name": "Oct 4.mp4",
+      "caption": "Long days outside? Protect your vision with our sunglasses! Reduce eye strain and enjoy comfortable visual comfort all day long. \u2728 Our trulyBlue lenses are designed to provide enhanced visual comfort, perfect for any adventure.",
+      "caption_variants": [
+        "Tabs, meetings, messages, repeat. TrulyBlue screen glasses brings visual comfort to the desk setup without taking over your look.",
+        "When the screen day runs long, TrulyBlue screen glasses keeps visual comfort part of the routine from first login to last scroll.",
+        "One more email? Make the view more comfortable before you open it. TrulyBlue screen glasses is a practical addition to a screen-heavy day."
+      ],
+      "category": "reading_glasses",
+      "cover_text": "TrueBlue: Comfort for Your Eyes",
+      "cta": "Shop Now & See Clearly!",
+      "cta_variants": [
+        "Shop Now & See Clearly!"
+      ],
+      "drive_url": "https://drive.google.com/file/d/1z7nzeDXbGgD-f9ayYr9PtAw767PHDy_K/view?usp=drivesdk",
+      "edit_plan": {
+        "media_kind": "video",
+        "steps": [
+          {
+            "detail": "Trim to the first 15 seconds (strongest opening).",
+            "step": "clip"
+          },
+          {
+            "detail": "Scale and pad to 1080x1920 for Reels.",
+            "step": "scale_9x16"
+          },
+          {
+            "detail": "Normalize loudness for consistent playback.",
+            "step": "normalize_audio"
+          }
+        ],
+        "target_duration_seconds": 15,
+        "target_ratio": "9:16"
+      },
+      "generation_mode": "ai_model",
+      "hashtags": [
+        "#sunglasses",
+        "#visualcomfort",
+        "#eyewear",
+        "#protectyourvision",
+        "#outdoorstyle"
+      ],
+      "hook": "Shield your eyes from the glare. \ud83d\ude0e",
+      "hook_variants": [
+        "Shield your eyes from the glare. \ud83d\ude0e"
+      ],
+      "is_lifestyle": false,
+      "learning_summary": {
+        "picker_reasons": [
+          "fits priority short-form reel direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family oct 4"
+        ],
+        "visible_notes": [
+          "fits priority short-form reel direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family oct 4"
+        ],
+        "writer_learning_applied": false,
+        "writer_learning_guidance": []
+      },
+      "local_path": "",
+      "mime_type": "",
+      "path": "",
+      "post_type": "reel",
+      "posting_window": "19:00",
+      "quality_check": {
+        "issues": [
+          "caption too long for reel",
+          "shorten caption",
+          "update product eligibility",
+          "specify asset category"
+        ],
+        "passed": false
+      },
+      "reason": "Written specifically for TrulyBlue screen glasses (screen glasses) using the screen_comfort angle.",
+      "writer_metadata": {
+        "cta_direction": [
+          "comfort",
+          "learn_more",
+          "routine_addon",
+          "shop_pair"
+        ],
+        "evidence_strength": "high",
+        "learning_applied": false,
+        "learning_guidance": [],
+        "music_direction": "focused, calm, productive; light ambient or workday music",
+        "picker_reasons": [
+          "fits priority short-form reel direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family oct 4"
+        ],
+        "post_index": 3,
+        "posting_window_source": "default_post_type_window",
+        "priority_angles": [
+          "outdoor_glare",
+          "screen_time_relief",
+          "style_lifestyle"
+        ],
+        "product_traits": {
+          "color": "",
+          "display_name": "TrulyBlue screen glasses",
+          "product": "screen glasses"
+        },
+        "source_edit_mode": "video_reel_cut",
+        "source_writer_brief": "Write captions and CTA variants for Oct 4.mp4 using the screen_comfort angle and the CTA direction: Invite screen-heavy workers to upgrade everyday visual comfort."
+      },
+      "writer_prompt": "You are Dave's Instagram copywriter for TrulyBlue.\n\nWrite one post that sounds like a sharp human brand manager who has actually watched the asset.\n\nFor every asset, use the handoff fields: visual role, audience, problem, content angle, product trait, format, and CTA direction. Never write from the filename alone. Never mention internal filenames such as Snip 1, Full, Screenshot, removebg, campaign names, or card numbers. If the name is internal, use the honest public product category from the handoff, such as TrulyBlue screen glasses or TrulyBlue polarised sunglasses.\n\nCopy structure:\n- Hook: a specific, scroll-stopping situation or observation; do not start with a file name.\n- Caption: natural spoken language with a concrete scene, one useful/product-specific point, and no template filler.\n- CTA: one human next action matched to the format: comment, save, share, visit profile, or shop.\n- Hashtags: 3\u20136 relevant tags based on the audience and angle, not a generic block.\n\nRules:\n- Every asset gets a different creative idea, not just a different product name. Hooks, captions, and CTAs must be unique across the batch.\n- Sound South African, confident, practical, stylish and lightly witty where it fits.\n- Do not say \u201ctap to see\u201d, \u201cclick below\u201d, \u201cthis product is being used for\u201d, \u201cfits your workday\u201d, \u201cwas made for days like this\u201d, \u201clink in bio\u201d, or other internal/test-card language.\n- Do not make medical, guaranteed, clinical, or unsupported performance claims.\n- Keep the first two caption lines strong before Instagram's \u201cmore\u201d fold.\n- Keep Reels concise; use a question or action when it genuinely earns engagement.\n- Never use a generic filler sentence such as \u201ckeeps the look clean\u201d without naming the scene, audience problem, or useful product point.\n"
+    },
+    {
+      "ai_metadata": {
+        "attempts": 1,
+        "completed_at": "2026-07-30T05:17:44.344241+00:00",
+        "input_digest": "1992556521824c48",
+        "latency_ms": 97602,
+        "model": "gemma3:4b",
+        "output_digest": "004fc2d580605ac2",
+        "prompt_version": "v3",
+        "provider": "ollama-openai-compatible",
+        "rules_version": "rules-v1",
+        "started_at": "2026-07-30T05:16:06.742137+00:00",
+        "status": "complete",
+        "worker": "writer"
+      },
+      "ai_review": {
+        "ai_metadata": {
+          "attempts": 1,
+          "completed_at": "2026-07-30T05:20:00.188945+00:00",
+          "input_digest": "1d042ee8676b8848",
+          "latency_ms": 22259,
+          "model": "gemma3:4b",
+          "output_digest": "41847e9c7152303d",
+          "prompt_version": "v2",
+          "provider": "ollama-openai-compatible",
+          "rules_version": "rules-v1",
+          "started_at": "2026-07-30T05:19:37.928972+00:00",
+          "status": "complete",
+          "worker": "review"
+        },
+        "asset_match_ok": false,
+        "brand_quality_ok": true,
+        "claim_flags": [
+          "Banned claim - 'enhanced visual comfort'"
+        ],
+        "confidence": "high",
+        "passed": true,
+        "platform_ok": true,
+        "product_status_ok": false,
+        "reasons": [
+          "Product ineligible - requires product status approval.",
+          "Caption exceeds character limit.",
+          "Missing product name."
+        ],
+        "required_changes": [
+          "Update product eligibility to 'true'.",
+          "Shorten caption to 280 characters.",
+          "Add product name."
+        ]
+      },
+      "alt_text": "Person wearing sunglasses outdoors on a bright day, reducing eye strain.",
+      "asset_id": "1riIP7IKgIwSaIjA7UgN8cNh7CluGG2o0",
+      "asset_name": "Oct 2.mp4",
+      "caption": "Beat the sun with our sunglasses! Reduce eye strain and enjoy enhanced visual comfort for all your outdoor adventures. Protect your vision today.",
+      "caption_variants": [
+        "From first login to last scroll, TrulyBlue screen glasses brings a little more comfort to a screen-heavy day.",
+        "Tabs, meetings, messages, repeat. TrulyBlue screen glasses brings visual comfort to the desk setup without taking over your look.",
+        "When the screen day runs long, TrulyBlue screen glasses keeps visual comfort part of the routine from first login to last scroll."
+      ],
+      "category": "reading_glasses",
+      "cover_text": "Enjoy clear vision all day long.",
+      "cta": "Shop Now & See Clearly!",
+      "cta_variants": [
+        "Shop Now & See Clearly!"
+      ],
+      "drive_url": "https://drive.google.com/file/d/1riIP7IKgIwSaIjA7UgN8cNh7CluGG2o0/view?usp=drivesdk",
+      "edit_plan": {
+        "media_kind": "video",
+        "steps": [
+          {
+            "detail": "Trim to the first 15 seconds (strongest opening).",
+            "step": "clip"
+          },
+          {
+            "detail": "Scale and pad to 1080x1920 for Reels.",
+            "step": "scale_9x16"
+          },
+          {
+            "detail": "Normalize loudness for consistent playback.",
+            "step": "normalize_audio"
+          }
+        ],
+        "target_duration_seconds": 15,
+        "target_ratio": "9:16"
+      },
+      "generation_mode": "ai_model",
+      "hashtags": [
+        "#sunglasses",
+        "#visualcomfort",
+        "#eyeprotection",
+        "#outdoorstyle",
+        "#trulyblue"
+      ],
+      "hook": "Shield your eyes from the glare. \ud83d\ude0e",
+      "hook_variants": [
+        "Shield your eyes from the glare. \ud83d\ude0e"
+      ],
+      "is_lifestyle": false,
+      "learning_summary": {
+        "picker_reasons": [
+          "fits priority short-form reel direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family oct 2"
+        ],
+        "visible_notes": [
+          "fits priority short-form reel direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family oct 2"
+        ],
+        "writer_learning_applied": false,
+        "writer_learning_guidance": []
+      },
+      "local_path": "",
+      "mime_type": "",
+      "path": "",
+      "post_type": "reel",
+      "posting_window": "18:00",
+      "quality_check": {
+        "issues": [],
+        "passed": true
+      },
+      "reason": "Written specifically for TrulyBlue screen glasses (screen glasses) using the screen_comfort angle.",
+      "writer_metadata": {
+        "cta_direction": [
+          "comfort",
+          "learn_more",
+          "routine_addon",
+          "shop_pair"
+        ],
+        "evidence_strength": "high",
+        "learning_applied": false,
+        "learning_guidance": [],
+        "music_direction": "focused, calm, productive; light ambient or workday music",
+        "picker_reasons": [
+          "fits priority short-form reel direction",
+          "has clear edit-planner handoff",
+          "has traceable asset id",
+          "avoids repeating product family oct 2"
+        ],
+        "post_index": 4,
+        "posting_window_source": "default_post_type_window",
+        "priority_angles": [
+          "outdoor_glare",
+          "screen_time_relief",
+          "style_lifestyle"
+        ],
+        "product_traits": {
+          "color": "",
+          "display_name": "TrulyBlue screen glasses",
+          "product": "screen glasses"
+        },
+        "source_edit_mode": "story_cover_refresh",
+        "source_writer_brief": "Write captions and CTA variants for Oct 2.mp4 using the screen_comfort angle and the CTA direction: Invite screen-heavy workers to upgrade everyday visual comfort."
+      },
+      "writer_prompt": "You are Dave's Instagram copywriter for TrulyBlue.\n\nWrite one post that sounds like a sharp human brand manager who has actually watched the asset.\n\nFor every asset, use the handoff fields: visual role, audience, problem, content angle, product trait, format, and CTA direction. Never write from the filename alone. Never mention internal filenames such as Snip 1, Full, Screenshot, removebg, campaign names, or card numbers. If the name is internal, use the honest public product category from the handoff, such as TrulyBlue screen glasses or TrulyBlue polarised sunglasses.\n\nCopy structure:\n- Hook: a specific, scroll-stopping situation or observation; do not start with a file name.\n- Caption: natural spoken language with a concrete scene, one useful/product-specific point, and no template filler.\n- CTA: one human next action matched to the format: comment, save, share, visit profile, or shop.\n- Hashtags: 3\u20136 relevant tags based on the audience and angle, not a generic block.\n\nRules:\n- Every asset gets a different creative idea, not just a different product name. Hooks, captions, and CTAs must be unique across the batch.\n- Sound South African, confident, practical, stylish and lightly witty where it fits.\n- Do not say \u201ctap to see\u201d, \u201cclick below\u201d, \u201cthis product is being used for\u201d, \u201cfits your workday\u201d, \u201cwas made for days like this\u201d, \u201clink in bio\u201d, or other internal/test-card language.\n- Do not make medical, guaranteed, clinical, or unsupported performance claims.\n- Keep the first two caption lines strong before Instagram's \u201cmore\u201d fold.\n- Keep Reels concise; use a question or action when it genuinely earns engagement.\n- Never use a generic filler sentence such as \u201ckeeps the look clean\u201d without naming the scene, audience problem, or useful product point.\n"
+    }
+  ],
+  "next_agent_step": "Send drafts to the post prep worker.",
+  "quality_failures": [
+    {
+      "asset_name": "Oct 4.mp4",
+      "issues": [
+        "caption too long for reel",
+        "shorten caption",
+        "update product eligibility",
+        "specify asset category"
+      ]
+    }
+  ],
+  "research_run_id": "2026-07-30T05:03:07.160989+00:00",
+  "status": "complete_ai",
+  "unique_captions": false,
+  "unique_ctas": false,
+  "unique_hooks": false,
+  "worker_name": "writer_worker",
+  "writer_prompt": "You are Dave's Instagram copywriter for TrulyBlue.\n\nWrite one post that sounds like a sharp human brand manager who has actually watched the asset.\n\nFor every asset, use the handoff fields: visual role, audience, problem, content angle, product trait, format, and CTA direction. Never write from the filename alone. Never mention internal filenames such as Snip 1, Full, Screenshot, removebg, campaign names, or card numbers. If the name is internal, use the honest public product category from the handoff, such as TrulyBlue screen glasses or TrulyBlue polarised sunglasses.\n\nCopy structure:\n- Hook: a specific, scroll-stopping situation or observation; do not start with a file name.\n- Caption: natural spoken language with a concrete scene, one useful/product-specific point, and no template filler.\n- CTA: one human next action matched to the format: comment, save, share, visit profile, or shop.\n- Hashtags: 3\u20136 relevant tags based on the audience and angle, not a generic block.\n\nRules:\n- Every asset gets a different creative idea, not just a different product name. Hooks, captions, and CTAs must be unique across the batch.\n- Sound South African, confident, practical, stylish and lightly witty where it fits.\n- Do not say \u201ctap to see\u201d, \u201cclick below\u201d, \u201cthis product is being used for\u201d, \u201cfits your workday\u201d, \u201cwas made for days like this\u201d, \u201clink in bio\u201d, or other internal/test-card language.\n- Do not make medical, guaranteed, clinical, or unsupported performance claims.\n- Keep the first two caption lines strong before Instagram's \u201cmore\u201d fold.\n- Keep Reels concise; use a question or action when it genuinely earns engagement.\n- Never use a generic filler sentence such as \u201ckeeps the look clean\u201d without naming the scene, audience problem, or useful product point.\n"
+}

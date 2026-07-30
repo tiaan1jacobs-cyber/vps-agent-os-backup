@@ -1,0 +1,76 @@
+{
+  "cooldown_days": 3,
+  "created_at": "2026-07-30T05:07:57.434187+00:00",
+  "recent_assets": [
+    {
+      "asset_name": "BELLEZZA SUNGLASSES.jpeg",
+      "status": "needs_approval",
+      "updated_at": "2026-07-29 05:20:05"
+    },
+    {
+      "asset_name": "NOVA-removebg-preview.png",
+      "status": "needs_approval",
+      "updated_at": "2026-07-29 05:20:05"
+    },
+    {
+      "asset_name": "AUBURN_2-removebg-preview (1).png",
+      "status": "needs_approval",
+      "updated_at": "2026-07-29 05:20:05"
+    },
+    {
+      "asset_name": "Screenshot_20240424_094358_Instagram (002).jpg",
+      "status": "needs_approval",
+      "updated_at": "2026-07-29 05:20:05"
+    },
+    {
+      "asset_name": "Screenshot_20240424_094349_Instagram (002).jpg",
+      "status": "needs_approval",
+      "updated_at": "2026-07-29 05:20:05"
+    },
+    {
+      "asset_name": "Snip 3.mp4",
+      "status": "needs_approval",
+      "updated_at": "2026-07-28 05:20:51"
+    },
+    {
+      "asset_name": "Snip 2.mp4",
+      "status": "needs_approval",
+      "updated_at": "2026-07-28 05:20:51"
+    },
+    {
+      "asset_name": "Snip 1.mp4",
+      "status": "needs_approval",
+      "updated_at": "2026-07-28 05:20:51"
+    },
+    {
+      "asset_name": "Full-.mp4",
+      "status": "needs_approval",
+      "updated_at": "2026-07-28 05:20:51"
+    },
+    {
+      "asset_name": "POLAROID TESTER.jpg",
+      "status": "needs_approval",
+      "updated_at": "2026-07-28 05:20:51"
+    },
+    {
+      "asset_name": "The Optometrist Campaign Retro Sunglasses.jpeg",
+      "status": "needs_approval",
+      "updated_at": "2026-07-28 03:36:31"
+    }
+  ],
+  "recent_families": [
+    "auburn_2_removebg_preview (1)",
+    "bellezza sunglasses",
+    "full",
+    "nova_removebg_preview",
+    "polaroid tester",
+    "screenshot_20240424_094349_instagram (002)",
+    "screenshot_20240424_094358_instagram (002)",
+    "snip 1",
+    "snip 2",
+    "snip 3",
+    "the optometrist campaign retro sunglasses"
+  ],
+  "rule": "Do not reuse a recent asset or product family while other eligible content exists.",
+  "status": "complete"
+}

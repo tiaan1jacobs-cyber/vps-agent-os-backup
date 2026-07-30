@@ -1,0 +1,47 @@
+:root {
+  /* ---- TrulyBlue design tokens ---- */
+
+  /* Surfaces — deep ink navy stack */
+  --bg: #070b16;
+  --bg-raised: #0c1222;
+  --surface: #101830;
+  --surface-hover: #16203c;
+  --surface-active: #1b2748;
+  --line: rgba(139, 160, 210, 0.14);
+  --line-strong: rgba(139, 160, 210, 0.26);
+
+  /* Brand */
+  --blue: #2f6bff;
+  --blue-bright: #59c2ff;
+  --blue-deep: #1233a0;
+  --blue-glow: rgba(47, 107, 255, 0.35);
+
+  /* Status */
+  --amber: #f5b544;
+  --green: #3ddc97;
+  --red: #ff6b6b;
+  --orange: #ff9f43;
+  --violet: #b48cff;
+
+  /* Text */
+  --text: #e8edf8;
+  --text-dim: #9aa7c4;
+  --text-faint: #5f6c8c;
+
+  /* Type */
+  --font-display: 'Clash Display', 'Avenir Next', sans-serif;
+  --font-body: 'Switzer', 'Helvetica Neue', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', monospace;
+
+  /* Shape & depth */
+  --radius-sm: 8px;
+  --radius: 14px;
+  --radius-lg: 20px;
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.03) inset,
+    0 10px 30px -12px rgba(0, 0, 0, 0.6);
+  --shadow-pop: 0 20px 50px -12px rgba(0, 0, 0, 0.7),
+    0 0 0 1px var(--line);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}

@@ -1,0 +1,994 @@
+{
+  "apify_social_research": {},
+  "asset_briefing_loaded": true,
+  "brand": "TrulyBlue",
+  "confidence": "high",
+  "content_picker_input": {
+    "cta_direction": [
+      "comfort",
+      "learn_more",
+      "routine_addon",
+      "shop_pair"
+    ],
+    "editing_moves": [
+      "cut_into_short_clips",
+      "test_music_led_cuts"
+    ],
+    "evidence_strength": "high",
+    "priority_angles": [
+      "outdoor_glare",
+      "screen_time_relief",
+      "style_lifestyle"
+    ],
+    "priority_formats": [
+      "short_reel",
+      "cleaning_demo"
+    ]
+  },
+  "content_recommendations": [
+    "Create parent/screen-time hooks for kids and everyday blue-light content.",
+    "Use sunny outdoor/glare angles for sunglasses assets.",
+    "Prioritize short Reels with fast first-second hooks.",
+    "Use lens-wipe/accessory assets as practical cleaning demos, not only product photos.",
+    "Keep CTAs focused on comfort and routine improvement, not medical claims."
+  ],
+  "created_at": "2026-07-30T05:03:07.160989+00:00",
+  "cta_patterns": {
+    "comfort": {
+      "evidence": [
+        "composio_instagram_recent_media instagram image from truly_group_south_africa bring comfort and style to your screen time with the demi retro blue light blocking glasses.\n\na timeless demi-frame designed for workdays, stu",
+        "composio_instagram_recent_media instagram image from truly_group_south_africa classic, confident, and made for everyday wear - the panther black polarized sunglasses bring sharp style and sun-ready comfort to any look.\n\n",
+        "composio_instagram_recent_media instagram image from truly_group_south_africa stay focused through every scroll, meeting, and work session with the belleza blue light blocking glasses. \n\na sleek everyday frame designed f"
+      ],
+      "matches": 3
+    },
+    "learn_more": {
+      "evidence": [
+        "viral reel hook examples for product brands what does viral mean? definition & examples | dictionary.net learn what viral means with clear definitions, pronunciation, synonyms, and real-world examples. simple explanation"
+      ],
+      "matches": 1
+    },
+    "routine_addon": {
+      "evidence": [
+        "eyewear brand instagram reels examples pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, or uv-blocking",
+        "eyewear accessories lens wipes social media content pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, o",
+        "eyewear brand instagram reels examples zenni optical | eyewear for everyone\u00ae | affordable glasses and \u2026 eyewear for everyone\u00ae join millions finding better vision care and style with affordable glasses."
+      ],
+      "matches": 6
+    },
+    "shop_pair": {
+      "evidence": [
+        "eyewear brand instagram reels examples pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, or uv-blocking",
+        "eyewear accessories lens wipes social media content pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, o",
+        "eyewear brand instagram reels examples visionworks: prescription glasses, contacts & eye exams use your insurance to shop a large selection of glasses, suns, and contact lenses online at eyeconic! as summer draws to a cl"
+      ],
+      "matches": 16
+    }
+  },
+  "detailed_research_brief": {
+    "content_angles": [
+      {
+        "angle": "Screen-time relief",
+        "evidence_matches": "5",
+        "why_it_matters": "Speak to parents/adults who spend long hours near screens."
+      },
+      {
+        "angle": "Style/lifestyle",
+        "evidence_matches": "9",
+        "why_it_matters": "Make the frames feel wearable, premium, and outfit-friendly."
+      },
+      {
+        "angle": "Outdoor glare",
+        "evidence_matches": "18",
+        "why_it_matters": "Use bright outdoor/sunglasses assets for glare, sun, and lifestyle moments."
+      }
+    ],
+    "cta_library": [
+      "Choose the pair that keeps your day feeling comfortable.",
+      "Find your everyday pair.",
+      "Add it to your daily screen routine.",
+      "Learn what fits your screen habits."
+    ],
+    "format_library": [
+      "Short Reel: 1-second hook text, quick product close-up, simple benefit, CTA.",
+      "Cleaning demo: show lens wipe/accessory in fast practical steps.",
+      "Routine clip: desk, commute, outdoor, or evening flow with the product as one small habit."
+    ],
+    "handoff_to_content_picker": {
+      "cta_direction": [
+        "comfort",
+        "learn_more",
+        "routine_addon",
+        "shop_pair"
+      ],
+      "editing_moves": [
+        "cut_into_short_clips",
+        "test_music_led_cuts"
+      ],
+      "evidence_strength": "high",
+      "priority_angles": [
+        "outdoor_glare",
+        "screen_time_relief",
+        "style_lifestyle"
+      ],
+      "priority_formats": [
+        "short_reel",
+        "cleaning_demo"
+      ]
+    },
+    "hook_library": [
+      "Too much screen time today?",
+      "Your screen routine needs one small upgrade.",
+      "Bright day out? Let your frames do more.",
+      "Glare outside, comfort on.",
+      "Frames that fit the outfit and the day.",
+      "Make eye comfort look effortless."
+    ],
+    "objective": "Find current social content ideas for TrulyBlue eyewear, sunglasses, lens care, and eye-comfort content.",
+    "prompt_used": "You are the Daily Research Worker for TrulyBlue.\n\nWho TrulyBlue is:\n- TrulyBlue is a South African premium blue-light blocking eyewear brand and sub-brand of Truly Group.\n- Niche: blue-light blocking glasses, polarised sunglasses, kids eyewear, and lens-care accessories.\n- Primary market: South Africa. Currency: ZAR. Timezone: SAST.\n- Tagline: A Real-World Solution to Combat Digital Eye Strain.\n\nRole boundary:\nYou do not decide how many posts, reels, or stories get published today. The Content Planner decides the 2-5 output mix later. Your job is to give the planner structured daily intelligence: strongest topics, personas, hooks, timing windows, visual patterns, competitor/context signals, and what to avoid.\n\nPrimary input rule:\nUse today's asset briefing or content inventory as the directional source when available. Only research angles that map to available categories, active personas, and approved anchors. If asset briefing/inventory is missing, log the missing input and continue from local brand rules and available reports.\n\nResearch focus:\n- Persona A: screen-heavy professionals, WFH, productivity, eye strain, late nights, screen fatigue.\n- Persona B: concerned parents, kids screen time, school tablets, bedtime routines.\n- Persona C: style-first adults, eyewear style, OOTD, accessories.\n- Persona D: sun and outdoor lifestyle, SA outdoor moments, polarised sunglasses.\n\nAvoid:\n- Generic ecommerce pages unless they reveal useful strategy.\n- Dictionary/definition pages, medical virus pages, generic viral news, app-store/screen-mirroring noise.\n- Competitor names in final published copy.\n- Unsupported medical/clinical/regulatory claims.\n- Specific prices, stock, SKU, or offers unless verified.\n\nApproved benefit language only:\nreduce eye strain; improve sleep; increase productivity; enhanced visual comfort; preventative.\n\nOutput exactly these markdown sections:\nDaily Research \u2014 TrulyBlue \u2014 {today YYYY-MM-DD}\n1. Top 10 trending IG/TikTok hooks (last 24 hours)\n2. Top 5 caption styles working right now\n3. Best posting windows today (SAST)\n4. Visual + aesthetic patterns trending\n5. Competitor moves (last 24 hours)\n6. Recommendations for today's content\n\nIf a claim is not sourceable, write \u201cno clear pattern this week\u201d. Keep the report under 1500 words, scannable, and useful for the Content Planner.\n\n7. Instagram competitor research via Apify (read-only)\n- Apify is a research-only source. Live Instagram posting stays on Composio. X/Twitter stays read-only.\n- Skip this section entirely if APIFY_TOKEN is missing; report the exact blocker and fall back to the web search / Instaloader paths.\n- Free-tier safety rules:\n  - Max 5 profiles OR 5 hashtags per run.\n  - Max 20 results per profile / hashtag.\n  - Date window: only posts from the last 30 days.\n  - Track monthly result usage in `~/.dave/apify_usage.json`; abort if the free-tier cap would be exceeded.\n  - Never fabricate engagement. Use only what the Apify actor returns.\n- Output contract for this section:\n  - Tool: `apify/instagram-scraper`\n  - Profiles attempted / returned / blocked\n  - Date window\n  - Total posts collected\n  - Monthly Apify usage (X / 5000 results)\n  - Blocker (if any)\n  - Top hooks, top hashtags, posting times seen, engagement patterns\n",
+    "source_quality": {
+      "confidence_basis": "High: enough strategy-oriented sources and multiple repeated hook/format/CTA signals.",
+      "notes": [
+        {
+          "quality": "medium",
+          "query": "viral reel hook examples for product brands",
+          "reason": "Relevant to eyewear, but creative strategy signal is limited.",
+          "title": "VIRAL | English meaning - Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/dictionary/english/viral"
+        },
+        {
+          "quality": "medium",
+          "query": "viral reel hook examples for product brands",
+          "reason": "Relevant to eyewear, but creative strategy signal is limited.",
+          "title": "What Does viral Mean? Definition & Examples | Dictionary.net",
+          "url": "https://www.dictionary.net/dictionary/viral"
+        },
+        {
+          "quality": "medium",
+          "query": "viral reel hook examples for product brands",
+          "reason": "Relevant to eyewear, but creative strategy signal is limited.",
+          "title": "VIRAL | definition in the Cambridge English Dictionary",
+          "url": "https://dictionary.cambridge.org/us/dictionary/english/viral"
+        },
+        {
+          "quality": "medium",
+          "query": "eyewear brand Instagram reels examples",
+          "reason": "Relevant to eyewear, but creative strategy signal is limited.",
+          "title": "Prescription Glasses, Sunglasses & Contacts | LensCrafters",
+          "url": "https://www.lenscrafters.com/?msockid=37209067d6c96a71156087c1d7326b95"
+        },
+        {
+          "quality": "medium",
+          "query": "eyewear brand Instagram reels examples",
+          "reason": "Relevant to eyewear, but creative strategy signal is limited.",
+          "title": "Pair Eyewear : Customizable Glasses and Sunglasses",
+          "url": "https://paireyewear.com/?msockid=37209067d6c96a71156087c1d7326b95"
+        },
+        {
+          "quality": "medium",
+          "query": "eyewear brand Instagram reels examples",
+          "reason": "Relevant to eyewear, but creative strategy signal is limited.",
+          "title": "The #1 Store for Glasses Online | Get 50% Off Eyeglasses Online ...",
+          "url": "https://m.glassesusa.com/"
+        },
+        {
+          "quality": "medium",
+          "query": "sunglasses Instagram reel ideas",
+          "reason": "Relevant to eyewear, but creative strategy signal is limited.",
+          "title": "H\u01b0\u1edbng D\u1eabn C\u00e1ch X\u00f3a \u00c2m Thanh Video Tr\u00ean Canva Chi Ti\u1ebft Nh\u1ea5t",
+          "url": "https://tinhte.vn/thread/huong-dan-cach-xoa-am-thanh-video-tren-canva-chi-tiet-nhat.3918509/"
+        },
+        {
+          "quality": "medium",
+          "query": "blue light glasses viral video hooks",
+          "reason": "Relevant to eyewear, but creative strategy signal is limited.",
+          "title": "yung kai - blue (official music video) - YouTube",
+          "url": "https://www.youtube.com/watch?v=IpFX2vq8HKw"
+        },
+        {
+          "quality": "medium",
+          "query": "eyewear accessories lens wipes social media content",
+          "reason": "Relevant to eyewear, but creative strategy signal is limited.",
+          "title": "Prescription Glasses, Sunglasses & Contacts | LensCrafters",
+          "url": "https://www.lenscrafters.com/?msockid=0d0c7bb77a706e302d0d6c117ba06fb3"
+        },
+        {
+          "quality": "medium",
+          "query": "eyewear accessories lens wipes social media content",
+          "reason": "Relevant to eyewear, but creative strategy signal is limited.",
+          "title": "Pair Eyewear : Customizable Glasses and Sunglasses",
+          "url": "https://paireyewear.com/?msockid=0d0c7bb77a706e302d0d6c117ba06fb3"
+        },
+        {
+          "quality": "medium",
+          "query": "screen time kids blue light glasses parent marketing",
+          "reason": "Relevant to eyewear, but creative strategy signal is limited.",
+          "title": "Free Screen Recorder For PC \u2013 No Time Limit, No Watermark",
+          "url": "https://screenrec.com/screen-recorder/"
+        },
+        {
+          "quality": "weak",
+          "query": "eyewear brand Instagram reels examples",
+          "reason": "Looks more like a store page than a content strategy source.",
+          "title": "Zenni Optical | Eyewear for Everyone\u00ae | Affordable Glasses and \u2026",
+          "url": "https://www.zennioptical.com/?msockid=37209067d6c96a71156087c1d7326b95"
+        },
+        {
+          "quality": "weak",
+          "query": "eyewear brand Instagram reels examples",
+          "reason": "Looks more like a store page than a content strategy source.",
+          "title": "Blacksheep Glasses\u2122 Official US Store | Eyewear from $0.99",
+          "url": "https://www.blacksheep.io/us/"
+        },
+        {
+          "quality": "weak",
+          "query": "eyewear brand Instagram reels examples",
+          "reason": "Looks more like a store page than a content strategy source.",
+          "title": "Visionworks: Prescription Glasses, Contacts & Eye Exams",
+          "url": "https://www.visionworks.com/"
+        },
+        {
+          "quality": "weak",
+          "query": "eyewear accessories lens wipes social media content",
+          "reason": "Looks more like a store page than a content strategy source.",
+          "title": "Zenni Optical | Eyewear for Everyone\u00ae | Affordable Glasses and \u2026",
+          "url": "https://www.zennioptical.com/?msockid=0d0c7bb77a706e302d0d6c117ba06fb3"
+        },
+        {
+          "quality": "weak",
+          "query": "eyewear brand Instagram reels examples",
+          "reason": "Looks more like a store page than a content strategy source.",
+          "title": "Glasses Frames, Prescription Sunglasses & Eyeglasses Online ...",
+          "url": "https://www.framesdirect.com/"
+        },
+        {
+          "quality": "weak",
+          "query": "eyewear brand Instagram reels examples",
+          "reason": "Looks more like a store page than a content strategy source.",
+          "title": "Affordable Prescription Glasses, Eyewear Online | Vivue",
+          "url": "https://www.vivue.com/"
+        },
+        {
+          "quality": "weak",
+          "query": "eyewear brand Instagram reels examples",
+          "reason": "Looks more like a store page than a content strategy source.",
+          "title": "Buy Prescription Glasses & Sunglasses from $6 | Eyebuydirect",
+          "url": "https://www.eyebuydirect.com/?msockid=37209067d6c96a71156087c1d7326b95"
+        },
+        {
+          "quality": "weak",
+          "query": "eyewear accessories lens wipes social media content",
+          "reason": "Looks more like a store page than a content strategy source.",
+          "title": "Buy Prescription Glasses & Sunglasses from $6 | Eyebuydirect",
+          "url": "https://www.eyebuydirect.com/?msockid=0d0c7bb77a706e302d0d6c117ba06fb3"
+        },
+        {
+          "quality": "weak",
+          "query": "eyewear brand Instagram reels examples",
+          "reason": "Looks more like a store page than a content strategy source.",
+          "title": "Warby Parker: Eyewear Online | We've Got Your Eyes Covered",
+          "url": "https://www.warbyparker.com/?msockid=37209067d6c96a71156087c1d7326b95"
+        },
+        {
+          "quality": "weak",
+          "query": "eyewear accessories lens wipes social media content",
+          "reason": "Looks more like a store page than a content strategy source.",
+          "title": "Warby Parker: Eyewear Online | We've Got Your Eyes Covered",
+          "url": "https://www.warbyparker.com/?msockid=0d0c7bb77a706e302d0d6c117ba06fb3"
+        },
+        {
+          "quality": "useful",
+          "query": "composio_instagram_recent_media",
+          "reason": "Shows content, hook, format, or social-platform signal.",
+          "title": "Instagram IMAGE from truly_group_south_africa",
+          "url": "https://www.instagram.com/p/DaKLEhUiVe2/"
+        },
+        {
+          "quality": "useful",
+          "query": "composio_instagram_recent_media",
+          "reason": "Shows content, hook, format, or social-platform signal.",
+          "title": "Instagram IMAGE from truly_group_south_africa",
+          "url": "https://www.instagram.com/p/DaCcsLfE1bT/"
+        },
+        {
+          "quality": "useful",
+          "query": "composio_instagram_recent_media",
+          "reason": "Shows content, hook, format, or social-platform signal.",
+          "title": "Instagram IMAGE from truly_group_south_africa",
+          "url": "https://www.instagram.com/p/DZ9TGbwidTI/"
+        },
+        {
+          "quality": "useful",
+          "query": "composio_instagram_recent_media",
+          "reason": "Shows content, hook, format, or social-platform signal.",
+          "title": "Instagram IMAGE from truly_group_south_africa",
+          "url": "https://www.instagram.com/p/DZ4JitdFGh-/"
+        },
+        {
+          "quality": "useful",
+          "query": "composio_instagram_recent_media",
+          "reason": "Shows content, hook, format, or social-platform signal.",
+          "title": "Instagram IMAGE from truly_group_south_africa",
+          "url": "https://www.instagram.com/p/DZwbKJfAVWG/"
+        },
+        {
+          "quality": "useful",
+          "query": "composio_instagram_recent_media",
+          "reason": "Shows content, hook, format, or social-platform signal.",
+          "title": "Instagram IMAGE from truly_group_south_africa",
+          "url": "https://www.instagram.com/p/DZrRjZyjUhE/"
+        },
+        {
+          "quality": "useful",
+          "query": "composio_instagram_recent_media",
+          "reason": "Shows content, hook, format, or social-platform signal.",
+          "title": "Instagram IMAGE from truly_group_south_africa",
+          "url": "https://www.instagram.com/p/DZmH9LEjVzR/"
+        },
+        {
+          "quality": "useful",
+          "query": "composio_instagram_recent_media",
+          "reason": "Shows content, hook, format, or social-platform signal.",
+          "title": "Instagram IMAGE from truly_group_south_africa",
+          "url": "https://www.instagram.com/p/DZeZmL7AXc_/"
+        },
+        {
+          "quality": "useful",
+          "query": "composio_instagram_recent_media",
+          "reason": "Shows content, hook, format, or social-platform signal.",
+          "title": "Instagram IMAGE from truly_group_south_africa",
+          "url": "https://www.instagram.com/p/DZZQDZ-CqdW/"
+        },
+        {
+          "quality": "useful",
+          "query": "composio_instagram_recent_media",
+          "reason": "Shows content, hook, format, or social-platform signal.",
+          "title": "Instagram IMAGE from truly_group_south_africa",
+          "url": "https://www.instagram.com/p/DZUGdzagfDM/"
+        }
+      ],
+      "usable_source_count": 31,
+      "useful_strategy_source_count": 10,
+      "weak_source_count": 10
+    },
+    "what_dave_should_make_next": [
+      "Create parent/screen-time hooks for kids and everyday blue-light content.",
+      "Use sunny outdoor/glare angles for sunglasses assets.",
+      "Prioritize short Reels with fast first-second hooks.",
+      "Use lens-wipe/accessory assets as practical cleaning demos, not only product photos.",
+      "Keep CTAs focused on comfort and routine improvement, not medical claims."
+    ],
+    "what_to_avoid": [
+      "Do not use medical guarantees or claims like clinically proven, cures, treats, or doctor recommended.",
+      "Do not copy competitor names into published captions.",
+      "Do not trust generic ecommerce pages as creative proof unless they show a useful content pattern.",
+      "Do not post from missing or fuzzy-matched source media."
+    ]
+  },
+  "drive_briefing_status": {
+    "asset_briefing_loaded": true,
+    "asset_count": 359,
+    "blocker": "",
+    "candidates": [],
+    "connected": true,
+    "content_preview": "{\"source\": \"authoritative_fbi_trulyblue_inventory\", \"folder_id\": \"1nMFco9orZxYrRJ-pwJluZUVUnnP4ror4\", \"asset_count\": 359, \"sample_assets\": [{\"id\": \"1H2WK_CsVsP9J4hLSkGsr4SKsm9_9Cq8v\", \"name\": \"TRULYGROUP\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1Ju3a1M5smbH59iqoawi_csd3LOIdlIE6\", \"name\": \"TB TO SAVE\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1g4gUExhRuT5IOtqmME5zv4QrgaEdTIOm\", \"name\": \"TB BACKGROUNDS\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1VyB3xU40K3XyAQWD2tAA72hCG6sV8GC2\", \"name\": \"TrulyBlue Finale Video\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1jKSrL5ingUvG4L9v5rW6g6tSH0c0IlDY\", \"name\": \"POSTERS\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1yRAZo42nzuozX9zboX1XCIN_vYwYpw6G\", \"name\": \"SUNGLASSES\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"15KkuF4gocnfspmPbPZT6XjLo6zhoYdhC\", \"name\": \"STATE RANGE\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1P29lolP-eb99dBqMQF6g_C2qfTOUy4g-\", \"name\": \"RETRO RANGE\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1zz39UMbhtvO0FfFD347ymr2Xe7psAwY2\", \"name\": \"NU RETRO RANGE\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1YdoFm0oPJ6JfiQVnTNZnfAb8TIn6LTcO\", \"name\": \"NOSE PADS\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1dv_hrzpDVCwGJ7FQ70CVi9X8PNgGk_f7\", \"name\": \"NEW SUNNIES\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"19dEih8e7WUajmZTj_mAdSl4bkV175XjG\", \"name\": \"KIDS\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"19nLSqKhvcIRSnLN5w6o5K4CNb5IpSyWK\", \"name\": \"ITALIAN RANGE\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1h3BGxYLbc9kcH0cTf4dS8gEfLUhk--ej\", \"name\": \"CLASSIC RANGE\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1a9GYBj5zB7c_UXDJYn2Ys1l7MR7I_Obd\", \"name\": \"ACCESSORIES\", \"mimeType\": \"application/vnd.google-apps.folder\"}, {\"id\": \"1wDOc654YY6FLlt-3wWe1XyFBWq9dolFs\", \"name\": \"12.png\", \"mimeType\": \"image/png\"}, {\"id\": \"1PKXJmZBMTerEn6TDKN_UEOY5JBu081M5\", \"name\": \"11.png\", \"mimeType\": \"image/png\"}, {\"id\": \"1EorhtbaWgdFVznFsxLjIaGWS03Gz_c6Y\", \"name\": \"9.png\", \"mimeType\": \"image/png\"}, {\"id\": \"13aXck-MtlIN8zVJc_RxJASmSg00OiJkk\", \"name\": \"4.png\", \"mimeType\": \"image/png\"}, {\"id\": \"1MqMtityF81BDI_V8C1WsvslKo7uROLrH\", \"name\": \"PEACEFUL PODS.png\", \"mimeType\": \"image/png\"}, {\"id\": \"1Q4orqwRPkVZALZADAMTT3yKMkM7LqPvY\", \"name\": \"PEACEFUL CARRIER.png\", \"mimeType\": \"image/png\"}, {\"id\": \"1nZb7yALcd4XNBL1QklvzBGNExTN01nh4\", \"name\": \"3.png\", \"mimeType\": \"image/png\"}, {\"id\": \"1fqU2efya3XysTRq-ZuSKJ6zYLRnT0_9L\", \"name\": \"5.png\", \"mimeType\": \"image/png\"}, {\"id\": \"1RAj_rJdz8MzauYp5HBbrOEJpBm2etDJ4\", \"name\": \"7.png\", \"mimeType\": \"image/png\"}, {\"id\": \"1te2-yB61c8U1XKW2KiWx-a77nErPkWtY\", \"name\": \"10.png\", \"mimeType\": \"image/png\"}]}",
+    "optional_briefing_file": {
+      "id": "1Pr8qSl4MVQlQt2rBekAlEGGvnKueqGd7",
+      "mimeType": "text/markdown",
+      "modifiedTime": "2026-05-11T20:50:32.561Z",
+      "name": "trulyblue_content_asset_briefing_2026-05-11.md",
+      "size": "10950",
+      "webViewLink": "https://drive.google.com/file/d/1Pr8qSl4MVQlQt2rBekAlEGGvnKueqGd7/view?usp=drivesdk"
+    },
+    "selected_file": {
+      "id": "1nMFco9orZxYrRJ-pwJluZUVUnnP4ror4",
+      "name": "FBI Trulyblue authoritative inventory manifest"
+    },
+    "source": "cached_fbi_manifest",
+    "status": "loaded"
+  },
+  "drive_input_status": "Composio Google Drive briefing loaded: FBI Trulyblue authoritative inventory manifest.",
+  "format_patterns": {
+    "cleaning_demo": {
+      "evidence": [
+        "eyewear accessories lens wipes social media content prescription glasses, sunglasses & contacts | lenscrafters discover the latest designer eyewear and start the year off with a fresh new look. discover stylish vision so",
+        "eyewear accessories lens wipes social media content pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, o",
+        "eyewear accessories lens wipes social media content zenni optical | eyewear for everyone\u00ae | affordable glasses and \u2026 eyewear for everyone\u00ae join millions finding better vision care and style with affordable glasses."
+      ],
+      "matches": 7
+    },
+    "routine": {
+      "evidence": [
+        "composio_instagram_recent_media instagram image from truly_group_south_africa sharp style meets everyday sun protection with the truly group phantom polarized sunglasses. \n\ndesigned to cut glare and keep your look effort",
+        "composio_instagram_recent_media instagram image from truly_group_south_africa bring comfort and style to your screen time with the demi retro blue light blocking glasses.\n\na timeless demi-frame designed for workdays, stu",
+        "composio_instagram_recent_media instagram image from truly_group_south_africa protect your frames wherever you go with the hard shell glasses case. \n\ndurable, compact, and easy to carry, it helps keep your glasses or sun"
+      ],
+      "matches": 6
+    },
+    "short_reel": {
+      "evidence": [
+        "viral reel hook examples for product brands viral | english meaning - cambridge dictionary viral adjective (internet) used to describe something that quickly becomes very popular or well known by being published on the i",
+        "viral reel hook examples for product brands what does viral mean? definition & examples | dictionary.net learn what viral means with clear definitions, pronunciation, synonyms, and real-world examples. simple explanation",
+        "viral reel hook examples for product brands viral | definition in the cambridge english dictionary viral adjective (internet) used to describe something that quickly becomes very popular or well known by being published "
+      ],
+      "matches": 14
+    }
+  },
+  "hook_patterns": {
+    "outdoor_glare": {
+      "evidence": [
+        "eyewear brand instagram reels examples prescription glasses, sunglasses & contacts | lenscrafters discover the latest designer eyewear and start the year off with a fresh new look. discover stylish vision solutions for k",
+        "eyewear brand instagram reels examples pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, or uv-blocking",
+        "eyewear brand instagram reels examples the #1 store for glasses online | get 50% off eyeglasses online ... glassesusa.com offers a full range of eyewear, including prescription eyeglasses, non-prescription glasses, sungl"
+      ],
+      "matches": 18
+    },
+    "screen_time": {
+      "evidence": [
+        "screen time kids blue light glasses parent marketing free screen recorder for pc \u2013 no time limit, no watermark great when you want to do a powerpoint video screen capture to create a tutorial or videos for your online cl",
+        "composio_instagram_recent_media instagram image from truly_group_south_africa bring comfort and style to your screen time with the demi retro blue light blocking glasses.\n\na timeless demi-frame designed for workdays, stu",
+        "composio_instagram_recent_media instagram image from truly_group_south_africa keep every lens fresh and clear with alcohol lens wipes.\n\nconvenient, individually packed, and perfect for glasses, sunglasses, and screens, t"
+      ],
+      "matches": 5
+    },
+    "style_identity": {
+      "evidence": [
+        "eyewear brand instagram reels examples pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, or uv-blocking",
+        "eyewear accessories lens wipes social media content pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, o",
+        "eyewear brand instagram reels examples zenni optical | eyewear for everyone\u00ae | affordable glasses and \u2026 eyewear for everyone\u00ae join millions finding better vision care and style with affordable glasses."
+      ],
+      "matches": 9
+    }
+  },
+  "instagram_competitor_status": {},
+  "instagram_performance_handoff": {
+    "blocker": "no competitor Instagram posts available for performance scoring",
+    "editor_handoff": [],
+    "picker_handoff": [],
+    "scheduler_handoff": {
+      "confidence": "none",
+      "recommended_windows_sast": []
+    },
+    "status": "blocked",
+    "top_posts": [],
+    "writer_handoff": []
+  },
+  "known_limitations": [
+    "Drive asset briefing loaded through Composio; use it as the directional source for today's planning.",
+    "Composio social research ran; X/Twitter is not linked or returned no recent items",
+    "Apify Instagram research is optional and not configured; skipping it."
+  ],
+  "next_agent_step": "Feed these patterns into the content opportunity scorer and AI writer.",
+  "patterns_found": {
+    "cta_patterns": {
+      "comfort": {
+        "evidence": [
+          "composio_instagram_recent_media instagram image from truly_group_south_africa bring comfort and style to your screen time with the demi retro blue light blocking glasses.\n\na timeless demi-frame designed for workdays, stu",
+          "composio_instagram_recent_media instagram image from truly_group_south_africa classic, confident, and made for everyday wear - the panther black polarized sunglasses bring sharp style and sun-ready comfort to any look.\n\n",
+          "composio_instagram_recent_media instagram image from truly_group_south_africa stay focused through every scroll, meeting, and work session with the belleza blue light blocking glasses. \n\na sleek everyday frame designed f"
+        ],
+        "matches": 3
+      },
+      "learn_more": {
+        "evidence": [
+          "viral reel hook examples for product brands what does viral mean? definition & examples | dictionary.net learn what viral means with clear definitions, pronunciation, synonyms, and real-world examples. simple explanation"
+        ],
+        "matches": 1
+      },
+      "routine_addon": {
+        "evidence": [
+          "eyewear brand instagram reels examples pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, or uv-blocking",
+          "eyewear accessories lens wipes social media content pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, o",
+          "eyewear brand instagram reels examples zenni optical | eyewear for everyone\u00ae | affordable glasses and \u2026 eyewear for everyone\u00ae join millions finding better vision care and style with affordable glasses."
+        ],
+        "matches": 6
+      },
+      "shop_pair": {
+        "evidence": [
+          "eyewear brand instagram reels examples pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, or uv-blocking",
+          "eyewear accessories lens wipes social media content pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, o",
+          "eyewear brand instagram reels examples visionworks: prescription glasses, contacts & eye exams use your insurance to shop a large selection of glasses, suns, and contact lenses online at eyeconic! as summer draws to a cl"
+        ],
+        "matches": 16
+      }
+    },
+    "format_patterns": {
+      "cleaning_demo": {
+        "evidence": [
+          "eyewear accessories lens wipes social media content prescription glasses, sunglasses & contacts | lenscrafters discover the latest designer eyewear and start the year off with a fresh new look. discover stylish vision so",
+          "eyewear accessories lens wipes social media content pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, o",
+          "eyewear accessories lens wipes social media content zenni optical | eyewear for everyone\u00ae | affordable glasses and \u2026 eyewear for everyone\u00ae join millions finding better vision care and style with affordable glasses."
+        ],
+        "matches": 7
+      },
+      "routine": {
+        "evidence": [
+          "composio_instagram_recent_media instagram image from truly_group_south_africa sharp style meets everyday sun protection with the truly group phantom polarized sunglasses. \n\ndesigned to cut glare and keep your look effort",
+          "composio_instagram_recent_media instagram image from truly_group_south_africa bring comfort and style to your screen time with the demi retro blue light blocking glasses.\n\na timeless demi-frame designed for workdays, stu",
+          "composio_instagram_recent_media instagram image from truly_group_south_africa protect your frames wherever you go with the hard shell glasses case. \n\ndurable, compact, and easy to carry, it helps keep your glasses or sun"
+        ],
+        "matches": 6
+      },
+      "short_reel": {
+        "evidence": [
+          "viral reel hook examples for product brands viral | english meaning - cambridge dictionary viral adjective (internet) used to describe something that quickly becomes very popular or well known by being published on the i",
+          "viral reel hook examples for product brands what does viral mean? definition & examples | dictionary.net learn what viral means with clear definitions, pronunciation, synonyms, and real-world examples. simple explanation",
+          "viral reel hook examples for product brands viral | definition in the cambridge english dictionary viral adjective (internet) used to describe something that quickly becomes very popular or well known by being published "
+        ],
+        "matches": 14
+      }
+    },
+    "hook_patterns": {
+      "outdoor_glare": {
+        "evidence": [
+          "eyewear brand instagram reels examples prescription glasses, sunglasses & contacts | lenscrafters discover the latest designer eyewear and start the year off with a fresh new look. discover stylish vision solutions for k",
+          "eyewear brand instagram reels examples pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, or uv-blocking",
+          "eyewear brand instagram reels examples the #1 store for glasses online | get 50% off eyeglasses online ... glassesusa.com offers a full range of eyewear, including prescription eyeglasses, non-prescription glasses, sungl"
+        ],
+        "matches": 18
+      },
+      "screen_time": {
+        "evidence": [
+          "screen time kids blue light glasses parent marketing free screen recorder for pc \u2013 no time limit, no watermark great when you want to do a powerpoint video screen capture to create a tutorial or videos for your online cl",
+          "composio_instagram_recent_media instagram image from truly_group_south_africa bring comfort and style to your screen time with the demi retro blue light blocking glasses.\n\na timeless demi-frame designed for workdays, stu",
+          "composio_instagram_recent_media instagram image from truly_group_south_africa keep every lens fresh and clear with alcohol lens wipes.\n\nconvenient, individually packed, and perfect for glasses, sunglasses, and screens, t"
+        ],
+        "matches": 5
+      },
+      "style_identity": {
+        "evidence": [
+          "eyewear brand instagram reels examples pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, or uv-blocking",
+          "eyewear accessories lens wipes social media content pair eyewear : customizable glasses and sunglasses whatever your style, we\u2019ve got the perfect frame shape for you. magnetically snap on bold patterns, classic colors, o",
+          "eyewear brand instagram reels examples zenni optical | eyewear for everyone\u00ae | affordable glasses and \u2026 eyewear for everyone\u00ae join millions finding better vision care and style with affordable glasses."
+        ],
+        "matches": 9
+      }
+    }
+  },
+  "recommendations": [
+    "Create parent/screen-time hooks for kids and everyday blue-light content.",
+    "Use sunny outdoor/glare angles for sunglasses assets.",
+    "Prioritize short Reels with fast first-second hooks.",
+    "Use lens-wipe/accessory assets as practical cleaning demos, not only product photos.",
+    "Keep CTAs focused on comfort and routine improvement, not medical claims."
+  ],
+  "research_agent_prompt": "You are the Daily Research Worker for TrulyBlue.\n\nWho TrulyBlue is:\n- TrulyBlue is a South African premium blue-light blocking eyewear brand and sub-brand of Truly Group.\n- Niche: blue-light blocking glasses, polarised sunglasses, kids eyewear, and lens-care accessories.\n- Primary market: South Africa. Currency: ZAR. Timezone: SAST.\n- Tagline: A Real-World Solution to Combat Digital Eye Strain.\n\nRole boundary:\nYou do not decide how many posts, reels, or stories get published today. The Content Planner decides the 2-5 output mix later. Your job is to give the planner structured daily intelligence: strongest topics, personas, hooks, timing windows, visual patterns, competitor/context signals, and what to avoid.\n\nPrimary input rule:\nUse today's asset briefing or content inventory as the directional source when available. Only research angles that map to available categories, active personas, and approved anchors. If asset briefing/inventory is missing, log the missing input and continue from local brand rules and available reports.\n\nResearch focus:\n- Persona A: screen-heavy professionals, WFH, productivity, eye strain, late nights, screen fatigue.\n- Persona B: concerned parents, kids screen time, school tablets, bedtime routines.\n- Persona C: style-first adults, eyewear style, OOTD, accessories.\n- Persona D: sun and outdoor lifestyle, SA outdoor moments, polarised sunglasses.\n\nAvoid:\n- Generic ecommerce pages unless they reveal useful strategy.\n- Dictionary/definition pages, medical virus pages, generic viral news, app-store/screen-mirroring noise.\n- Competitor names in final published copy.\n- Unsupported medical/clinical/regulatory claims.\n- Specific prices, stock, SKU, or offers unless verified.\n\nApproved benefit language only:\nreduce eye strain; improve sleep; increase productivity; enhanced visual comfort; preventative.\n\nOutput exactly these markdown sections:\nDaily Research \u2014 TrulyBlue \u2014 {today YYYY-MM-DD}\n1. Top 10 trending IG/TikTok hooks (last 24 hours)\n2. Top 5 caption styles working right now\n3. Best posting windows today (SAST)\n4. Visual + aesthetic patterns trending\n5. Competitor moves (last 24 hours)\n6. Recommendations for today's content\n\nIf a claim is not sourceable, write \u201cno clear pattern this week\u201d. Keep the report under 1500 words, scannable, and useful for the Content Planner.\n\n7. Instagram competitor research via Apify (read-only)\n- Apify is a research-only source. Live Instagram posting stays on Composio. X/Twitter stays read-only.\n- Skip this section entirely if APIFY_TOKEN is missing; report the exact blocker and fall back to the web search / Instaloader paths.\n- Free-tier safety rules:\n  - Max 5 profiles OR 5 hashtags per run.\n  - Max 20 results per profile / hashtag.\n  - Date window: only posts from the last 30 days.\n  - Track monthly result usage in `~/.dave/apify_usage.json`; abort if the free-tier cap would be exceeded.\n  - Never fabricate engagement. Use only what the Apify actor returns.\n- Output contract for this section:\n  - Tool: `apify/instagram-scraper`\n  - Profiles attempted / returned / blocked\n  - Date window\n  - Total posts collected\n  - Monthly Apify usage (X / 5000 results)\n  - Blocker (if any)\n  - Top hooks, top hashtags, posting times seen, engagement patterns\n",
+  "research_type": "external_search_market_research",
+  "run_id": "2026-07-30T05:03:07.160989+00:00",
+  "social_source_status": {
+    "checked_at": "2026-07-30T05:02:11.800608+00:00",
+    "instagram": {
+      "account": {
+        "followers_count": null,
+        "id": "26926296510378454",
+        "media_count": 247,
+        "username": "truly_group_south_africa"
+      },
+      "blocker": "",
+      "connected": true,
+      "items": [
+        {
+          "caption": "Sharp style meets everyday sun protection with the Truly Group Phantom Polarized Sunglasses. \n\nDesigned to cut glare and keep your look effortlessly refined, they\u2019re the perfect pair for driving, weekends out, and everything in between - all for R499.\n\nShop now and step into every day in style.\nhttps://trulygroup.co.za/product/phantom/\n\n#TrulyBlue #TrulyGroup #PhantomSunglasses #PolarizedSunglasses #SunglassesSA #EverydayStyle #SunReady #EyewearStyle #ShopSouthAfrica",
+          "comments_count": 0,
+          "id": "18099791732519000",
+          "insights": {
+            "comments": 0,
+            "likes": 1,
+            "reach": 57,
+            "saved": 0,
+            "shares": 0,
+            "total_interactions": 3,
+            "views": 93
+          },
+          "like_count": 1,
+          "media_product_type": "FEED",
+          "media_type": "IMAGE",
+          "permalink": "https://www.instagram.com/p/DaKLEhUiVe2/",
+          "source_account": "26926296510378454",
+          "timestamp": "2026-06-29T06:00:06+0000",
+          "username": "truly_group_south_africa",
+          "window": "latest_available"
+        },
+        {
+          "caption": "Keep your sunglasses safe on every adventure with the Floating Eyewear Strap.\n\nLightweight, secure, and designed to float, it is perfect for beach days, poolside plans, boating, and outdoor activities where your eyewear needs to stay close.\n\nAvailable now for R69.\n\nShop now and keep your frames secure.\nhttps://trulygroup.co.za/product/yellow-floating-strap/\n\n#TrulyBlue #TrulyGroup #FloatingEyewearStrap #EyewearStrap #SunglassesAccessories #BeachEssentials #OutdoorEssentials #EyewearCare #ShopSouthAfrica",
+          "comments_count": 1,
+          "id": "18116711008855988",
+          "insights": {
+            "comments": 1,
+            "likes": 2,
+            "reach": 73,
+            "saved": 0,
+            "shares": 1,
+            "total_interactions": 6,
+            "views": 99
+          },
+          "like_count": 2,
+          "media_product_type": "FEED",
+          "media_type": "IMAGE",
+          "permalink": "https://www.instagram.com/p/DaCcsLfE1bT/",
+          "source_account": "26926296510378454",
+          "timestamp": "2026-06-26T06:00:08+0000",
+          "username": "truly_group_south_africa",
+          "window": "latest_available"
+        },
+        {
+          "caption": "Bring comfort and style to your screen time with the Demi Retro Blue Light Blocking Glasses.\n\nA timeless demi-frame designed for workdays, study sessions, and everyday digital use, helping make long hours in front of screens feel easier.\n\nAvailable now for R349.\n\nShop now and refresh your screen-time essentials:\nhttps://trulygroup.co.za/product/retro-demi/\n\n#TrulyBlue #TrulyGroup #BlueLightBlocking #DemiRetro #DigitalWellness #ScreenTimeEssentials #WorkdayStyle #EyeCare #ShopSouthAfrica",
+          "comments_count": 0,
+          "id": "18069221033410927",
+          "insights": {
+            "comments": 0,
+            "likes": 2,
+            "reach": 65,
+            "saved": 0,
+            "shares": 1,
+            "total_interactions": 5,
+            "views": 89
+          },
+          "like_count": 2,
+          "media_product_type": "FEED",
+          "media_type": "IMAGE",
+          "permalink": "https://www.instagram.com/p/DZ9TGbwidTI/",
+          "source_account": "26926296510378454",
+          "timestamp": "2026-06-24T06:00:08+0000",
+          "username": "truly_group_south_africa",
+          "window": "latest_available"
+        },
+        {
+          "caption": "Bring professional-level recovery home with the Large Ice Bath with Chiller Combo.\n\nDesigned for consistent cold therapy, easy temperature control, and a premium recovery experience, it is ideal for athletes, wellness spaces, and anyone serious about recovery.\n\nAvailable on Takealot for R29 000:\nhttps://www.takealot.com/trulyhealth-large-ice-bath-with-chiller-included-combo/PLID98500130\n\nShop now and invest in recovery that works as hard as you do.\n\n#TrulyGroup #TrulyHealth #IceBathWithChiller #ColdTherapy #RecoveryRoutine #AthleteRecovery #WellnessSA #Takealot #ShopSouthAfrica",
+          "comments_count": 0,
+          "id": "17951806512191283",
+          "insights": {
+            "comments": 0,
+            "likes": 1,
+            "reach": 75,
+            "saved": 0,
+            "shares": 0,
+            "total_interactions": 2,
+            "views": 89
+          },
+          "like_count": 1,
+          "media_product_type": "FEED",
+          "media_type": "IMAGE",
+          "permalink": "https://www.instagram.com/p/DZ4JitdFGh-/",
+          "source_account": "26926296510378454",
+          "timestamp": "2026-06-22T06:00:24+0000",
+          "username": "truly_group_south_africa",
+          "window": "latest_available"
+        },
+        {
+          "caption": "Keep every lens fresh and clear with Alcohol Lens Wipes.\n\nConvenient, individually packed, and perfect for glasses, sunglasses, and screens, they make it easy to clean on the go without the fuss.\n\nAvailable now in a 100 pack for R115.\n\nShop now and keep clarity within reach:\nhttps://trulygroup.co.za/product/lens-cleaning-wipes/\n\n#TrulyBlue #TrulyGroup #LensWipes #AlcoholWipes #EyewearCare #GlassesAccessories #ScreenCare #EverydayEssentials #ShopSouthAfrica",
+          "comments_count": 0,
+          "id": "18116736529859230",
+          "insights": {
+            "comments": 0,
+            "likes": 3,
+            "reach": 110,
+            "saved": 0,
+            "shares": 1,
+            "total_interactions": 7,
+            "views": 142
+          },
+          "like_count": 3,
+          "media_product_type": "FEED",
+          "media_type": "IMAGE",
+          "permalink": "https://www.instagram.com/p/DZwbKJfAVWG/",
+          "source_account": "26926296510378454",
+          "timestamp": "2026-06-19T06:00:25+0000",
+          "username": "truly_group_south_africa",
+          "window": "latest_available"
+        },
+        {
+          "caption": "Protect your frames wherever you go with the Hard Shell Glasses Case. \n\nDurable, compact, and easy to carry, it helps keep your glasses or sunglasses safe from scratches, bumps, and everyday wear.\n\nAvailable now for only R69.\n\nShop now and keep your eyewear protected:\nhttps://trulygroup.co.za/product/hard-case-black/\n\n#TrulyBlue #TrulyGroup #GlassesCase #HardShellCase #EyewearAccessories #GlassesProtection #EverydayEssentials #EyewearCare #ShopSouthAfrica",
+          "comments_count": 0,
+          "id": "18082720940174986",
+          "insights": {
+            "comments": 0,
+            "likes": 0,
+            "reach": 72,
+            "saved": 1,
+            "shares": 0,
+            "total_interactions": 1,
+            "views": 101
+          },
+          "like_count": 0,
+          "media_product_type": "FEED",
+          "media_type": "IMAGE",
+          "permalink": "https://www.instagram.com/p/DZrRjZyjUhE/",
+          "source_account": "26926296510378454",
+          "timestamp": "2026-06-17T06:00:17+0000",
+          "username": "truly_group_south_africa",
+          "window": "latest_available"
+        },
+        {
+          "caption": "Classic, confident, and made for everyday wear - the Panther Black Polarized Sunglasses bring sharp style and sun-ready comfort to any look.\n\nDesigned to reduce glare and elevate your outdoor essentials, these are your go-to frames for driving, weekends, and summer days out.\n\nAvailable now for R499.\n\nShop now and step out in Panther Black:\nhttps://trulygroup.co.za/product/panther/\n\n#TrulyBlue #TrulyGroup #PantherBlack #PolarizedSunglasses #SunglassesSA #EverydayStyle #SummerEssentials #EyewearStyle #ShopSouthAfrica",
+          "comments_count": 0,
+          "id": "18101345786279488",
+          "insights": {
+            "comments": 0,
+            "likes": 0,
+            "reach": 71,
+            "saved": 0,
+            "shares": 0,
+            "total_interactions": 0,
+            "views": 99
+          },
+          "like_count": 0,
+          "media_product_type": "FEED",
+          "media_type": "IMAGE",
+          "permalink": "https://www.instagram.com/p/DZmH9LEjVzR/",
+          "source_account": "26926296510378454",
+          "timestamp": "2026-06-15T06:00:13+0000",
+          "username": "truly_group_south_africa",
+          "window": "latest_available"
+        },
+        {
+          "caption": "Keep your lenses crystal clear with the Microfibre Lens Cloth. Soft, compact, and easy to carry, it is perfect for cleaning glasses, sunglasses, and screens without scratching.\n\nAvailable now for only R10:\nhttps://trulygroup.co.za/product/microfibre-cloth/\n\nShop now and keep your view spotless.\n\n#TrulyBlue #TrulyGroup #MicrofibreCloth #LensCloth #GlassesAccessories #EyewearCare #ScreenCare #EverydayEssentials #ShopSouthAfrica",
+          "comments_count": 0,
+          "id": "18087406682638345",
+          "insights": {
+            "comments": 0,
+            "likes": 1,
+            "reach": 76,
+            "saved": 0,
+            "shares": 0,
+            "total_interactions": 1,
+            "views": 105
+          },
+          "like_count": 1,
+          "media_product_type": "FEED",
+          "media_type": "IMAGE",
+          "permalink": "https://www.instagram.com/p/DZeZmL7AXc_/",
+          "source_account": "26926296510378454",
+          "timestamp": "2026-06-12T06:00:26+0000",
+          "username": "truly_group_south_africa",
+          "window": "latest_available"
+        },
+        {
+          "caption": "Take your recovery routine to the next level with the Portable Ice Bath Full Set. Complete with recovery essentials, this set is made for cold therapy at home, after training, or whenever your body needs a serious reset.\n\nAvailable on Takealot for R1599:\nhttps://www.takealot.com/trulyhealth-portable-ice-bath-full-set/PLID94114477\n\nShop now and make recovery part of your lifestyle.\n\n#TrulyGroup #TrulyHealth #PortableIceBath #IceBathFullSet #ColdTherapy #RecoveryRoutine #FitnessRecovery #WellnessSA #Takealot #ShopSouthAfrica",
+          "comments_count": 0,
+          "id": "17942854185225803",
+          "insights": {
+            "comments": 0,
+            "likes": 1,
+            "reach": 110,
+            "saved": 0,
+            "shares": 1,
+            "total_interactions": 3,
+            "views": 142
+          },
+          "like_count": 1,
+          "media_product_type": "FEED",
+          "media_type": "IMAGE",
+          "permalink": "https://www.instagram.com/p/DZZQDZ-CqdW/",
+          "source_account": "26926296510378454",
+          "timestamp": "2026-06-10T06:00:52+0000",
+          "username": "truly_group_south_africa",
+          "window": "latest_available"
+        },
+        {
+          "caption": "Stay focused through every scroll, meeting, and work session with the Belleza Blue Light Blocking Glasses. \n\nA sleek everyday frame designed for digital comfort, helping make screen time feel easier while keeping your look polished.\n\nAvailable now for R349.\n\nShop now and upgrade your daily screen essentials:\nhttps://trulygroup.co.za/product/belezza/\n\n#TrulyBlue #TrulyGroup #BlueLightBlocking #Belleza #DigitalWellness #ScreenTimeEssentials #WorkdayStyle #EyeCare #ShopSouthAfrica",
+          "comments_count": 0,
+          "id": "18065110493439099",
+          "insights": {
+            "comments": 0,
+            "likes": 1,
+            "reach": 81,
+            "saved": 2,
+            "shares": 0,
+            "total_interactions": 3,
+            "views": 111
+          },
+          "like_count": 1,
+          "media_product_type": "FEED",
+          "media_type": "IMAGE",
+          "permalink": "https://www.instagram.com/p/DZUGdzagfDM/",
+          "source_account": "26926296510378454",
+          "timestamp": "2026-06-08T06:00:52+0000",
+          "username": "truly_group_south_africa",
+          "window": "latest_available"
+        }
+      ],
+      "status": "connected"
+    },
+    "mode": "research_only_no_posting",
+    "posting_scope": "Instagram posting only later; X/Twitter is read-only research signal only.",
+    "twitter": {
+      "blocker": "No active connection found for toolkit \"twitter\". Run `composio link twitter`, then retry.; No active connection found for toolkit \"twitter\". Run `composio link twitter`, then retry.",
+      "connected": false,
+      "items": [],
+      "status": "blocked"
+    }
+  },
+  "source_count": 31,
+  "sources": [
+    {
+      "query": "viral reel hook examples for product brands",
+      "snippet": "viral adjective (INTERNET) used to describe something that quickly becomes very popular or well known by being published on the internet or sent from person to person by email, phone, etc.:",
+      "title": "VIRAL | English meaning - Cambridge Dictionary",
+      "url": "https://dictionary.cambridge.org/dictionary/english/viral"
+    },
+    {
+      "query": "viral reel hook examples for product brands",
+      "snippet": "Learn what viral means with clear definitions, pronunciation, synonyms, and real-world examples. Simple explanations to help you use viral correctly.",
+      "title": "What Does viral Mean? Definition & Examples | Dictionary.net",
+      "url": "https://www.dictionary.net/dictionary/viral"
+    },
+    {
+      "query": "viral reel hook examples for product brands",
+      "snippet": "viral adjective (INTERNET) used to describe something that quickly becomes very popular or well known by being published on the internet or sent from person to person by email, phone, etc.:",
+      "title": "VIRAL | definition in the Cambridge English Dictionary",
+      "url": "https://dictionary.cambridge.org/us/dictionary/english/viral"
+    },
+    {
+      "query": "eyewear brand Instagram reels examples",
+      "snippet": "Discover the latest designer eyewear and start the year off with a fresh new look. Discover stylish vision solutions for kids, including myopia management options made for the classroom and beyond. It\u2019s \u2026",
+      "title": "Prescription Glasses, Sunglasses & Contacts | LensCrafters",
+      "url": "https://www.lenscrafters.com/?msockid=37209067d6c96a71156087c1d7326b95"
+    },
+    {
+      "query": "eyewear brand Instagram reels examples",
+      "snippet": "Whatever your style, we\u2019ve got the perfect frame shape for you. Magnetically snap on bold patterns, classic colors, or UV-blocking Sun Tops. Each and every Pair is carefully hand-assembled in the \u2026",
+      "title": "Pair Eyewear : Customizable Glasses and Sunglasses",
+      "url": "https://paireyewear.com/?msockid=37209067d6c96a71156087c1d7326b95"
+    },
+    {
+      "query": "eyewear brand Instagram reels examples",
+      "snippet": "GlassesUSA.com offers a full range of eyewear, including prescription eyeglasses, non-prescription glasses, sunglasses, and prescription sunglasses for adults and kids.",
+      "title": "The #1 Store for Glasses Online | Get 50% Off Eyeglasses Online ...",
+      "url": "https://m.glassesusa.com/"
+    },
+    {
+      "query": "sunglasses Instagram reel ideas",
+      "snippet": "Dec 17, 2024 \u00b7 \u1ee8ng d\u1ee5ng Canva \u0111\u00e3 tr\u1edf n\u00ean quen thu\u1ed9c v\u1edbi r\u1ea5t nhi\u1ec1u ng\u01b0\u1eddi, \u0111\u1eb7c bi\u1ec7t l\u00e0 nh\u1eefng ai y\u00eau th\u00edch thi\u1ebft k\u1ebf. V\u1edbi giao di\u1ec7n \u2026",
+      "title": "H\u01b0\u1edbng D\u1eabn C\u00e1ch X\u00f3a \u00c2m Thanh Video Tr\u00ean Canva Chi Ti\u1ebft Nh\u1ea5t",
+      "url": "https://tinhte.vn/thread/huong-dan-cach-xoa-am-thanh-video-tren-canva-chi-tiet-nhat.3918509/"
+    },
+    {
+      "query": "blue light glasses viral video hooks",
+      "snippet": "See what others said about this video while it was live.",
+      "title": "yung kai - blue (official music video) - YouTube",
+      "url": "https://www.youtube.com/watch?v=IpFX2vq8HKw"
+    },
+    {
+      "query": "eyewear accessories lens wipes social media content",
+      "snippet": "Discover the latest designer eyewear and start the year off with a fresh new look. Discover stylish vision solutions for kids, including myopia management options made for the classroom and beyond. It\u2019s \u2026",
+      "title": "Prescription Glasses, Sunglasses & Contacts | LensCrafters",
+      "url": "https://www.lenscrafters.com/?msockid=0d0c7bb77a706e302d0d6c117ba06fb3"
+    },
+    {
+      "query": "eyewear accessories lens wipes social media content",
+      "snippet": "Whatever your style, we\u2019ve got the perfect frame shape for you. Magnetically snap on bold patterns, classic colors, or UV-blocking Sun Tops. Each and every Pair is carefully hand-assembled in the \u2026",
+      "title": "Pair Eyewear : Customizable Glasses and Sunglasses",
+      "url": "https://paireyewear.com/?msockid=0d0c7bb77a706e302d0d6c117ba06fb3"
+    },
+    {
+      "query": "screen time kids blue light glasses parent marketing",
+      "snippet": "Great when you want to do a Powerpoint video screen capture to create a tutorial or videos for your online classes. You can record everything that\u2019s on your screen with ScreenRec which makes it one \u2026",
+      "title": "Free Screen Recorder For PC \u2013 No Time Limit, No Watermark",
+      "url": "https://screenrec.com/screen-recorder/"
+    },
+    {
+      "query": "eyewear brand Instagram reels examples",
+      "snippet": "EYEWEAR FOR EVERYONE\u00ae Join millions finding better vision care and style with affordable glasses.",
+      "title": "Zenni Optical | Eyewear for Everyone\u00ae | Affordable Glasses and \u2026",
+      "url": "https://www.zennioptical.com/?msockid=37209067d6c96a71156087c1d7326b95"
+    },
+    {
+      "query": "eyewear brand Instagram reels examples",
+      "snippet": "Whether you need durable titanium frames, progressive lenses, or blue light blocking glasses, you pay exactly what the product costs to make. No retail fees. No bullshit. Just high-quality, affordable \u2026",
+      "title": "Blacksheep Glasses\u2122 Official US Store | Eyewear from $0.99",
+      "url": "https://www.blacksheep.io/us/"
+    },
+    {
+      "query": "eyewear brand Instagram reels examples",
+      "snippet": "Use your insurance to shop a large selection of glasses, suns, and contact lenses online at Eyeconic! As summer draws to a close, it\u2019s time to prepare for back-to-school season. Be sure to prioritize your \u2026",
+      "title": "Visionworks: Prescription Glasses, Contacts & Eye Exams",
+      "url": "https://www.visionworks.com/"
+    },
+    {
+      "query": "eyewear accessories lens wipes social media content",
+      "snippet": "EYEWEAR FOR EVERYONE\u00ae Join millions finding better vision care and style with affordable glasses.",
+      "title": "Zenni Optical | Eyewear for Everyone\u00ae | Affordable Glasses and \u2026",
+      "url": "https://www.zennioptical.com/?msockid=0d0c7bb77a706e302d0d6c117ba06fb3"
+    },
+    {
+      "query": "eyewear brand Instagram reels examples",
+      "snippet": "Shop the largest selection of glasses online. Free Shipping and Easy Returns on all Eyeglasses, prescription sunglasses, and sunglasses for men, women, and kids.",
+      "title": "Glasses Frames, Prescription Sunglasses & Eyeglasses Online ...",
+      "url": "https://www.framesdirect.com/"
+    },
+    {
+      "query": "eyewear brand Instagram reels examples",
+      "snippet": "Vivue is revolutionizing eyewear pricing. We are the only online glasses store that shares cost price and gross profit. Trust us for quality and fairness. Shop today.",
+      "title": "Affordable Prescription Glasses, Eyewear Online | Vivue",
+      "url": "https://www.vivue.com/"
+    },
+    {
+      "query": "eyewear brand Instagram reels examples",
+      "snippet": "Eyewear to Express Every Vision of You Discover affordable prescription glasses and sunglasses designed to fit your style and budget. Shop thousands of women\u2019s and men\u2019s frames, customize your \u2026",
+      "title": "Buy Prescription Glasses & Sunglasses from $6 | Eyebuydirect",
+      "url": "https://www.eyebuydirect.com/?msockid=37209067d6c96a71156087c1d7326b95"
+    },
+    {
+      "query": "eyewear accessories lens wipes social media content",
+      "snippet": "Eyewear to Express Every Vision of You Discover affordable prescription glasses and sunglasses designed to fit your style and budget. Shop thousands of women\u2019s and men\u2019s frames, customize your \u2026",
+      "title": "Buy Prescription Glasses & Sunglasses from $6 | Eyebuydirect",
+      "url": "https://www.eyebuydirect.com/?msockid=0d0c7bb77a706e302d0d6c117ba06fb3"
+    },
+    {
+      "query": "eyewear brand Instagram reels examples",
+      "snippet": "Shop affordable, high-quality glasses, sunglasses, and contacts at Warby Parker. Frames starting at $95, including prescription lenses.",
+      "title": "Warby Parker: Eyewear Online | We've Got Your Eyes Covered",
+      "url": "https://www.warbyparker.com/?msockid=37209067d6c96a71156087c1d7326b95"
+    },
+    {
+      "query": "eyewear accessories lens wipes social media content",
+      "snippet": "Shop affordable, high-quality glasses, sunglasses, and contacts at Warby Parker. Frames starting at $95, including prescription lenses.",
+      "title": "Warby Parker: Eyewear Online | We've Got Your Eyes Covered",
+      "url": "https://www.warbyparker.com/?msockid=0d0c7bb77a706e302d0d6c117ba06fb3"
+    },
+    {
+      "query": "composio_instagram_recent_media",
+      "snippet": "Sharp style meets everyday sun protection with the Truly Group Phantom Polarized Sunglasses. \n\nDesigned to cut glare and keep your look effortlessly refined, they\u2019re the perfect pair for driving, weekends out, and everything in between - all for R499.\n\nShop now and step into every day in style.\nhttp Posted 2026-06-29T06:00:06+0000 likes=1 comments=0 insights: views=93, reach=57, saved=0, shares=0, total_interactions=3",
+      "title": "Instagram IMAGE from truly_group_south_africa",
+      "url": "https://www.instagram.com/p/DaKLEhUiVe2/"
+    },
+    {
+      "query": "composio_instagram_recent_media",
+      "snippet": "Keep your sunglasses safe on every adventure with the Floating Eyewear Strap.\n\nLightweight, secure, and designed to float, it is perfect for beach days, poolside plans, boating, and outdoor activities where your eyewear needs to stay close.\n\nAvailable now for R69.\n\nShop now and keep your frames secu Posted 2026-06-26T06:00:08+0000 likes=2 comments=1 insights: views=99, reach=73, saved=0, shares=1, total_interactions=6",
+      "title": "Instagram IMAGE from truly_group_south_africa",
+      "url": "https://www.instagram.com/p/DaCcsLfE1bT/"
+    },
+    {
+      "query": "composio_instagram_recent_media",
+      "snippet": "Bring comfort and style to your screen time with the Demi Retro Blue Light Blocking Glasses.\n\nA timeless demi-frame designed for workdays, study sessions, and everyday digital use, helping make long hours in front of screens feel easier.\n\nAvailable now for R349.\n\nShop now and refresh your screen-tim Posted 2026-06-24T06:00:08+0000 likes=2 comments=0 insights: views=89, reach=65, saved=0, shares=1, total_interactions=5",
+      "title": "Instagram IMAGE from truly_group_south_africa",
+      "url": "https://www.instagram.com/p/DZ9TGbwidTI/"
+    },
+    {
+      "query": "composio_instagram_recent_media",
+      "snippet": "Bring professional-level recovery home with the Large Ice Bath with Chiller Combo.\n\nDesigned for consistent cold therapy, easy temperature control, and a premium recovery experience, it is ideal for athletes, wellness spaces, and anyone serious about recovery.\n\nAvailable on Takealot for R29 000:\nhtt Posted 2026-06-22T06:00:24+0000 likes=1 comments=0 insights: views=89, reach=75, saved=0, shares=0, total_interactions=2",
+      "title": "Instagram IMAGE from truly_group_south_africa",
+      "url": "https://www.instagram.com/p/DZ4JitdFGh-/"
+    },
+    {
+      "query": "composio_instagram_recent_media",
+      "snippet": "Keep every lens fresh and clear with Alcohol Lens Wipes.\n\nConvenient, individually packed, and perfect for glasses, sunglasses, and screens, they make it easy to clean on the go without the fuss.\n\nAvailable now in a 100 pack for R115.\n\nShop now and keep clarity within reach:\nhttps://trulygroup.co.za Posted 2026-06-19T06:00:25+0000 likes=3 comments=0 insights: views=142, reach=110, saved=0, shares=1, total_interactions=7",
+      "title": "Instagram IMAGE from truly_group_south_africa",
+      "url": "https://www.instagram.com/p/DZwbKJfAVWG/"
+    },
+    {
+      "query": "composio_instagram_recent_media",
+      "snippet": "Protect your frames wherever you go with the Hard Shell Glasses Case. \n\nDurable, compact, and easy to carry, it helps keep your glasses or sunglasses safe from scratches, bumps, and everyday wear.\n\nAvailable now for only R69.\n\nShop now and keep your eyewear protected:\nhttps://trulygroup.co.za/produc Posted 2026-06-17T06:00:17+0000 likes=0 comments=0 insights: views=101, reach=72, saved=1, shares=0, total_interactions=1",
+      "title": "Instagram IMAGE from truly_group_south_africa",
+      "url": "https://www.instagram.com/p/DZrRjZyjUhE/"
+    },
+    {
+      "query": "composio_instagram_recent_media",
+      "snippet": "Classic, confident, and made for everyday wear - the Panther Black Polarized Sunglasses bring sharp style and sun-ready comfort to any look.\n\nDesigned to reduce glare and elevate your outdoor essentials, these are your go-to frames for driving, weekends, and summer days out.\n\nAvailable now for R499. Posted 2026-06-15T06:00:13+0000 likes=0 comments=0 insights: views=99, reach=71, saved=0, shares=0, total_interactions=0",
+      "title": "Instagram IMAGE from truly_group_south_africa",
+      "url": "https://www.instagram.com/p/DZmH9LEjVzR/"
+    },
+    {
+      "query": "composio_instagram_recent_media",
+      "snippet": "Keep your lenses crystal clear with the Microfibre Lens Cloth. Soft, compact, and easy to carry, it is perfect for cleaning glasses, sunglasses, and screens without scratching.\n\nAvailable now for only R10:\nhttps://trulygroup.co.za/product/microfibre-cloth/\n\nShop now and keep your view spotless.\n\n#Tr Posted 2026-06-12T06:00:26+0000 likes=1 comments=0 insights: views=105, reach=76, saved=0, shares=0, total_interactions=1",
+      "title": "Instagram IMAGE from truly_group_south_africa",
+      "url": "https://www.instagram.com/p/DZeZmL7AXc_/"
+    },
+    {
+      "query": "composio_instagram_recent_media",
+      "snippet": "Take your recovery routine to the next level with the Portable Ice Bath Full Set. Complete with recovery essentials, this set is made for cold therapy at home, after training, or whenever your body needs a serious reset.\n\nAvailable on Takealot for R1599:\nhttps://www.takealot.com/trulyhealth-portable Posted 2026-06-10T06:00:52+0000 likes=1 comments=0 insights: views=142, reach=110, saved=0, shares=1, total_interactions=3",
+      "title": "Instagram IMAGE from truly_group_south_africa",
+      "url": "https://www.instagram.com/p/DZZQDZ-CqdW/"
+    },
+    {
+      "query": "composio_instagram_recent_media",
+      "snippet": "Stay focused through every scroll, meeting, and work session with the Belleza Blue Light Blocking Glasses. \n\nA sleek everyday frame designed for digital comfort, helping make screen time feel easier while keeping your look polished.\n\nAvailable now for R349.\n\nShop now and upgrade your daily screen es Posted 2026-06-08T06:00:52+0000 likes=1 comments=0 insights: views=111, reach=81, saved=2, shares=0, total_interactions=3",
+      "title": "Instagram IMAGE from truly_group_south_africa",
+      "url": "https://www.instagram.com/p/DZUGdzagfDM/"
+    }
+  ],
+  "status": "complete",
+  "verified_last_24h_social_sources": false,
+  "worker_name": "researcher"
+}

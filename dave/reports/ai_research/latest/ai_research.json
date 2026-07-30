@@ -1,0 +1,36 @@
+{
+  "ai_metadata": {
+    "attempts": 1,
+    "completed_at": "2026-07-30T05:09:03.675542+00:00",
+    "input_digest": "592cf59e051cb9bc",
+    "latency_ms": 66201,
+    "model": "gemma3:4b",
+    "output_digest": "85757c6930b2c544",
+    "prompt_version": "v1",
+    "provider": "ollama-openai-compatible",
+    "rules_version": "rules-v1",
+    "started_at": "2026-07-30T05:07:57.474061+00:00",
+    "status": "complete",
+    "worker": "research"
+  },
+  "audience_problems": [
+    "Lack of engaging content formats for target audiences.",
+    "Potential misuse of claims regarding eye health."
+  ],
+  "confidence": "high",
+  "evidence_gaps": [
+    "Specific examples of TrulyBlue's successful reel campaigns.",
+    "Detailed audience segmentation data."
+  ],
+  "format_recommendations": [
+    "Short Reels (fast hooks)",
+    "Lens-wipe/accessory demos",
+    "Sunny outdoor asset angles"
+  ],
+  "opportunities": [
+    "Utilize trending 'viral reel hook' examples.",
+    "Demonstrate product utility through practical demonstrations.",
+    "Focus on comfort and routine benefits aligned with approved messaging."
+  ],
+  "summary": "High confidence in leveraging viral reel hook strategies and showcasing practical product use cases, focusing on comfort and routine improvement."
+}

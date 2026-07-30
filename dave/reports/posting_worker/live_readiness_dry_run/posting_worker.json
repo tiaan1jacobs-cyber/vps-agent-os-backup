@@ -1,0 +1,46 @@
+{
+  "brand": "TrulyBlue",
+  "created_at": "2026-07-08T05:34:35.295656+00:00",
+  "execution_json_path": "reports/posting_worker/live_readiness_dry_run/execution/dave_publish_execution.json",
+  "execution_markdown_path": "reports/posting_worker/live_readiness_dry_run/execution/dave_publish_execution.md",
+  "failure_count": 1,
+  "failures": [
+    {
+      "asset_name": "Arctic.jpg",
+      "caption": "Bright day out? Let your frames do more.\n\nArctic.jpg is being used for a outdoor glare post. Dave is leaning into this direction because current research says: Use sunny outdoor/glare angles for sunglasses assets.\n\nInvite shoppers to choose a pair for bright outdoor days.\n\n#TrulyBlue #Eyewear #Sunglasses #SunnyStyle",
+      "error": "Scheduled publish time has not arrived yet.",
+      "executed_at": "2026-07-08T05:34:35.295404+00:00",
+      "platform": "instagram",
+      "publish_mode": "dry_run",
+      "publish_provider": "meta_simulator",
+      "scheduled_for": "2026-07-08T05:35:35.081523+00:00",
+      "status": "not_due",
+      "workflow_id": "aa15dae0-3596-4ff2-a793-91b4ed4cbbda"
+    }
+  ],
+  "platform": "instagram",
+  "publish_mode": "dry_run",
+  "publish_provider": "meta_simulator",
+  "queue_count": 1,
+  "queue_json_path": "reports/posting_worker/live_readiness_dry_run/queue/dave_publish_queue.json",
+  "queue_markdown_path": "reports/posting_worker/live_readiness_dry_run/queue/dave_publish_queue.md",
+  "result_count": 1,
+  "results": [
+    {
+      "asset_name": "Arctic.jpg",
+      "caption": "Bright day out? Let your frames do more.\n\nArctic.jpg is being used for a outdoor glare post. Dave is leaning into this direction because current research says: Use sunny outdoor/glare angles for sunglasses assets.\n\nInvite shoppers to choose a pair for bright outdoor days.\n\n#TrulyBlue #Eyewear #Sunglasses #SunnyStyle",
+      "error": "Scheduled publish time has not arrived yet.",
+      "executed_at": "2026-07-08T05:34:35.295404+00:00",
+      "platform": "instagram",
+      "publish_mode": "dry_run",
+      "publish_provider": "meta_simulator",
+      "scheduled_for": "2026-07-08T05:35:35.081523+00:00",
+      "status": "not_due",
+      "workflow_id": "aa15dae0-3596-4ff2-a793-91b4ed4cbbda"
+    }
+  ],
+  "safety_rule": "Only scheduled approval records are queued. Unapproved drafts are ignored.",
+  "status": "completed_with_failures",
+  "success_count": 0,
+  "worker_name": "posting_worker"
+}

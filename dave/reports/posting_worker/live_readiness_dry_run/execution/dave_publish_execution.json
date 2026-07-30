@@ -1,0 +1,14 @@
+[
+  {
+    "asset_name": "Arctic.jpg",
+    "caption": "Bright day out? Let your frames do more.\n\nArctic.jpg is being used for a outdoor glare post. Dave is leaning into this direction because current research says: Use sunny outdoor/glare angles for sunglasses assets.\n\nInvite shoppers to choose a pair for bright outdoor days.\n\n#TrulyBlue #Eyewear #Sunglasses #SunnyStyle",
+    "error": "Scheduled publish time has not arrived yet.",
+    "executed_at": "2026-07-08T05:34:35.295404+00:00",
+    "platform": "instagram",
+    "publish_mode": "dry_run",
+    "publish_provider": "meta_simulator",
+    "scheduled_for": "2026-07-08T05:35:35.081523+00:00",
+    "status": "not_due",
+    "workflow_id": "aa15dae0-3596-4ff2-a793-91b4ed4cbbda"
+  }
+]

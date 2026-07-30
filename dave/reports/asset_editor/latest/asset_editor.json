@@ -1,0 +1,146 @@
+{
+  "brand": "TrulyBlue",
+  "created_at": "2026-07-30T05:21:20.342812+00:00",
+  "edit_count": 5,
+  "edits": [
+    {
+      "asset_name": "Screenshot_20240424_093814_Instagram (002).jpg",
+      "blockers": [],
+      "category": "reading_glasses",
+      "color_treatment": "cool clean grade",
+      "content_gap": "This is a flat product image. A lifestyle shot of someone wearing the product would likely perform better on Instagram. Consider shooting or sourcing a person-wearing version for future content.",
+      "edit_mode": "image_transform",
+      "edit_moves": [
+        "cool_clean_color_grade",
+        "slight_contrast_boost",
+        "center_on_lens_detail",
+        "ensure_1080px_output"
+      ],
+      "enhanced_feed_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Screenshot_20240424_093814_Instagram--002/media_edited/feed_4x5.jpg",
+      "enhanced_square_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Screenshot_20240424_093814_Instagram--002/media_edited/square_1x1.jpg",
+      "enhanced_story_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Screenshot_20240424_093814_Instagram--002/media_edited/story_9x16.jpg",
+      "enhancement_applied": [
+        "source resolution 1080x1080 already at or above 1080px",
+        "brightness 1.02",
+        "contrast 1.08",
+        "saturation 0.92",
+        "unsharp mask applied"
+      ],
+      "resolution_note": "final output at 1080px minimum (1080x1080 source)",
+      "source_path": "data/media_cache/dave/1z2DXtVQR_wLwtuy2kQO-MTcLbRi0C-l-/Screenshot_20240424_093814_Instagram (002).jpg",
+      "status": "edited"
+    },
+    {
+      "asset_name": "fotor-20240409102437-removebg-preview.png",
+      "blockers": [],
+      "category": "reading_glasses",
+      "color_treatment": "cool clean grade",
+      "content_gap": "This is a flat product image. A lifestyle shot of someone wearing the product would likely perform better on Instagram. Consider shooting or sourcing a person-wearing version for future content.",
+      "edit_mode": "image_transform",
+      "edit_moves": [
+        "cool_clean_color_grade",
+        "slight_contrast_boost",
+        "center_on_lens_detail",
+        "ensure_1080px_output"
+      ],
+      "enhanced_feed_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/fotor-20240409102437-removebg-preview/media_edited/feed_4x5.jpg",
+      "enhanced_square_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/fotor-20240409102437-removebg-preview/media_edited/square_1x1.jpg",
+      "enhanced_story_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/fotor-20240409102437-removebg-preview/media_edited/story_9x16.jpg",
+      "enhancement_applied": [
+        "upscaled from 408x612 to 1080x1620",
+        "brightness 1.02",
+        "contrast 1.08",
+        "saturation 0.92",
+        "unsharp mask applied"
+      ],
+      "resolution_note": "final output at 1080px minimum (408x612 source)",
+      "source_path": "data/media_cache/dave/1WZZ0pBJSTmRfaNuJwumkRLkJ1feAUu-n/fotor-20240409102437-removebg-preview.png",
+      "status": "edited"
+    },
+    {
+      "asset_name": "1.mp4",
+      "blockers": [],
+      "category": "reading_glasses",
+      "color_treatment": "cool clean grade",
+      "content_gap": "This is a flat product image. A lifestyle shot of someone wearing the product would likely perform better on Instagram. Consider shooting or sourcing a person-wearing version for future content.",
+      "edit_mode": "image_transform",
+      "edit_moves": [
+        "cool_clean_color_grade",
+        "slight_contrast_boost",
+        "center_on_lens_detail",
+        "ensure_1080px_output"
+      ],
+      "enhanced_feed_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/1/media_edited/feed_4x5.jpg",
+      "enhanced_square_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/1/media_edited/square_1x1.jpg",
+      "enhanced_story_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/1/media_edited/story_9x16.jpg",
+      "enhancement_applied": [
+        "source resolution 1080x1920 already at or above 1080px",
+        "brightness 1.02",
+        "contrast 1.08",
+        "saturation 0.92",
+        "unsharp mask applied"
+      ],
+      "resolution_note": "final output at 1080px minimum (1080x1920 source)",
+      "source_path": "data/media_cache/dave/1yBtfEQiSzqNBVVVK4uzrv50u-rnYqbfk/1.mp4",
+      "status": "edited"
+    },
+    {
+      "asset_name": "Oct 4.mp4",
+      "blockers": [],
+      "category": "reading_glasses",
+      "color_treatment": "cool clean grade",
+      "content_gap": "This is a flat product image. A lifestyle shot of someone wearing the product would likely perform better on Instagram. Consider shooting or sourcing a person-wearing version for future content.",
+      "edit_mode": "image_transform",
+      "edit_moves": [
+        "cool_clean_color_grade",
+        "slight_contrast_boost",
+        "center_on_lens_detail",
+        "ensure_1080px_output"
+      ],
+      "enhanced_feed_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Oct-4/media_edited/feed_4x5.jpg",
+      "enhanced_square_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Oct-4/media_edited/square_1x1.jpg",
+      "enhanced_story_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Oct-4/media_edited/story_9x16.jpg",
+      "enhancement_applied": [
+        "source resolution 1080x1920 already at or above 1080px",
+        "brightness 1.02",
+        "contrast 1.08",
+        "saturation 0.92",
+        "unsharp mask applied"
+      ],
+      "resolution_note": "final output at 1080px minimum (1080x1920 source)",
+      "source_path": "data/media_cache/dave/1z7nzeDXbGgD-f9ayYr9PtAw767PHDy_K/Oct 4.mp4",
+      "status": "edited"
+    },
+    {
+      "asset_name": "Oct 2.mp4",
+      "blockers": [],
+      "category": "reading_glasses",
+      "color_treatment": "cool clean grade",
+      "content_gap": "This is a flat product image. A lifestyle shot of someone wearing the product would likely perform better on Instagram. Consider shooting or sourcing a person-wearing version for future content.",
+      "edit_mode": "image_transform",
+      "edit_moves": [
+        "cool_clean_color_grade",
+        "slight_contrast_boost",
+        "center_on_lens_detail",
+        "ensure_1080px_output"
+      ],
+      "enhanced_feed_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Oct-2/media_edited/feed_4x5.jpg",
+      "enhanced_square_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Oct-2/media_edited/square_1x1.jpg",
+      "enhanced_story_path": "/opt/Dave-Marketing-OS/reports/post_prep/latest/packages/Oct-2/media_edited/story_9x16.jpg",
+      "enhancement_applied": [
+        "source resolution 1080x1920 already at or above 1080px",
+        "brightness 1.02",
+        "contrast 1.08",
+        "saturation 0.92",
+        "unsharp mask applied"
+      ],
+      "resolution_note": "final output at 1080px minimum (1080x1920 source)",
+      "source_path": "data/media_cache/dave/1riIP7IKgIwSaIjA7UgN8cNh7CluGG2o0/Oct 2.mp4",
+      "status": "edited"
+    }
+  ],
+  "next_agent_step": "Send edited assets back to approval cards for final review.",
+  "research_run_id": "2026-07-30T05:03:07.160989+00:00",
+  "status": "complete",
+  "worker_name": "asset_editor"
+}

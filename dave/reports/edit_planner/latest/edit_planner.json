@@ -1,0 +1,510 @@
+{
+  "brand": "TrulyBlue",
+  "chosen_asset_count": 5,
+  "created_at": "2026-07-30T05:10:09.373680+00:00",
+  "edit_plans": [
+    {
+      "asset_id": "1z2DXtVQR_wLwtuy2kQO-MTcLbRi0C-l-",
+      "asset_name": "Screenshot_20240424_093814_Instagram (002).jpg",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_capabilities": [
+        "feed_post",
+        "story",
+        "product_detail",
+        "background_composite"
+      ],
+      "content_pillar": "outdoor glare and style",
+      "content_role": "product_only",
+      "cover_text": "SUN READY",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "drive_url": "https://drive.google.com/file/d/1z2DXtVQR_wLwtuy2kQO-MTcLbRi0C-l-/view?usp=drivesdk",
+      "edit_mode": "story_cover_refresh",
+      "edit_recipe": [
+        "9:16 crop",
+        "short overlay",
+        "poll_or_question",
+        "story_sequence"
+      ],
+      "edit_recipes": [
+        "4x5_product_crop",
+        "9x16_story_crop",
+        "clean_background_composite",
+        "product_detail_overlay"
+      ],
+      "editing_moves": [
+        "9:16 crop",
+        "short overlay",
+        "poll_or_question",
+        "story_sequence",
+        "cut_into_short_clips",
+        "test_music_led_cuts",
+        "add_cover_text_overlay",
+        "use_clean_product_crop"
+      ],
+      "exact_local_manifest_match": true,
+      "family_key": "screenshot20240424093814instagram002",
+      "hook": "Bright day out? Let your frames do more.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "is_lifestyle": false,
+      "local_asset_id": "1z2DXtVQR_wLwtuy2kQO-MTcLbRi0C-l-",
+      "local_path": "",
+      "media_edit_plan": {
+        "media_kind": "image",
+        "steps": [
+          {
+            "detail": "Boost contrast, colour, and sharpness for a cleaner product look.",
+            "step": "auto_enhance"
+          },
+          {
+            "detail": "Upscale to at least 1080px on the short edge with high-quality resampling.",
+            "step": "upscale_if_small"
+          },
+          {
+            "detail": "Center-weighted crop toward the product for each Instagram ratio.",
+            "step": "smart_crop"
+          },
+          {
+            "detail": "Slightly warm the tone to match a sunny outdoor mood.",
+            "step": "warm_tone"
+          }
+        ],
+        "target_ratio": "4:5 feed / 9:16 story"
+      },
+      "media_kind": "image",
+      "mime_type": "image/jpeg",
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "next_step": "send_to_edit_planner",
+      "path": "FBI Trulyblue/SUNGLASSES/Screenshot_20240424_093814_Instagram (002).jpg",
+      "persona": "sun_outdoor",
+      "picker_reasons": [
+        "product-only reference penalty; prefer true content assets",
+        "owner approved angle outdoor_glare",
+        "matches priority angle outdoor_glare",
+        "supports shop-pair CTA direction",
+        "has clear edit-planner handoff",
+        "has traceable asset id",
+        "avoids repeating product family screenshot_20240424_093814_instagram (002)"
+      ],
+      "picker_score": 102,
+      "planned_format": "story",
+      "planned_slot": "morning_story",
+      "recommended_format": "feed_or_story",
+      "recommended_formats": [
+        "feed_post",
+        "story"
+      ],
+      "score": 38,
+      "score_reasons": [
+        "base postable asset",
+        "priority category: sunglasses",
+        "traceable Drive URL present",
+        "Drive/source id present"
+      ],
+      "selection_status": "product_reference",
+      "shot_plan": [
+        "Open with bright outdoor glare problem shot.",
+        "Cut to frame-on-face confidence moment.",
+        "Hold a readable cover frame for story/feed export."
+      ],
+      "source": "source_asset_analyser_brief+local_manifest",
+      "target_aspect_ratio": "9:16",
+      "target_duration_seconds": 7,
+      "thumbnail_strategy": "4x5_profile_cover_and_9x16_story_crop",
+      "writer_brief": "Write captions and CTA variants for Screenshot_20240424_093814_Instagram (002).jpg using the outdoor_glare angle and the CTA direction: Invite shoppers to choose a pair for bright outdoor days."
+    },
+    {
+      "asset_id": "1WZZ0pBJSTmRfaNuJwumkRLkJ1feAUu-n",
+      "asset_name": "fotor-20240409102437-removebg-preview.png",
+      "category": "sunglasses",
+      "content_angle": "outdoor_glare",
+      "content_capabilities": [
+        "feed_post",
+        "story",
+        "product_detail",
+        "background_composite"
+      ],
+      "content_pillar": "outdoor glare and style",
+      "content_role": "product_only",
+      "cover_text": "SUN READY",
+      "cta_direction": "Invite shoppers to choose a pair for bright outdoor days.",
+      "drive_url": "https://drive.google.com/file/d/1WZZ0pBJSTmRfaNuJwumkRLkJ1feAUu-n/view?usp=drivesdk",
+      "edit_mode": "story_cover_refresh",
+      "edit_recipe": [
+        "strong opening frame",
+        "profile_grid cover",
+        "4:5 or 9:16 output",
+        "clear CTA"
+      ],
+      "edit_recipes": [
+        "4x5_product_crop",
+        "9x16_story_crop",
+        "clean_background_composite",
+        "product_detail_overlay"
+      ],
+      "editing_moves": [
+        "strong opening frame",
+        "profile_grid cover",
+        "4:5 or 9:16 output",
+        "clear CTA",
+        "cut_into_short_clips",
+        "test_music_led_cuts",
+        "add_cover_text_overlay",
+        "use_clean_product_crop"
+      ],
+      "exact_local_manifest_match": true,
+      "family_key": "fotor20240409102437removebgpreview",
+      "hook": "Bright day out? Let your frames do more.",
+      "hook_options": [
+        "Glare stealing the moment?",
+        "Your sunny-day essential",
+        "Step outside with clearer comfort"
+      ],
+      "is_lifestyle": false,
+      "local_asset_id": "1WZZ0pBJSTmRfaNuJwumkRLkJ1feAUu-n",
+      "local_path": "",
+      "media_edit_plan": {
+        "media_kind": "image",
+        "steps": [
+          {
+            "detail": "Boost contrast, colour, and sharpness for a cleaner product look.",
+            "step": "auto_enhance"
+          },
+          {
+            "detail": "Upscale to at least 1080px on the short edge with high-quality resampling.",
+            "step": "upscale_if_small"
+          },
+          {
+            "detail": "Center-weighted crop toward the product for each Instagram ratio.",
+            "step": "smart_crop"
+          },
+          {
+            "detail": "Slightly warm the tone to match a sunny outdoor mood.",
+            "step": "warm_tone"
+          }
+        ],
+        "target_ratio": "4:5 feed / 9:16 story"
+      },
+      "media_kind": "image",
+      "mime_type": "image/png",
+      "mood_music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "music_direction": "sunny, confident, premium outdoor mood; bright lifestyle or beach-style music",
+      "next_step": "send_to_edit_planner",
+      "path": "FBI Trulyblue/SUNGLASSES/fotor-20240409102437-removebg-preview.png",
+      "persona": "sun_outdoor",
+      "picker_reasons": [
+        "product-only reference penalty; prefer true content assets",
+        "owner approved angle outdoor_glare",
+        "matches priority angle outdoor_glare",
+        "supports shop-pair CTA direction",
+        "has clear edit-planner handoff",
+        "has traceable asset id",
+        "avoids repeating product family fotor_20240409102437_removebg_preview"
+      ],
+      "picker_score": 102,
+      "planned_format": "feed_post",
+      "planned_slot": "evening_main_post",
+      "recommended_format": "feed_or_story",
+      "recommended_formats": [
+        "feed_post",
+        "story"
+      ],
+      "score": 38,
+      "score_reasons": [
+        "base postable asset",
+        "priority category: sunglasses",
+        "traceable Drive URL present",
+        "Drive/source id present"
+      ],
+      "selection_status": "product_reference",
+      "shot_plan": [
+        "Open with bright outdoor glare problem shot.",
+        "Cut to frame-on-face confidence moment.",
+        "Hold a readable cover frame for story/feed export."
+      ],
+      "source": "source_asset_analyser_brief+local_manifest",
+      "target_aspect_ratio": "9:16",
+      "target_duration_seconds": 7,
+      "thumbnail_strategy": "4x5_profile_cover_and_9x16_story_crop",
+      "writer_brief": "Write captions and CTA variants for fotor-20240409102437-removebg-preview.png using the outdoor_glare angle and the CTA direction: Invite shoppers to choose a pair for bright outdoor days."
+    },
+    {
+      "asset_id": "1yBtfEQiSzqNBVVVK4uzrv50u-rnYqbfk",
+      "asset_name": "1.mp4",
+      "category": "reading_glasses",
+      "content_angle": "screen_comfort",
+      "content_pillar": "screen comfort and productivity",
+      "cover_text": "SCREEN RELIEF",
+      "cta_direction": "Invite screen-heavy workers to upgrade everyday visual comfort.",
+      "drive_url": "https://drive.google.com/file/d/1yBtfEQiSzqNBVVVK4uzrv50u-rnYqbfk/view?usp=drivesdk",
+      "edit_mode": "story_cover_refresh",
+      "edit_recipe": [
+        "9:16 crop",
+        "short overlay",
+        "poll_or_question",
+        "story_sequence"
+      ],
+      "editing_moves": [
+        "9:16 crop",
+        "short overlay",
+        "poll_or_question",
+        "story_sequence",
+        "cut_into_short_clips",
+        "test_music_led_cuts",
+        "add_cover_text_overlay",
+        "use_clean_product_crop"
+      ],
+      "exact_local_manifest_match": false,
+      "family_key": "1",
+      "hook": "Long screen day again?",
+      "hook_options": [
+        "Long screen day?",
+        "Give your eyes a softer setup",
+        "Work, scroll, read \u2014 more comfortably"
+      ],
+      "is_lifestyle": false,
+      "local_path": "",
+      "media_edit_plan": {
+        "media_kind": "video",
+        "steps": [
+          {
+            "detail": "Trim to the first 15 seconds (strongest opening).",
+            "step": "clip"
+          },
+          {
+            "detail": "Scale and pad to 1080x1920 for Reels.",
+            "step": "scale_9x16"
+          },
+          {
+            "detail": "Normalize loudness for consistent playback.",
+            "step": "normalize_audio"
+          }
+        ],
+        "target_duration_seconds": 15,
+        "target_ratio": "9:16"
+      },
+      "media_kind": "video",
+      "mood_music_direction": "focused, calm, productive; light ambient or workday music",
+      "music_direction": "focused, calm, productive; light ambient or workday music",
+      "next_step": "send_to_edit_planner",
+      "persona": "screen_heavy_pro",
+      "picker_reasons": [
+        "fits priority short-form reel direction",
+        "has clear edit-planner handoff",
+        "has traceable asset id",
+        "avoids repeating product family 1"
+      ],
+      "picker_score": 84,
+      "planned_format": "story",
+      "planned_slot": "morning_story",
+      "recommended_format": "reel",
+      "score": 58,
+      "score_reasons": [
+        "base postable asset",
+        "video asset: strong Reel candidate",
+        "traceable Drive URL present",
+        "format fit mentions Reel",
+        "Drive/source id present"
+      ],
+      "shot_plan": [
+        "Open on the main pain or style moment.",
+        "Show the product solution clearly.",
+        "Hold a readable cover frame for story/feed export."
+      ],
+      "source": "source_asset_analyser_brief",
+      "target_aspect_ratio": "9:16",
+      "target_duration_seconds": 7,
+      "writer_brief": "Write captions and CTA variants for 1.mp4 using the screen_comfort angle and the CTA direction: Invite screen-heavy workers to upgrade everyday visual comfort."
+    },
+    {
+      "asset_id": "1z7nzeDXbGgD-f9ayYr9PtAw767PHDy_K",
+      "asset_name": "Oct 4.mp4",
+      "category": "reading_glasses",
+      "content_angle": "screen_comfort",
+      "content_pillar": "screen comfort and productivity",
+      "cover_text": "SCREEN RELIEF",
+      "cta_direction": "Invite screen-heavy workers to upgrade everyday visual comfort.",
+      "drive_url": "https://drive.google.com/file/d/1z7nzeDXbGgD-f9ayYr9PtAw767PHDy_K/view?usp=drivesdk",
+      "edit_mode": "video_reel_cut",
+      "edit_recipe": [
+        "strong opening frame",
+        "profile_grid cover",
+        "4:5 or 9:16 output",
+        "clear CTA"
+      ],
+      "editing_moves": [
+        "strong opening frame",
+        "profile_grid cover",
+        "4:5 or 9:16 output",
+        "clear CTA",
+        "cut_into_short_clips",
+        "test_music_led_cuts",
+        "add_pattern_interrupt_open",
+        "hold_product_closeup",
+        "end_on_cta_frame"
+      ],
+      "exact_local_manifest_match": false,
+      "family_key": "oct4",
+      "hook": "Long screen day again?",
+      "hook_options": [
+        "Long screen day?",
+        "Give your eyes a softer setup",
+        "Work, scroll, read \u2014 more comfortably"
+      ],
+      "is_lifestyle": false,
+      "local_path": "",
+      "media_edit_plan": {
+        "media_kind": "video",
+        "steps": [
+          {
+            "detail": "Trim to the first 15 seconds (strongest opening).",
+            "step": "clip"
+          },
+          {
+            "detail": "Scale and pad to 1080x1920 for Reels.",
+            "step": "scale_9x16"
+          },
+          {
+            "detail": "Normalize loudness for consistent playback.",
+            "step": "normalize_audio"
+          }
+        ],
+        "target_duration_seconds": 15,
+        "target_ratio": "9:16"
+      },
+      "media_kind": "video",
+      "mood_music_direction": "focused, calm, productive; light ambient or workday music",
+      "music_direction": "focused, calm, productive; light ambient or workday music",
+      "next_step": "send_to_edit_planner",
+      "persona": "screen_heavy_pro",
+      "picker_reasons": [
+        "fits priority short-form reel direction",
+        "has clear edit-planner handoff",
+        "has traceable asset id",
+        "avoids repeating product family oct 4"
+      ],
+      "picker_score": 84,
+      "planned_format": "feed_post",
+      "planned_slot": "evening_main_post",
+      "recommended_format": "reel",
+      "score": 58,
+      "score_reasons": [
+        "base postable asset",
+        "video asset: strong Reel candidate",
+        "traceable Drive URL present",
+        "format fit mentions Reel",
+        "Drive/source id present"
+      ],
+      "shot_plan": [
+        "Open on the main pain or style moment.",
+        "Show the product solution clearly.",
+        "Close with a branded CTA frame."
+      ],
+      "source": "source_asset_analyser_brief",
+      "target_aspect_ratio": "9:16",
+      "target_duration_seconds": 15,
+      "writer_brief": "Write captions and CTA variants for Oct 4.mp4 using the screen_comfort angle and the CTA direction: Invite screen-heavy workers to upgrade everyday visual comfort."
+    },
+    {
+      "asset_id": "1riIP7IKgIwSaIjA7UgN8cNh7CluGG2o0",
+      "asset_name": "Oct 2.mp4",
+      "category": "reading_glasses",
+      "content_angle": "screen_comfort",
+      "content_pillar": "screen comfort and productivity",
+      "cover_text": "SCREEN RELIEF",
+      "cta_direction": "Invite screen-heavy workers to upgrade everyday visual comfort.",
+      "drive_url": "https://drive.google.com/file/d/1riIP7IKgIwSaIjA7UgN8cNh7CluGG2o0/view?usp=drivesdk",
+      "edit_mode": "story_cover_refresh",
+      "edit_recipe": [
+        "9:16 crop",
+        "short overlay",
+        "poll_or_question",
+        "story_sequence"
+      ],
+      "editing_moves": [
+        "9:16 crop",
+        "short overlay",
+        "poll_or_question",
+        "story_sequence",
+        "cut_into_short_clips",
+        "test_music_led_cuts",
+        "add_cover_text_overlay",
+        "use_clean_product_crop"
+      ],
+      "exact_local_manifest_match": false,
+      "family_key": "oct2",
+      "hook": "Long screen day again?",
+      "hook_options": [
+        "Long screen day?",
+        "Give your eyes a softer setup",
+        "Work, scroll, read \u2014 more comfortably"
+      ],
+      "is_lifestyle": false,
+      "local_path": "",
+      "media_edit_plan": {
+        "media_kind": "video",
+        "steps": [
+          {
+            "detail": "Trim to the first 15 seconds (strongest opening).",
+            "step": "clip"
+          },
+          {
+            "detail": "Scale and pad to 1080x1920 for Reels.",
+            "step": "scale_9x16"
+          },
+          {
+            "detail": "Normalize loudness for consistent playback.",
+            "step": "normalize_audio"
+          }
+        ],
+        "target_duration_seconds": 15,
+        "target_ratio": "9:16"
+      },
+      "media_kind": "video",
+      "mood_music_direction": "focused, calm, productive; light ambient or workday music",
+      "music_direction": "focused, calm, productive; light ambient or workday music",
+      "next_step": "send_to_edit_planner",
+      "persona": "screen_heavy_pro",
+      "picker_reasons": [
+        "fits priority short-form reel direction",
+        "has clear edit-planner handoff",
+        "has traceable asset id",
+        "avoids repeating product family oct 2"
+      ],
+      "picker_score": 84,
+      "planned_format": "story",
+      "planned_slot": "morning_story",
+      "recommended_format": "reel",
+      "score": 58,
+      "score_reasons": [
+        "base postable asset",
+        "video asset: strong Reel candidate",
+        "traceable Drive URL present",
+        "format fit mentions Reel",
+        "Drive/source id present"
+      ],
+      "shot_plan": [
+        "Open on the main pain or style moment.",
+        "Show the product solution clearly.",
+        "Hold a readable cover frame for story/feed export."
+      ],
+      "source": "source_asset_analyser_brief",
+      "target_aspect_ratio": "9:16",
+      "target_duration_seconds": 7,
+      "writer_brief": "Write captions and CTA variants for Oct 2.mp4 using the screen_comfort angle and the CTA direction: Invite screen-heavy workers to upgrade everyday visual comfort."
+    }
+  ],
+  "editing_moves": [
+    "cut_into_short_clips",
+    "test_music_led_cuts"
+  ],
+  "next_agent_step": "Send edit plans to the writer worker.",
+  "research_run_id": "2026-07-30T05:03:07.160989+00:00",
+  "status": "complete",
+  "worker_name": "edit_planner"
+}

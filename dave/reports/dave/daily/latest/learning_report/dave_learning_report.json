@@ -1,0 +1,41 @@
+{
+  "best_angle": "outdoor_glare",
+  "best_format": "feed_or_story",
+  "best_hook_family": "question_hook",
+  "best_posting_window": "18:10",
+  "next_changes": [
+    "Post more often around 18:10 because it is currently performing best.",
+    "Lean harder into feed_or_story format because it is winning right now.",
+    "Repeat more outdoor_glare content angles and question_hook hooks in the next batch."
+  ],
+  "sample_size": 3,
+  "top_posts": [
+    {
+      "content_angle": "outdoor_glare",
+      "engagement_rate": 0.082,
+      "hook_family": "question_hook",
+      "post_id": "sun-001",
+      "post_type": "feed_or_story",
+      "posted_at": "2026-07-01T18:10:00+00:00",
+      "saves": 21
+    },
+    {
+      "content_angle": "outdoor_glare",
+      "engagement_rate": 0.074,
+      "hook_family": "question_hook",
+      "post_id": "sun-003",
+      "post_type": "reel",
+      "posted_at": "2026-07-03T18:05:00+00:00",
+      "saves": 17
+    },
+    {
+      "content_angle": "screen_comfort",
+      "engagement_rate": 0.031,
+      "hook_family": "problem_hook",
+      "post_id": "sun-002",
+      "post_type": "feed_post",
+      "posted_at": "2026-07-02T12:30:00+00:00",
+      "saves": 5
+    }
+  ]
+}

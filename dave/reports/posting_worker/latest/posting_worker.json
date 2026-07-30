@@ -1,0 +1,20 @@
+{
+  "brand": "TrulyBlue",
+  "created_at": "2026-07-30T13:06:56.813352+00:00",
+  "execution_json_path": "/opt/Dave-Marketing-OS/reports/posting_worker/latest/execution/dave_publish_execution.json",
+  "execution_markdown_path": "/opt/Dave-Marketing-OS/reports/posting_worker/latest/execution/dave_publish_execution.md",
+  "failure_count": 0,
+  "failures": [],
+  "platform": "instagram",
+  "publish_mode": "live",
+  "publish_provider": "composio",
+  "queue_count": 0,
+  "queue_json_path": "/opt/Dave-Marketing-OS/reports/posting_worker/latest/queue/dave_publish_queue.json",
+  "queue_markdown_path": "/opt/Dave-Marketing-OS/reports/posting_worker/latest/queue/dave_publish_queue.md",
+  "result_count": 0,
+  "results": [],
+  "safety_rule": "Only scheduled approval records are queued. Unapproved drafts are ignored.",
+  "status": "complete",
+  "success_count": 0,
+  "worker_name": "posting_worker"
+}

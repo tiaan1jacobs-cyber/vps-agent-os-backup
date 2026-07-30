@@ -1,0 +1,16 @@
+# Never commit secrets or runtime state
+.env
+.env.*
+*.sqlite
+*.sqlite3
+*.db
+*.log
+.auth
+auth.json
+storage.sqlite
+node_modules/
+.next/
+.venv/
+venv/
+__pycache__/
+.DS_Store

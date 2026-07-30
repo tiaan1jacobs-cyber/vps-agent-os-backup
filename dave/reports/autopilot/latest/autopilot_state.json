@@ -1,0 +1,169 @@
+{
+  "analytics_refresh": {
+    "analytics_count": 10,
+    "blocker": "",
+    "source": "composio_instagram",
+    "status": "complete"
+  },
+  "blockers": [],
+  "corrections": [],
+  "created_at": "2026-07-30T05:00:52.718647+00:00",
+  "cycle": {
+    "error": "",
+    "result": {
+      "approval_count": 5,
+      "approval_html": "/opt/Dave-Marketing-OS/reports/approval/latest/approval_dashboard.html",
+      "approval_json": "/opt/Dave-Marketing-OS/reports/approval/latest/approval_cards.json",
+      "asset_intelligence": {
+        "asset_count": 333,
+        "refreshed_count": 0,
+        "report_path": "/opt/Dave-Marketing-OS/reports/asset_intelligence/latest/asset_intelligence.json",
+        "reused_count": 333,
+        "status": "complete",
+        "summary": {
+          "by_content_role": {
+            "campaign_content": 32,
+            "content_candidate": 25,
+            "demonstration_content": 3,
+            "lifestyle_content": 13,
+            "product_only": 256,
+            "video_content": 4
+          },
+          "content_candidates": 77,
+          "product_reference": 256
+        }
+      },
+      "content_picker": {
+        "asset_pool_count": 549,
+        "chosen_assets": [
+          "Screenshot_20240424_093814_Instagram (002).jpg",
+          "fotor-20240409102437-removebg-preview.png",
+          "1.mp4",
+          "Oct 4.mp4",
+          "Oct 2.mp4"
+        ],
+        "lifestyle_gap": false,
+        "lifestyle_pool_count": 18
+      },
+      "draft_count": 5,
+      "drive_refresh": {
+        "asset_count": 359,
+        "blocker": "",
+        "folder": {
+          "display_url": "https://drive.google.com/drive/folders/1nMFco9orZxYrRJ-pwJluZUVUnnP4ror4",
+          "id": "1nMFco9orZxYrRJ-pwJluZUVUnnP4ror4",
+          "link_label": "View Folder in Google Drive",
+          "mimeType": "application/vnd.google-apps.folder",
+          "modifiedTime": "2026-05-24T15:43:05.106Z",
+          "name": "FBI Trulyblue",
+          "webViewLink": "https://drive.google.com/drive/folders/1nMFco9orZxYrRJ-pwJluZUVUnnP4ror4"
+        },
+        "folder_id": "1nMFco9orZxYrRJ-pwJluZUVUnnP4ror4",
+        "folder_name": "FBI Trulyblue",
+        "manifest_path": "/opt/Dave-Marketing-OS/data/drive_cache/fbi_trulyblue_composio_manifest.json",
+        "source": "composio_google_drive",
+        "status": "complete"
+      },
+      "learning_json": "/opt/Dave-Marketing-OS/reports/learning_worker/latest/learning_worker.json",
+      "message": "Dave ran the full pipeline (research \u2192 content picker \u2192 edit planner \u2192 writer \u2192 post prep \u2192 asset editor) and created approval cards. Nothing was posted live.",
+      "next_step": "Review the approval cards. Approve + schedule to post live. Dave runs without permission \u2014 only live posting needs your approval.",
+      "package_count": 5,
+      "prompt_improver_json": "/opt/Dave-Marketing-OS/reports/prompt_improver/latest/prompt_improver.json",
+      "publish_mode": "dry_run_only",
+      "research": {
+        "json_path": "/opt/Dave-Marketing-OS/reports/market_research/latest/market_research.json",
+        "markdown_path": "/opt/Dave-Marketing-OS/reports/market_research/latest/market_research.md"
+      },
+      "research_brief": {
+        "json_path": "reports/research/latest/research_brief.json",
+        "markdown_path": "reports/research/latest/research_brief.md",
+        "status": "research_brief_skipped"
+      },
+      "slot_plan": {
+        "asset_intelligence_count": 333,
+        "cadence": "two_daily_slots",
+        "created_at": "2026-07-30T05:03:07.281902+00:00",
+        "rules": [
+          "One morning Story/Story sequence and one evening main post are the starting cadence.",
+          "Prefer content_candidate, lifestyle, demonstration and video assets over product_reference assets.",
+          "Do not reuse an asset or product family until the reuse ledger allows it.",
+          "Every Reel gets a real profile-grid cover and a 9:16 cover frame."
+        ],
+        "slots": [
+          {
+            "formats": [
+              "story",
+              "story_sequence"
+            ],
+            "preferred_roles": [
+              "demonstration_content",
+              "video_content",
+              "campaign_content"
+            ],
+            "purpose": "daily utility, education or interaction",
+            "selection_rule": "choose from stored asset intelligence; do not rescan unchanged media",
+            "slot_id": "morning_story",
+            "time": "08:00"
+          },
+          {
+            "formats": [
+              "reel",
+              "feed_post",
+              "carousel"
+            ],
+            "preferred_roles": [
+              "video_content",
+              "lifestyle_content",
+              "campaign_content"
+            ],
+            "purpose": "reach, lifestyle and product desire",
+            "selection_rule": "choose from stored asset intelligence; do not rescan unchanged media",
+            "slot_id": "evening_main",
+            "time": "18:00"
+          }
+        ],
+        "status": "complete",
+        "strategy_source": "safe_default_until_account_scan"
+      },
+      "status": "complete"
+    },
+    "returncode": 0,
+    "status": "complete"
+  },
+  "cycle_interval_hours": 8,
+  "last_research_at": "2026-07-30T05:23:47.463651+00:00",
+  "last_run_at": "2026-07-30T05:23:47.463651+00:00",
+  "last_success_at": "2026-07-30T05:23:47.463651+00:00",
+  "learning_refresh": {
+    "learning_json": "/opt/Dave-Marketing-OS/reports/learning_worker/latest/learning_worker.json",
+    "learning_markdown": "/opt/Dave-Marketing-OS/reports/learning_worker/latest/learning_worker.md",
+    "prompt_json": "/opt/Dave-Marketing-OS/reports/prompt_improver/latest/prompt_improver.json",
+    "prompt_markdown": "/opt/Dave-Marketing-OS/reports/prompt_improver/latest/prompt_improver.md",
+    "status": "complete"
+  },
+  "live_posting_requires_explicit_approval": true,
+  "next_run_at": "2026-07-30T13:00:52.718647+00:00",
+  "posting": {
+    "error": "",
+    "result": {
+      "failure_count": 0,
+      "queue_count": 0,
+      "status": "complete",
+      "summary_json_path": "/opt/Dave-Marketing-OS/reports/posting_worker/latest/posting_worker.json"
+    },
+    "returncode": 0,
+    "status": "complete"
+  },
+  "publish_mode": "live",
+  "research_due": true,
+  "research_interval_hours": 24,
+  "state_path": "/opt/Dave-Marketing-OS/reports/autopilot/latest/autopilot_state.json",
+  "status": "complete",
+  "steps": [
+    "refresh_research",
+    "refresh_inventory_and_analytics_before_cycle",
+    "run_safe_content_cycle",
+    "dry_run_due_scheduled_posts",
+    "refresh_learning"
+  ]
+}
